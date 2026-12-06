@@ -56,6 +56,12 @@ with the same title comparison in client-side search. Broad food-family backgrou
 have visible text labels, light/dark palettes, mobile layouts, and neutral print styles.
 Saved progress retains inactive legacy slots as well as active cooking slots.
 
+Browse cards, category headings, and subcategory headings use matching color accents
+alongside their names. “What do you have?” groups the ingredient names extracted
+from the actual recipes into filterable checkboxes, with an Other group for names
+that cannot be classified. Matching uses the existing ingredient index, which may
+be incomplete; consult the recipe before cooking. Selections are temporary.
+
 The Appearance menu offers eight palettes (Autumn, Winter, Spring, Summer, Ocean,
 Lavender, Terracotta and Forest), each with an independent light/dark mode and
 animation preference saved in this browser. Preferences are applied before the

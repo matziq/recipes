@@ -1259,250 +1259,28 @@ IMAGE_TOGGLE_JS = r"""
 """
 
 
-WDYH_JS = r"""
-(function(){
-  var RECIPES = [];
-  var INGREDIENTS = [];
-  var selected = [];
-  var MAX_SELECTED = 10;
-  var activeSuggestIdx = -1;
-
-  var panel = document.getElementById('wdyh');
-  var head = document.getElementById('wdyh-head');
-  var body = document.getElementById('wdyh-body');
-  var input = document.getElementById('wdyh-input');
-  var suggest = document.getElementById('wdyh-suggest');
-  var chips = document.getElementById('wdyh-chips');
-  var matches = document.getElementById('wdyh-matches');
-  var clearBtn = document.getElementById('wdyh-clear');
-  var count = document.getElementById('wdyh-count');
-
-  if (!panel) return;
-
-  // Collapsible
-  head.addEventListener('click', function(){
-    var open = panel.getAttribute('data-open') === 'true';
-    panel.setAttribute('data-open', open ? 'false' : 'true');
-  });
-
-  function loadData(){
-    return Promise.all([
-      fetch('recipes_index.json').then(function(r){return r.json();}),
-      fetch('ingredients_master.json').then(function(r){return r.json();})
-    ]).then(function(arr){
-      RECIPES = arr[0];
-      INGREDIENTS = arr[1];
-      input.disabled = false;
-      input.placeholder = 'Type an ingredient (e.g. chicken, eggs, flour)...';
-    }).catch(function(){
-      input.placeholder = 'Could not load ingredient data';
-    });
-  }
-  loadData();
-
-  function updateCount(){
-    if (count) count.textContent = selected.length + ' / ' + MAX_SELECTED;
-    if (input) {
-      input.disabled = selected.length >= MAX_SELECTED;
-      if (input.disabled) input.placeholder = 'Maximum ' + MAX_SELECTED + ' ingredients selected';
-    }
-  }
-
-  function renderChips(){
-    chips.innerHTML = '';
-    selected.forEach(function(name, i){
-      var chip = document.createElement('span');
-      chip.className = 'wdyh-chip';
-      chip.textContent = name;
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.setAttribute('aria-label', 'Remove ' + name);
-      btn.innerHTML = '&times;';
-      btn.addEventListener('click', function(){
-        selected.splice(i, 1);
-        renderChips();
-        renderMatches();
-        updateCount();
-      });
-      chip.appendChild(btn);
-      chips.appendChild(chip);
-    });
-  }
-
-  function renderSuggest(){
-    var q = input.value.trim().toLowerCase();
-    suggest.innerHTML = '';
-    activeSuggestIdx = -1;
-    if (!q || selected.length >= MAX_SELECTED){
-      suggest.classList.remove('active');
-      return;
-    }
-    var pool = INGREDIENTS
-      .filter(function(x){ return x.name.indexOf(q) !== -1 && selected.indexOf(x.name) === -1; })
-      .slice(0, 12);
-    if (!pool.length){
-      var empty = document.createElement('div');
-      empty.className = 'wdyh-empty';
-      empty.textContent = 'No matching ingredients';
-      suggest.appendChild(empty);
-      suggest.classList.add('active');
-      return;
-    }
-    pool.forEach(function(x, i){
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('data-name', x.name);
-      b.innerHTML = '<span>' + x.name + '</span><span class="wdyh-count">' + x.count + '</span>';
-      b.addEventListener('click', function(){ addIngredient(x.name); });
-      suggest.appendChild(b);
-    });
-    suggest.classList.add('active');
-  }
-
-  function addIngredient(name){
-    if (selected.length >= MAX_SELECTED) return;
-    if (selected.indexOf(name) !== -1) return;
-    selected.push(name);
-    input.value = '';
-    renderChips();
-    renderSuggest();
-    renderMatches();
-    updateCount();
-    input.focus();
-  }
-
-  function renderMatches(){
-    if (!selected.length){
-      matches.innerHTML = '<div class="wdyh-empty-state">Pick some ingredients above to see what you can make!</div>';
-      return;
-    }
-    var sel = new Set(selected);
-    var scored = RECIPES.map(function(r){
-      var ings = r.ingredients || [];
-      if (!ings.length) return null;
-      var have = 0, miss = [];
-      ings.forEach(function(ing){
-        if (sel.has(ing)) have++; else miss.push(ing);
-      });
-      return { r: r, have: have, miss: miss, total: ings.length, ratio: have / ings.length };
-    }).filter(function(x){ return x && x.have > 0; });
-
-    scored.sort(function(a, b){
-      if (b.ratio !== a.ratio) return b.ratio - a.ratio;
-      if (a.miss.length !== b.miss.length) return a.miss.length - b.miss.length;
-      return window.RecipesApp.compareTitles(a.r.title, b.r.title);
-    });
-
-    var full = scored.filter(function(x){ return x.miss.length === 0; });
-    var partial = scored.filter(function(x){ return x.miss.length > 0; }).slice(0, 20);
-
-    var html = '';
-    if (full.length){
-      html += '<h3>You can make these now (' + full.length + ')</h3>';
-      full.forEach(function(x){ html += matchCard(x, true); });
-    }
-    if (partial.length){
-      html += '<h3>Close — missing a few ingredients</h3>';
-      partial.forEach(function(x){ html += matchCard(x, false); });
-    }
-    if (!html){
-      html = '<div class="wdyh-empty-state">No recipes match those ingredients yet. Try adding more!</div>';
-    }
-    matches.innerHTML = html;
-  }
-
-  function matchCard(x, full){
-    var pct = Math.round(x.ratio * 100);
-    var need = '';
-    if (!full){
-      var preview = x.miss.slice(0, 5).map(function(m){ return '<span class="miss">' + escapeHtml(m) + '</span>'; }).join(', ');
-      var more = x.miss.length > 5 ? ' (+' + (x.miss.length - 5) + ' more)' : '';
-      need = '<div class="wdyh-match-need">Need: ' + preview + more + '</div>';
-    } else {
-      need = '<div class="wdyh-match-need"><span class="have">All ' + x.total + ' ingredients ✓</span></div>';
-    }
-    return '<a class="wdyh-match" href="' + x.r.url + '">'
-      + '<div class="wdyh-match-top">'
-        + '<span class="wdyh-match-title">' + escapeHtml(x.r.title) + '</span>'
-        + '<span class="wdyh-match-cat">' + escapeHtml(x.r.category) + '</span>'
-        + '<span class="wdyh-match-score' + (full ? '' : ' partial') + '">' + pct + '%</span>'
-      + '</div>'
-      + need
-      + '</a>';
-  }
-
-  function escapeHtml(s){
-    return String(s).replace(/[&<>"']/g, function(c){
-      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
-    });
-  }
-
-  input.addEventListener('input', renderSuggest);
-  input.addEventListener('keydown', function(e){
-    var btns = suggest.querySelectorAll('button');
-    if (e.key === 'ArrowDown'){
-      e.preventDefault();
-      activeSuggestIdx = Math.min(activeSuggestIdx + 1, btns.length - 1);
-      btns.forEach(function(b, i){ b.classList.toggle('active', i === activeSuggestIdx); });
-    } else if (e.key === 'ArrowUp'){
-      e.preventDefault();
-      activeSuggestIdx = Math.max(activeSuggestIdx - 1, 0);
-      btns.forEach(function(b, i){ b.classList.toggle('active', i === activeSuggestIdx); });
-    } else if (e.key === 'Enter'){
-      e.preventDefault();
-      var pick = activeSuggestIdx >= 0 ? btns[activeSuggestIdx] : btns[0];
-      if (pick) addIngredient(pick.getAttribute('data-name'));
-    } else if (e.key === 'Escape'){
-      suggest.classList.remove('active');
-    } else if (e.key === 'Backspace' && !input.value && selected.length){
-      selected.pop();
-      renderChips();
-      renderMatches();
-      updateCount();
-    }
-  });
-
-  document.addEventListener('click', function(e){
-    if (!panel.contains(e.target)) suggest.classList.remove('active');
-  });
-
-  if (clearBtn){
-    clearBtn.addEventListener('click', function(){
-      selected = [];
-      input.value = '';
-      renderChips();
-      renderSuggest();
-      renderMatches();
-      updateCount();
-    });
-  }
-
-  renderChips();
-  renderMatches();
-  updateCount();
-})();
-"""
-
 
 def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: int = 0) -> str:
     sections = []
     cat_cards = []
-    for cat in sorted(tree.keys(), key=sort_text):
+    for cat_index, cat in enumerate(sorted(tree.keys(), key=sort_text)):
         sub_map = tree[cat]
         count = sum(len(v) for v in sub_map.values())
         anchor = slugify(cat)
         icon = ICONS.get(cat, "\U0001F4C4")
+        color = f"browse-color-{cat_index % 8}"
         cat_cards.append(
-            f'<a class="cat" href="#cat-{anchor}"><span class="count">{count}</span>'
+            f'<a class="cat {color}" href="#cat-{anchor}"><span class="count">{count}</span>'
             f'<span class="ic">{icon}</span>'
             f'<span class="name">{escape(cat)}</span></a>'
         )
         items_html = []
         has_subs = any(s for s in sub_map.keys())
         if has_subs:
-            for sub in sorted(sub_map.keys(), key=sort_text):
+            for sub_index, sub in enumerate(sorted(sub_map.keys(), key=sort_text)):
                 if sub:
-                    items_html.append(f'<h3 style="color:var(--muted);margin-top:18px">{ICONS.get(sub,"")} {escape(sub)}</h3>')
+                    sub_color = f"browse-color-{(cat_index + sub_index + 1) % 8}"
+                    items_html.append(f'<h3 class="subcategory-title {sub_color}">{ICONS.get(sub,"")} {escape(sub)}</h3>')
                 items_html.append('<ul class="recipes">')
                 for r in sorted(sub_map[sub], key=lambda r: (sort_text(r["title"]), r["url"])):
                     items_html.append(_recipe_li(r))
@@ -1514,7 +1292,7 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
                     items_html.append(_recipe_li(r))
             items_html.append("</ul>")
         sections.append(
-            f'<details class="cat-section" id="cat-{anchor}">'
+            f'<details class="cat-section {color}" id="cat-{anchor}">'
             f'<summary class="cat-title"><span class="cat-title-icon">{icon}</span>'
             f'<span class="cat-title-name">{escape(cat)}</span>'
             f'<span class="cat-title-count">{count}</span></summary>'
@@ -1545,14 +1323,15 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
             '<span class="wdyh-chev">\u25BC</span>'
           '</button>'
           '<div class="wdyh-body" id="wdyh-body">'
-            '<p class="wdyh-hint">Add ingredients you have on hand (up to 10) and we\'ll show you recipes you can make.</p>'
+            '<p class="wdyh-hint">Select ingredients from the recipes to find matches. Check the full recipe before cooking; the ingredient index may be incomplete.</p>'
             '<div class="wdyh-input-wrap">'
-              '<input id="wdyh-input" class="wdyh-input" type="text" placeholder="Loading ingredients..." autocomplete="off" spellcheck="false" disabled>'
-              '<div id="wdyh-suggest" class="wdyh-suggest" role="listbox"></div>'
+              '<label for="wdyh-input">Filter ingredients</label>'
+              '<input id="wdyh-input" class="wdyh-input" type="search" placeholder="Loading ingredients..." autocomplete="off" spellcheck="false" disabled>'
             '</div>'
-            '<div id="wdyh-chips" class="wdyh-chips"></div>'
+            '<p id="wdyh-filter-status" role="status"></p>'
+            '<div id="wdyh-groups" class="wdyh-groups"></div>'
             '<div class="wdyh-actions">'
-              '<span id="wdyh-count">0 / 10</span>'
+              '<span id="wdyh-count" aria-live="polite">0 ingredients selected</span>'
               '<button type="button" id="wdyh-clear">Clear all</button>'
             '</div>'
             '<div id="wdyh-matches" class="wdyh-matches"></div>'
@@ -1570,6 +1349,7 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
 <script src="assets/index.js" defer></script>
+<script src="assets/ingredients.js" defer></script>
 </head><body class="home-page">
 <a class="skip-link" href="#main-content">Skip to recipes</a>
 <header class="site-header">
@@ -1591,9 +1371,7 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
 <main class="container" id="main-content">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <p class="eyebrow"><span aria-hidden="true">\U0001F342</span> Our family cookbook</p>
-      <h1 id="hero-title">What sounds good today?</h1>
-      <p>Search by recipe, browse a category, or find something you can make with ingredients already in your kitchen.</p>
+      <h1 id="hero-title">Our family cookbook</h1>
     </div>
     <div class="hero-stat" aria-label="{total} recipes"><strong>{total}</strong><span>family recipes</span></div>
   </section>
@@ -1647,7 +1425,6 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
   </div>
 </main>
 <footer class="site-footer">Made for our family \u2022 {total} recipes \u2022 <a href="admin/">Manage recipes</a></footer>
-<script>{WDYH_JS}</script>
 <script>{VIEWED_NEW_JS}</script>
 </body></html>
 """

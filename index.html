@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
 <script src="assets/index.js" defer></script>
+<script src="assets/ingredients.js" defer></script>
 </head><body class="home-page">
 <a class="skip-link" href="#main-content">Skip to recipes</a>
 <header class="site-header">
@@ -44,9 +45,7 @@
 <main class="container" id="main-content">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <p class="eyebrow"><span aria-hidden="true">🍂</span> Our family cookbook</p>
-      <h1 id="hero-title">What sounds good today?</h1>
-      <p>Search by recipe, browse a category, or find something you can make with ingredients already in your kitchen.</p>
+      <h1 id="hero-title">Our family cookbook</h1>
     </div>
     <div class="hero-stat" aria-label="425 recipes"><strong>425</strong><span>family recipes</span></div>
   </section>
@@ -86,7 +85,7 @@
     </div>
   </dialog>
   <div class="new-banner-row"><a class="new-banner" href="new.html"><span class="new-banner-tag">NEW</span><span class="new-banner-text">See the 232 newest recipes</span><span class="new-banner-arrow">&rarr;</span></a><button type="button" class="mark-all-read-btn" data-mark-all-read title="Mark all new recipes as read"><span class="check">✓</span> Mark all as read</button></div>
-  <div class="wdyh" id="wdyh" data-open="false"><button type="button" class="wdyh-head" id="wdyh-head" aria-expanded="false"><span class="wdyh-icon">🧺</span><span>What do you have?</span><span class="wdyh-chev">▼</span></button><div class="wdyh-body" id="wdyh-body"><p class="wdyh-hint">Add ingredients you have on hand (up to 10) and we'll show you recipes you can make.</p><div class="wdyh-input-wrap"><input id="wdyh-input" class="wdyh-input" type="text" placeholder="Loading ingredients..." autocomplete="off" spellcheck="false" disabled><div id="wdyh-suggest" class="wdyh-suggest" role="listbox"></div></div><div id="wdyh-chips" class="wdyh-chips"></div><div class="wdyh-actions"><span id="wdyh-count">0 / 10</span><button type="button" id="wdyh-clear">Clear all</button></div><div id="wdyh-matches" class="wdyh-matches"></div></div></div>
+  <div class="wdyh" id="wdyh" data-open="false"><button type="button" class="wdyh-head" id="wdyh-head" aria-expanded="false"><span class="wdyh-icon">🧺</span><span>What do you have?</span><span class="wdyh-chev">▼</span></button><div class="wdyh-body" id="wdyh-body"><p class="wdyh-hint">Select ingredients from the recipes to find matches. Check the full recipe before cooking; the ingredient index may be incomplete.</p><div class="wdyh-input-wrap"><label for="wdyh-input">Filter ingredients</label><input id="wdyh-input" class="wdyh-input" type="search" placeholder="Loading ingredients..." autocomplete="off" spellcheck="false" disabled></div><p id="wdyh-filter-status" role="status"></p><div id="wdyh-groups" class="wdyh-groups"></div><div class="wdyh-actions"><span id="wdyh-count" aria-live="polite">0 ingredients selected</span><button type="button" id="wdyh-clear">Clear all</button></div><div id="wdyh-matches" class="wdyh-matches"></div></div></div>
   <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
   <div id="results" class="search-results"><ul id="results-list"></ul></div>
   <section id="collection-view" class="collection-view" aria-live="polite">
@@ -95,8 +94,8 @@
   </section>
   <div id="browse">
     <h2 class="section-label">Browse by category</h2>
-    <div class="cats"><a class="cat" href="#cat-appetizers"><span class="count">15</span><span class="ic">🥟</span><span class="name">Appetizers</span></a><a class="cat" href="#cat-baby-food"><span class="count">5</span><span class="ic">🍼</span><span class="name">Baby Food</span></a><a class="cat" href="#cat-beef"><span class="count">16</span><span class="ic">🥩</span><span class="name">Beef</span></a><a class="cat" href="#cat-breads"><span class="count">52</span><span class="ic">🍞</span><span class="name">Breads</span></a><a class="cat" href="#cat-breakfast"><span class="count">18</span><span class="ic">🍳</span><span class="name">Breakfast</span></a><a class="cat" href="#cat-chicken"><span class="count">22</span><span class="ic">🍗</span><span class="name">Chicken</span></a><a class="cat" href="#cat-desserts"><span class="count">90</span><span class="ic">🍰</span><span class="name">Desserts</span></a><a class="cat" href="#cat-drinks"><span class="count">8</span><span class="ic">🥤</span><span class="name">Drinks</span></a><a class="cat" href="#cat-fruit"><span class="count">3</span><span class="ic">🍓</span><span class="name">Fruit</span></a><a class="cat" href="#cat-luau"><span class="count">9</span><span class="ic">🌺</span><span class="name">Luau</span></a><a class="cat" href="#cat-main-dishes"><span class="count">1</span><span class="ic">🍽</span><span class="name">Main Dishes</span></a><a class="cat" href="#cat-other"><span class="count">4</span><span class="ic">📄</span><span class="name">Other</span></a><a class="cat" href="#cat-pasta"><span class="count">8</span><span class="ic">🍝</span><span class="name">Pasta</span></a><a class="cat" href="#cat-pork"><span class="count">10</span><span class="ic">🥓</span><span class="name">Pork</span></a><a class="cat" href="#cat-salads"><span class="count">18</span><span class="ic">🥗</span><span class="name">Salads</span></a><a class="cat" href="#cat-sandwiches"><span class="count">4</span><span class="ic">🥪</span><span class="name">Sandwiches</span></a><a class="cat" href="#cat-sauces-dips"><span class="count">43</span><span class="ic">🥫</span><span class="name">Sauces  &amp; Dips</span></a><a class="cat" href="#cat-seafood"><span class="count">28</span><span class="ic">🦐</span><span class="name">Seafood</span></a><a class="cat" href="#cat-sides"><span class="count">44</span><span class="ic">🍚</span><span class="name">Sides</span></a><a class="cat" href="#cat-snacks"><span class="count">9</span><span class="ic">🍿</span><span class="name">Snacks</span></a><a class="cat" href="#cat-soups"><span class="count">12</span><span class="ic">🍲</span><span class="name">Soups</span></a><a class="cat" href="#cat-turkey"><span class="count">1</span><span class="ic">🦃</span><span class="name">Turkey</span></a><a class="cat" href="#cat-vegetarian-tofu"><span class="count">5</span><span class="ic">🥦</span><span class="name">Vegetarian (Tofu)</span></a></div>
-    <details class="cat-section" id="cat-appetizers"><summary class="cat-title"><span class="cat-title-icon">🥟</span><span class="cat-title-name">Appetizers</span><span class="cat-title-count">15</span></summary><ul class="recipes">
+    <div class="cats"><a class="cat browse-color-0" href="#cat-appetizers"><span class="count">15</span><span class="ic">🥟</span><span class="name">Appetizers</span></a><a class="cat browse-color-1" href="#cat-baby-food"><span class="count">5</span><span class="ic">🍼</span><span class="name">Baby Food</span></a><a class="cat browse-color-2" href="#cat-beef"><span class="count">16</span><span class="ic">🥩</span><span class="name">Beef</span></a><a class="cat browse-color-3" href="#cat-breads"><span class="count">52</span><span class="ic">🍞</span><span class="name">Breads</span></a><a class="cat browse-color-4" href="#cat-breakfast"><span class="count">18</span><span class="ic">🍳</span><span class="name">Breakfast</span></a><a class="cat browse-color-5" href="#cat-chicken"><span class="count">22</span><span class="ic">🍗</span><span class="name">Chicken</span></a><a class="cat browse-color-6" href="#cat-desserts"><span class="count">90</span><span class="ic">🍰</span><span class="name">Desserts</span></a><a class="cat browse-color-7" href="#cat-drinks"><span class="count">8</span><span class="ic">🥤</span><span class="name">Drinks</span></a><a class="cat browse-color-0" href="#cat-fruit"><span class="count">3</span><span class="ic">🍓</span><span class="name">Fruit</span></a><a class="cat browse-color-1" href="#cat-luau"><span class="count">9</span><span class="ic">🌺</span><span class="name">Luau</span></a><a class="cat browse-color-2" href="#cat-main-dishes"><span class="count">1</span><span class="ic">🍽</span><span class="name">Main Dishes</span></a><a class="cat browse-color-3" href="#cat-other"><span class="count">4</span><span class="ic">📄</span><span class="name">Other</span></a><a class="cat browse-color-4" href="#cat-pasta"><span class="count">8</span><span class="ic">🍝</span><span class="name">Pasta</span></a><a class="cat browse-color-5" href="#cat-pork"><span class="count">10</span><span class="ic">🥓</span><span class="name">Pork</span></a><a class="cat browse-color-6" href="#cat-salads"><span class="count">18</span><span class="ic">🥗</span><span class="name">Salads</span></a><a class="cat browse-color-7" href="#cat-sandwiches"><span class="count">4</span><span class="ic">🥪</span><span class="name">Sandwiches</span></a><a class="cat browse-color-0" href="#cat-sauces-dips"><span class="count">43</span><span class="ic">🥫</span><span class="name">Sauces  &amp; Dips</span></a><a class="cat browse-color-1" href="#cat-seafood"><span class="count">28</span><span class="ic">🦐</span><span class="name">Seafood</span></a><a class="cat browse-color-2" href="#cat-sides"><span class="count">44</span><span class="ic">🍚</span><span class="name">Sides</span></a><a class="cat browse-color-3" href="#cat-snacks"><span class="count">9</span><span class="ic">🍿</span><span class="name">Snacks</span></a><a class="cat browse-color-4" href="#cat-soups"><span class="count">12</span><span class="ic">🍲</span><span class="name">Soups</span></a><a class="cat browse-color-5" href="#cat-turkey"><span class="count">1</span><span class="ic">🦃</span><span class="name">Turkey</span></a><a class="cat browse-color-6" href="#cat-vegetarian-tofu"><span class="count">5</span><span class="ic">🥦</span><span class="name">Vegetarian (Tofu)</span></a></div>
+    <details class="cat-section browse-color-0" id="cat-appetizers"><summary class="cat-title"><span class="cat-title-icon">🥟</span><span class="cat-title-name">Appetizers</span><span class="cat-title-count">15</span></summary><ul class="recipes">
 <li><a href="recipes/appetizers/algerian-stuffed-dates.html"><span class="recipe-name">Algerian Stuffed Dates</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/appetizers/asparagus-cheese-tart.html"><span class="recipe-name">Asparagus Cheese Tart</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/appetizers/blazing-monster-eyes.html"><span class="recipe-name">Blazing Monster Eyes</span><span class="tag html">html</span></a></li>
@@ -112,13 +111,13 @@
 <li><a href="recipes/sides/saucy-sesame-meatballs.html"><span class="recipe-name">Saucy Sesame Meatballs</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/appetizers/torchys-queso.html"><span class="recipe-name">Torchy&#x27;s Queso</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/appetizers/wahoos-fish-baja-rolls-appetizer.html"><span class="recipe-name">Wahoo&#x27;s Fish Baja Rolls Appetizer</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-baby-food"><summary class="cat-title"><span class="cat-title-icon">🍼</span><span class="cat-title-name">Baby Food</span><span class="cat-title-count">5</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-1" id="cat-baby-food"><summary class="cat-title"><span class="cat-title-icon">🍼</span><span class="cat-title-name">Baby Food</span><span class="cat-title-count">5</span></summary><ul class="recipes">
 <li><a href="recipes/baby-food/creamy-vegetable-purée.html"><span class="recipe-name">Creamy Vegetable Purée</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/baby-food/first-fruit-purée.html"><span class="recipe-name">First Fruit Purée</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/baby-food/first-vegetable-purée.html"><span class="recipe-name">First Vegetable Purée</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/baby-food/fruity-baby-rice-cereal.html"><span class="recipe-name">Fruity Baby Rice Cereal</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/baby-food/ideas-for-first-tastes.html"><span class="recipe-name">Ideas For First Tastes</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-beef"><summary class="cat-title"><span class="cat-title-icon">🥩</span><span class="cat-title-name">Beef</span><span class="cat-title-count">16</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-2" id="cat-beef"><summary class="cat-title"><span class="cat-title-icon">🥩</span><span class="cat-title-name">Beef</span><span class="cat-title-count">16</span></summary><ul class="recipes">
 <li><a href="recipes/beef/amazing-meatballs.html"><span class="recipe-name">Amazing Meatballs</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/beef/beef-kabobs.html"><span class="recipe-name">Beef Kabobs</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/beef/best-at-home-steak.html"><span class="recipe-name">Best At Home Steak</span><span class="tag html">html</span></a></li>
@@ -135,7 +134,7 @@
 <li><a href="recipes/beef/pumpkin-dinner.html"><span class="recipe-name">Pumpkin Dinner</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/beef/restaurant-style-steak-fajitas.html"><span class="recipe-name">Restaurant-Style Steak Fajitas</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/beef/roasted-corned-beef-and-cabbage-with-horseradish-cream-sauce.html"><span class="recipe-name">Roasted Corned Beef and Cabbage with Horseradish Cream Sauce</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-breads"><summary class="cat-title"><span class="cat-title-icon">🍞</span><span class="cat-title-name">Breads</span><span class="cat-title-count">52</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-3" id="cat-breads"><summary class="cat-title"><span class="cat-title-icon">🍞</span><span class="cat-title-name">Breads</span><span class="cat-title-count">52</span></summary><ul class="recipes">
 <li><a href="recipes/breads/100-whole-wheat-bread.html"><span class="recipe-name">100% Whole Wheat Bread</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/breads/100-whole-wheat-bread-machine-bread-pj-hamel.html"><span class="recipe-name">100% Whole Wheat Bread Machine Bread (PJ Hamel)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/breads/african-flat-bread.html"><span class="recipe-name">African Flat Bread</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -183,7 +182,7 @@
 <li><a href="recipes/breads/travis-pizza-crust.html"><span class="recipe-name">Travis&#x27; Pizza Crust</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/breads/tropical-banana-loaf.html"><span class="recipe-name">Tropical Banana Loaf</span><span class="tag html">html</span></a></li>
 </ul>
-<h3 style="color:var(--muted);margin-top:18px"> Breadmaker Bread</h3>
+<h3 class="subcategory-title browse-color-5"> Breadmaker Bread</h3>
 <ul class="recipes">
 <li><a href="recipes/breads/breadmaker-bread/basic-bread-bake-bake-rapid-mode-exception.html"><span class="recipe-name">Basic Bread (bake-bake rapid mode) (Exception)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/breads/breadmaker-bread/basic-ii-bread-bake-bake-rapid-mode-exception.html"><span class="recipe-name">Basic II Bread (bake-bake rapid mode) (Exception)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -191,7 +190,7 @@
 <li><a href="recipes/breads/breadmaker-bread/multigrain-breads-exception.html"><span class="recipe-name">Multigrain Breads (Exception)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/breads/breadmaker-bread/sandwich-bread-white-wheat-other-exception.html"><span class="recipe-name">Sandwich Bread (white, wheat, other) (Exception)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/breads/breadmaker-bread/whole-wheat-bread-exception.html"><span class="recipe-name">Whole Wheat Bread (Exception)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-breakfast"><summary class="cat-title"><span class="cat-title-icon">🍳</span><span class="cat-title-name">Breakfast</span><span class="cat-title-count">18</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-4" id="cat-breakfast"><summary class="cat-title"><span class="cat-title-icon">🍳</span><span class="cat-title-name">Breakfast</span><span class="cat-title-count">18</span></summary><ul class="recipes">
 <li><a href="recipes/breakfast/bacon-and-green-chili-quiche.html"><span class="recipe-name">Bacon And Green Chili Quiche</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/breakfast/best-huevos-rancheros-recipe.html"><span class="recipe-name">Best Huevos Rancheros Recipe</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/breakfast/crème-brulee-french-toast.html"><span class="recipe-name">Crème Brulee French Toast</span><span class="tag html">html</span></a></li>
@@ -210,7 +209,7 @@
 <li><a href="recipes/sides/strawberry-buttermilk-pancakes-with-nutella-syrup.html"><span class="recipe-name">Strawberry Buttermilk Pancakes with Nutella Syrup</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/breakfast/yeast-waffles.html"><span class="recipe-name">Yeast Waffles</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sides/yeast-waffles.html"><span class="recipe-name">Yeast Waffles</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-chicken"><summary class="cat-title"><span class="cat-title-icon">🍗</span><span class="cat-title-name">Chicken</span><span class="cat-title-count">22</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-5" id="cat-chicken"><summary class="cat-title"><span class="cat-title-icon">🍗</span><span class="cat-title-name">Chicken</span><span class="cat-title-count">22</span></summary><ul class="recipes">
 <li><a href="recipes/chicken/chicken-and-goat-cheese-roll-ups.html"><span class="recipe-name">Chicken And Goat Cheese Roll-Ups</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/chicken/chicken-bacon-avocado-chopped-salad-with-lemon-vinaigrette.html"><span class="recipe-name">Chicken Bacon Avocado Chopped Salad with Lemon Vinaigrette</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/chicken/chicken-caesar-wraps.html"><span class="recipe-name">Chicken Caesar Wraps</span><span class="tag html">html</span></a></li>
@@ -233,7 +232,7 @@
 <li><a href="recipes/chicken/the-best-greek-chicken-marinade.html"><span class="recipe-name">THE BEST Greek Chicken Marinade</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/chicken/tonyas-chicken-salad.html"><span class="recipe-name">Tonya&#x27;s Chicken Salad</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/chicken/ts-coq-au-vin.html"><span class="recipe-name">T&#x27;s Coq Au Vin</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-desserts"><summary class="cat-title"><span class="cat-title-icon">🍰</span><span class="cat-title-name">Desserts</span><span class="cat-title-count">90</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-6" id="cat-desserts"><summary class="cat-title"><span class="cat-title-icon">🍰</span><span class="cat-title-name">Desserts</span><span class="cat-title-count">90</span></summary><ul class="recipes">
 <li><a href="recipes/desserts/basic-berliner-incomplete.html"><span class="recipe-name">Basic Berliner (Incomplete)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/desserts/best-white-chocolate-and-macadamia-cookies.html"><span class="recipe-name">Best White Chocolate and Macadamia Cookies</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sides/best-white-chocolate-and-macadamia-cookies.html"><span class="recipe-name">Best White Chocolate and Macadamia Cookies</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -285,7 +284,7 @@
 <li><a href="recipes/desserts/wonderful-stuff.html"><span class="recipe-name">Wonderful Stuff</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/desserts/yeast-raised-doughnuts-susan-reid.html"><span class="recipe-name">Yeast-Raised Doughnuts (Susan Reid)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 </ul>
-<h3 style="color:var(--muted);margin-top:18px">🎂 Cakes</h3>
+<h3 class="subcategory-title browse-color-0">🎂 Cakes</h3>
 <ul class="recipes">
 <li><a href="recipes/desserts/cakes/a-very-berry-strawberry-bunt-cake.html"><span class="recipe-name">A Very Berry Strawberry Bunt Cake</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/desserts/cakes/luscious-four-layer-pumpkin-cake.html"><span class="recipe-name">Luscious Four-Layer Pumpkin Cake</span><span class="tag html">html</span></a></li>
@@ -297,13 +296,13 @@
 <li><a href="recipes/desserts/cakes/white-chocolate-raspberry-cake-incomplete.html"><span class="recipe-name">White Chocolate Raspberry Cake (Incomplete)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/desserts/cakes/white-texas-sheet-cake.html"><span class="recipe-name">White Texas Sheet Cake</span><span class="tag html">html</span></a></li>
 </ul>
-<h3 style="color:var(--muted);margin-top:18px">🍬 Candies</h3>
+<h3 class="subcategory-title browse-color-1">🍬 Candies</h3>
 <ul class="recipes">
 <li><a href="recipes/desserts/candies/chocolate-truffles.html"><span class="recipe-name">Chocolate Truffles</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/desserts/candies/microwave-praline-candy.html"><span class="recipe-name">Microwave Praline Candy</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/desserts/candies/sees-fudge.html"><span class="recipe-name">See&#x27;s Fudge</span><span class="tag html">html</span></a></li>
 </ul>
-<h3 style="color:var(--muted);margin-top:18px">🍪 Cookies</h3>
+<h3 class="subcategory-title browse-color-2">🍪 Cookies</h3>
 <ul class="recipes">
 <li><a href="recipes/desserts/cookies/almond-joy-cookies.html"><span class="recipe-name">Almond Joy Cookies</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/desserts/cookies/brown-butter-blondies-with-caramel-almonds.html"><span class="recipe-name">Brown-Butter Blondies With Caramel Almonds</span><span class="tag html">html</span></a></li>
@@ -330,13 +329,13 @@
 <li><a href="recipes/desserts/cookies/shakeology-no-bake-cookies.html"><span class="recipe-name">Shakeology No-Bake Cookies</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/desserts/cookies/swig-sugar-cookies.html"><span class="recipe-name">Swig Sugar Cookies</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 </ul>
-<h3 style="color:var(--muted);margin-top:18px">🥧 Pies</h3>
+<h3 class="subcategory-title browse-color-3">🥧 Pies</h3>
 <ul class="recipes">
 <li><a href="recipes/desserts/pies/ivy-house-southern-pecan-pie.html"><span class="recipe-name">Ivy House Southern Pecan Pie</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/desserts/pies/peanut-butter-pie.html"><span class="recipe-name">Peanut Butter Pie</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/desserts/pies/peanut-butter-pie-chunky-peanut-butter.html"><span class="recipe-name">Peanut Butter Pie (Chunky Peanut Butter)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/desserts/pies/samoa-pie.html"><span class="recipe-name">Samoa Pie</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-drinks"><summary class="cat-title"><span class="cat-title-icon">🥤</span><span class="cat-title-name">Drinks</span><span class="cat-title-count">8</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-7" id="cat-drinks"><summary class="cat-title"><span class="cat-title-icon">🥤</span><span class="cat-title-name">Drinks</span><span class="cat-title-count">8</span></summary><ul class="recipes">
 <li><a href="recipes/drinks/chocolate-peanut-butter-protein-smoothie.html"><span class="recipe-name">Chocolate Peanut Butter Protein Smoothie</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/drinks/copycat-chick-fil-a-frosted-lemonade.html"><span class="recipe-name">CopyCat Chick-fil-A Frosted Lemonade</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/drinks/disgusting-potion.html"><span class="recipe-name">Disgusting Potion</span><span class="tag html">html</span></a></li>
@@ -345,11 +344,11 @@
 <li><a href="recipes/drinks/root-beer.html"><span class="recipe-name">Root Beer</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/drinks/volcanic-punch.html"><span class="recipe-name">Volcanic Punch</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/drinks/wassail.html"><span class="recipe-name">Wassail</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-fruit"><summary class="cat-title"><span class="cat-title-icon">🍓</span><span class="cat-title-name">Fruit</span><span class="cat-title-count">3</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-0" id="cat-fruit"><summary class="cat-title"><span class="cat-title-icon">🍓</span><span class="cat-title-name">Fruit</span><span class="cat-title-count">3</span></summary><ul class="recipes">
 <li><a href="recipes/fruit/fruit-compote.html"><span class="recipe-name">Fruit Compote</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/fruit/strawberry-kiwi-salad-with-basil.html"><span class="recipe-name">Strawberry-Kiwi Salad With Basil</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/fruit/summer-peach-fruit-salad.html"><span class="recipe-name">Summer Peach Fruit Salad</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-luau"><summary class="cat-title"><span class="cat-title-icon">🌺</span><span class="cat-title-name">Luau</span><span class="cat-title-count">9</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-1" id="cat-luau"><summary class="cat-title"><span class="cat-title-icon">🌺</span><span class="cat-title-name">Luau</span><span class="cat-title-count">9</span></summary><ul class="recipes">
 <li><a href="recipes/luau/aloha-sweet-potatoes.html"><span class="recipe-name">Aloha Sweet Potatoes</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/luau/chicken-luau.html"><span class="recipe-name">Chicken Luau</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/luau/haupia.html"><span class="recipe-name">Haupia</span><span class="tag html">html</span></a></li>
@@ -359,14 +358,14 @@
 <li><a href="recipes/luau/pineapple-upside-down-cake.html"><span class="recipe-name">Pineapple Upside-Down Cake</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/luau/teriyaki-chicken.html"><span class="recipe-name">Teriyaki Chicken</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/luau/volcanic-punch.html"><span class="recipe-name">Volcanic Punch</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-main-dishes"><summary class="cat-title"><span class="cat-title-icon">🍽</span><span class="cat-title-name">Main Dishes</span><span class="cat-title-count">1</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-2" id="cat-main-dishes"><summary class="cat-title"><span class="cat-title-icon">🍽</span><span class="cat-title-name">Main Dishes</span><span class="cat-title-count">1</span></summary><ul class="recipes">
 <li><a href="recipes/desserts/sophies-shepherds-pie.html"><span class="recipe-name">Sophie&#x27;s Shepherd&#x27;s Pie</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-other"><summary class="cat-title"><span class="cat-title-icon">📄</span><span class="cat-title-name">Other</span><span class="cat-title-count">4</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-3" id="cat-other"><summary class="cat-title"><span class="cat-title-icon">📄</span><span class="cat-title-name">Other</span><span class="cat-title-count">4</span></summary><ul class="recipes">
 <li><a href="recipes/other/healthy-snack-ideas.html"><span class="recipe-name">Healthy Snack Ideas</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/other/jamie-oliver-the-naked-chef-2.html"><span class="recipe-name">Jamie Oliver The Naked Chef 2</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/other/play-dough-recipe.html"><span class="recipe-name">Play Dough Recipe</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/other/quick-delicious-dinner-ideas.html"><span class="recipe-name">Quick &amp; Delicious Dinner Ideas</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-pasta"><summary class="cat-title"><span class="cat-title-icon">🍝</span><span class="cat-title-name">Pasta</span><span class="cat-title-count">8</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-4" id="cat-pasta"><summary class="cat-title"><span class="cat-title-icon">🍝</span><span class="cat-title-name">Pasta</span><span class="cat-title-count">8</span></summary><ul class="recipes">
 <li><a href="recipes/pasta/basil-lemon-pasta-salad.html"><span class="recipe-name">Basil Lemon Pasta Salad</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/pasta/jacks-famous-italian-spaghetti.html"><span class="recipe-name">Jack&#x27;s Famous Italian Spaghetti</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/pasta/mac-n-cheese-no-bake-edition.html"><span class="recipe-name">Mac N Cheese (No Bake Edition)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -375,7 +374,7 @@
 <li><a href="recipes/pasta/pesto-cavatappi.html"><span class="recipe-name">Pesto Cavatappi</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/pasta/pflomms-pfetuccine-alpfredo.html"><span class="recipe-name">Pflomms Pfetuccine Alpfredo</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/pasta/quick-chicken-pad-thai.html"><span class="recipe-name">Quick Chicken Pad Thai</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-pork"><summary class="cat-title"><span class="cat-title-icon">🥓</span><span class="cat-title-name">Pork</span><span class="cat-title-count">10</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-5" id="cat-pork"><summary class="cat-title"><span class="cat-title-icon">🥓</span><span class="cat-title-name">Pork</span><span class="cat-title-count">10</span></summary><ul class="recipes">
 <li><a href="recipes/pork/cafe-rio-pork.html"><span class="recipe-name">Cafe Rio Pork</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/pork/cajun-pork-chops.html"><span class="recipe-name">Cajun Pork Chops</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/pork/crockpot-bbq-ribs.html"><span class="recipe-name">Crockpot BBQ Ribs</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -386,7 +385,7 @@
 <li><a href="recipes/sides/tacos-al-pastor-3-methods.html"><span class="recipe-name">Tacos al Pastor (3 Methods)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/pork/wahoos-hawaiian-pork-bowls.html"><span class="recipe-name">Wahoo&#x27;s Hawaiian Pork Bowls</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/pork/walnut-crusted-pork-chops-with-wild-rice.html"><span class="recipe-name">Walnut Crusted Pork Chops With Wild Rice</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-salads"><summary class="cat-title"><span class="cat-title-icon">🥗</span><span class="cat-title-name">Salads</span><span class="cat-title-count">18</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-6" id="cat-salads"><summary class="cat-title"><span class="cat-title-icon">🥗</span><span class="cat-title-name">Salads</span><span class="cat-title-count">18</span></summary><ul class="recipes">
 <li><a href="recipes/salads/aunt-reginas-cranberry-salad.html"><span class="recipe-name">Aunt Regina&#x27;s Cranberry Salad</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/salads/basil-lemon-pasta-salad.html"><span class="recipe-name">Basil Lemon Pasta Salad</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/salads/caprese-avocado-salad.html"><span class="recipe-name">Caprese Avocado Salad</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -405,12 +404,12 @@
 <li><a href="recipes/salads/mediterranean-three-bean-salad-high-protein-high-fiber.html"><span class="recipe-name">Mediterranean Three Bean Salad (High Protein, High Fiber)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/salads/raspberry-spinach-salad.html"><span class="recipe-name">Raspberry Spinach Salad</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/salads/summer-peach-fruit-salad.html"><span class="recipe-name">Summer Peach Fruit Salad</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-sandwiches"><summary class="cat-title"><span class="cat-title-icon">🥪</span><span class="cat-title-name">Sandwiches</span><span class="cat-title-count">4</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-7" id="cat-sandwiches"><summary class="cat-title"><span class="cat-title-icon">🥪</span><span class="cat-title-name">Sandwiches</span><span class="cat-title-count">4</span></summary><ul class="recipes">
 <li><a href="recipes/sandwiches/grilled-chicken-pesto-panini.html"><span class="recipe-name">Grilled Chicken &amp; Pesto Panini</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sandwiches/reuben-sandwich.html"><span class="recipe-name">Reuben Sandwich</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sandwiches/spicy-pickle-gobbler.html"><span class="recipe-name">Spicy Pickle Gobbler</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sandwiches/spinach-feta-croissants.html"><span class="recipe-name">Spinach Feta Croissants</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-sauces-dips"><summary class="cat-title"><span class="cat-title-icon">🥫</span><span class="cat-title-name">Sauces  &amp; Dips</span><span class="cat-title-count">43</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-0" id="cat-sauces-dips"><summary class="cat-title"><span class="cat-title-icon">🥫</span><span class="cat-title-name">Sauces  &amp; Dips</span><span class="cat-title-count">43</span></summary><ul class="recipes">
 <li><a href="recipes/sauces-dips/authentic-homemade-ranchero-sauce-recipe.html"><span class="recipe-name">Authentic Homemade Ranchero Sauce Recipe</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sauces-dips/avocado-salsa.html"><span class="recipe-name">Avocado Salsa</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/sauces-dips/bbq-sauce.html"><span class="recipe-name">Bbq Sauce</span><span class="tag html">html</span></a></li>
@@ -454,7 +453,7 @@
 <li><a href="recipes/sauces-dips/vanilla-bean-paste.html"><span class="recipe-name">Vanilla Bean Paste</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sauces-dips/warm-chocolate-sauce.html"><span class="recipe-name">Warm Chocolate Sauce</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/sauces-dips/white-pizza-sauce-recipe-quick-easy.html"><span class="recipe-name">White Pizza Sauce Recipe (Quick &amp; Easy)</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-seafood"><summary class="cat-title"><span class="cat-title-icon">🦐</span><span class="cat-title-name">Seafood</span><span class="cat-title-count">28</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-1" id="cat-seafood"><summary class="cat-title"><span class="cat-title-icon">🦐</span><span class="cat-title-name">Seafood</span><span class="cat-title-count">28</span></summary><ul class="recipes">
 <li><a href="recipes/seafood/best-easy-healthy-baked-salmon.html"><span class="recipe-name">Best Easy Healthy Baked Salmon</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/seafood/best-shrimp-boil-recipe.html"><span class="recipe-name">BEST Shrimp Boil Recipe!</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/seafood/broiled-tilapia-parmesan.html"><span class="recipe-name">Broiled Tilapia Parmesan</span><span class="tag html">html</span></a></li>
@@ -483,7 +482,7 @@
 <li><a href="recipes/seafood/spicy-shrimp-tacos-with-avocado-crema.html"><span class="recipe-name">Spicy Shrimp Tacos with Avocado Crema</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/seafood/stuffed-salmon.html"><span class="recipe-name">Stuffed Salmon</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/seafood/thai-coconut-shrimp.html"><span class="recipe-name">Thai Coconut Shrimp</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-sides"><summary class="cat-title"><span class="cat-title-icon">🍚</span><span class="cat-title-name">Sides</span><span class="cat-title-count">44</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-2" id="cat-sides"><summary class="cat-title"><span class="cat-title-icon">🍚</span><span class="cat-title-name">Sides</span><span class="cat-title-count">44</span></summary><ul class="recipes">
 <li><a href="recipes/sides/arroz-con-gandules.html"><span class="recipe-name">Arroz Con Gandules</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/sides/black-eyed-pea-baked-squash.html"><span class="recipe-name">Black-Eyed Pea Baked Squash</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/sides/brazilan-style-black-beans-in-pressure-cooker.html"><span class="recipe-name">Brazilan Style Black Beans in Pressure Cooker</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -528,7 +527,7 @@
 <li><a href="recipes/vegetarian-tofu/thai-sticky-rice.html"><span class="recipe-name">Thai Sticky Rice</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/sides/the-best-asparagus-in-under-10-minutes.html"><span class="recipe-name">The Best Asparagus in Under 10 Minutes</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/sides/tonyas-baked-beans.html"><span class="recipe-name">Tonya&#x27;s Baked Beans</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-snacks"><summary class="cat-title"><span class="cat-title-icon">🍿</span><span class="cat-title-name">Snacks</span><span class="cat-title-count">9</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-3" id="cat-snacks"><summary class="cat-title"><span class="cat-title-icon">🍿</span><span class="cat-title-name">Snacks</span><span class="cat-title-count">9</span></summary><ul class="recipes">
 <li><a href="recipes/soups/10-minute-chili-lime-almonds.html"><span class="recipe-name">10-Minute Chili Lime Almonds</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/snacks/aunt-reginas-granola.html"><span class="recipe-name">Aunt Regina&#x27;s Granola</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/snacks/energy-bars.html"><span class="recipe-name">Energy Bars</span><span class="tag html">html</span></a></li>
@@ -538,7 +537,7 @@
 <li><a href="recipes/snacks/pumpkin-seeds.html"><span class="recipe-name">Pumpkin Seeds</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/snacks/soft-pretzel-bites.html"><span class="recipe-name">Soft Pretzel Bites</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/snacks/sweet-and-salty-peanut-butter-pretzel-bites.html"><span class="recipe-name">Sweet and Salty Peanut Butter Pretzel Bites</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
-</ul></details><details class="cat-section" id="cat-soups"><summary class="cat-title"><span class="cat-title-icon">🍲</span><span class="cat-title-name">Soups</span><span class="cat-title-count">12</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-4" id="cat-soups"><summary class="cat-title"><span class="cat-title-icon">🍲</span><span class="cat-title-name">Soups</span><span class="cat-title-count">12</span></summary><ul class="recipes">
 <li><a href="recipes/beef/african-peanut-soup.html"><span class="recipe-name">African Peanut Soup</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/soups/bennigans-ultimate-baked-potato-soup.html"><span class="recipe-name">Bennigans Ultimate Baked Potato Soup</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/sides/best-copycat-zuppa-toscana-recipe.html"><span class="recipe-name">BEST Copycat Zuppa Toscana Recipe</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
@@ -551,9 +550,9 @@
 <li><a href="recipes/breads/slow-cooker-chicken-tortilla-soup.html"><span class="recipe-name">Slow Cooker Chicken Tortilla Soup</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/soups/soup-nazi.html"><span class="recipe-name">Soup Nazi</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/soups/tortellini-soup.html"><span class="recipe-name">Tortellini Soup</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-turkey"><summary class="cat-title"><span class="cat-title-icon">🦃</span><span class="cat-title-name">Turkey</span><span class="cat-title-count">1</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-5" id="cat-turkey"><summary class="cat-title"><span class="cat-title-icon">🦃</span><span class="cat-title-name">Turkey</span><span class="cat-title-count">1</span></summary><ul class="recipes">
 <li><a href="recipes/turkey/apple-cider-brined-turkey.html"><span class="recipe-name">Apple Cider-Brined Turkey</span><span class="tag html">html</span></a></li>
-</ul></details><details class="cat-section" id="cat-vegetarian-tofu"><summary class="cat-title"><span class="cat-title-icon">🥦</span><span class="cat-title-name">Vegetarian (Tofu)</span><span class="cat-title-count">5</span></summary><ul class="recipes">
+</ul></details><details class="cat-section browse-color-6" id="cat-vegetarian-tofu"><summary class="cat-title"><span class="cat-title-icon">🥦</span><span class="cat-title-name">Vegetarian (Tofu)</span><span class="cat-title-count">5</span></summary><ul class="recipes">
 <li><a href="recipes/sides/chunky-portabella-veggie-burgers.html"><span class="recipe-name">Chunky Portabella Veggie Burgers</span><span class="tag html">html</span> <span class="tag new">NEW</span></a></li>
 <li><a href="recipes/vegetarian-tofu/herb-marinated-fresh-mozzarella-wraps.html"><span class="recipe-name">Herb-Marinated Fresh Mozzarella Wraps</span><span class="tag html">html</span></a></li>
 <li><a href="recipes/vegetarian-tofu/marinated-grilled-mushrooms.html"><span class="recipe-name">Marinated &amp; Grilled Mushrooms</span><span class="tag html">html</span></a></li>
@@ -563,229 +562,6 @@
   </div>
 </main>
 <footer class="site-footer">Made for our family • 425 recipes • <a href="admin/">Manage recipes</a></footer>
-<script>
-(function(){
-  var RECIPES = [];
-  var INGREDIENTS = [];
-  var selected = [];
-  var MAX_SELECTED = 10;
-  var activeSuggestIdx = -1;
-
-  var panel = document.getElementById('wdyh');
-  var head = document.getElementById('wdyh-head');
-  var body = document.getElementById('wdyh-body');
-  var input = document.getElementById('wdyh-input');
-  var suggest = document.getElementById('wdyh-suggest');
-  var chips = document.getElementById('wdyh-chips');
-  var matches = document.getElementById('wdyh-matches');
-  var clearBtn = document.getElementById('wdyh-clear');
-  var count = document.getElementById('wdyh-count');
-
-  if (!panel) return;
-
-  // Collapsible
-  head.addEventListener('click', function(){
-    var open = panel.getAttribute('data-open') === 'true';
-    panel.setAttribute('data-open', open ? 'false' : 'true');
-  });
-
-  function loadData(){
-    return Promise.all([
-      fetch('recipes_index.json').then(function(r){return r.json();}),
-      fetch('ingredients_master.json').then(function(r){return r.json();})
-    ]).then(function(arr){
-      RECIPES = arr[0];
-      INGREDIENTS = arr[1];
-      input.disabled = false;
-      input.placeholder = 'Type an ingredient (e.g. chicken, eggs, flour)...';
-    }).catch(function(){
-      input.placeholder = 'Could not load ingredient data';
-    });
-  }
-  loadData();
-
-  function updateCount(){
-    if (count) count.textContent = selected.length + ' / ' + MAX_SELECTED;
-    if (input) {
-      input.disabled = selected.length >= MAX_SELECTED;
-      if (input.disabled) input.placeholder = 'Maximum ' + MAX_SELECTED + ' ingredients selected';
-    }
-  }
-
-  function renderChips(){
-    chips.innerHTML = '';
-    selected.forEach(function(name, i){
-      var chip = document.createElement('span');
-      chip.className = 'wdyh-chip';
-      chip.textContent = name;
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.setAttribute('aria-label', 'Remove ' + name);
-      btn.innerHTML = '&times;';
-      btn.addEventListener('click', function(){
-        selected.splice(i, 1);
-        renderChips();
-        renderMatches();
-        updateCount();
-      });
-      chip.appendChild(btn);
-      chips.appendChild(chip);
-    });
-  }
-
-  function renderSuggest(){
-    var q = input.value.trim().toLowerCase();
-    suggest.innerHTML = '';
-    activeSuggestIdx = -1;
-    if (!q || selected.length >= MAX_SELECTED){
-      suggest.classList.remove('active');
-      return;
-    }
-    var pool = INGREDIENTS
-      .filter(function(x){ return x.name.indexOf(q) !== -1 && selected.indexOf(x.name) === -1; })
-      .slice(0, 12);
-    if (!pool.length){
-      var empty = document.createElement('div');
-      empty.className = 'wdyh-empty';
-      empty.textContent = 'No matching ingredients';
-      suggest.appendChild(empty);
-      suggest.classList.add('active');
-      return;
-    }
-    pool.forEach(function(x, i){
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('data-name', x.name);
-      b.innerHTML = '<span>' + x.name + '</span><span class="wdyh-count">' + x.count + '</span>';
-      b.addEventListener('click', function(){ addIngredient(x.name); });
-      suggest.appendChild(b);
-    });
-    suggest.classList.add('active');
-  }
-
-  function addIngredient(name){
-    if (selected.length >= MAX_SELECTED) return;
-    if (selected.indexOf(name) !== -1) return;
-    selected.push(name);
-    input.value = '';
-    renderChips();
-    renderSuggest();
-    renderMatches();
-    updateCount();
-    input.focus();
-  }
-
-  function renderMatches(){
-    if (!selected.length){
-      matches.innerHTML = '<div class="wdyh-empty-state">Pick some ingredients above to see what you can make!</div>';
-      return;
-    }
-    var sel = new Set(selected);
-    var scored = RECIPES.map(function(r){
-      var ings = r.ingredients || [];
-      if (!ings.length) return null;
-      var have = 0, miss = [];
-      ings.forEach(function(ing){
-        if (sel.has(ing)) have++; else miss.push(ing);
-      });
-      return { r: r, have: have, miss: miss, total: ings.length, ratio: have / ings.length };
-    }).filter(function(x){ return x && x.have > 0; });
-
-    scored.sort(function(a, b){
-      if (b.ratio !== a.ratio) return b.ratio - a.ratio;
-      if (a.miss.length !== b.miss.length) return a.miss.length - b.miss.length;
-      return window.RecipesApp.compareTitles(a.r.title, b.r.title);
-    });
-
-    var full = scored.filter(function(x){ return x.miss.length === 0; });
-    var partial = scored.filter(function(x){ return x.miss.length > 0; }).slice(0, 20);
-
-    var html = '';
-    if (full.length){
-      html += '<h3>You can make these now (' + full.length + ')</h3>';
-      full.forEach(function(x){ html += matchCard(x, true); });
-    }
-    if (partial.length){
-      html += '<h3>Close — missing a few ingredients</h3>';
-      partial.forEach(function(x){ html += matchCard(x, false); });
-    }
-    if (!html){
-      html = '<div class="wdyh-empty-state">No recipes match those ingredients yet. Try adding more!</div>';
-    }
-    matches.innerHTML = html;
-  }
-
-  function matchCard(x, full){
-    var pct = Math.round(x.ratio * 100);
-    var need = '';
-    if (!full){
-      var preview = x.miss.slice(0, 5).map(function(m){ return '<span class="miss">' + escapeHtml(m) + '</span>'; }).join(', ');
-      var more = x.miss.length > 5 ? ' (+' + (x.miss.length - 5) + ' more)' : '';
-      need = '<div class="wdyh-match-need">Need: ' + preview + more + '</div>';
-    } else {
-      need = '<div class="wdyh-match-need"><span class="have">All ' + x.total + ' ingredients ✓</span></div>';
-    }
-    return '<a class="wdyh-match" href="' + x.r.url + '">'
-      + '<div class="wdyh-match-top">'
-        + '<span class="wdyh-match-title">' + escapeHtml(x.r.title) + '</span>'
-        + '<span class="wdyh-match-cat">' + escapeHtml(x.r.category) + '</span>'
-        + '<span class="wdyh-match-score' + (full ? '' : ' partial') + '">' + pct + '%</span>'
-      + '</div>'
-      + need
-      + '</a>';
-  }
-
-  function escapeHtml(s){
-    return String(s).replace(/[&<>"']/g, function(c){
-      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
-    });
-  }
-
-  input.addEventListener('input', renderSuggest);
-  input.addEventListener('keydown', function(e){
-    var btns = suggest.querySelectorAll('button');
-    if (e.key === 'ArrowDown'){
-      e.preventDefault();
-      activeSuggestIdx = Math.min(activeSuggestIdx + 1, btns.length - 1);
-      btns.forEach(function(b, i){ b.classList.toggle('active', i === activeSuggestIdx); });
-    } else if (e.key === 'ArrowUp'){
-      e.preventDefault();
-      activeSuggestIdx = Math.max(activeSuggestIdx - 1, 0);
-      btns.forEach(function(b, i){ b.classList.toggle('active', i === activeSuggestIdx); });
-    } else if (e.key === 'Enter'){
-      e.preventDefault();
-      var pick = activeSuggestIdx >= 0 ? btns[activeSuggestIdx] : btns[0];
-      if (pick) addIngredient(pick.getAttribute('data-name'));
-    } else if (e.key === 'Escape'){
-      suggest.classList.remove('active');
-    } else if (e.key === 'Backspace' && !input.value && selected.length){
-      selected.pop();
-      renderChips();
-      renderMatches();
-      updateCount();
-    }
-  });
-
-  document.addEventListener('click', function(e){
-    if (!panel.contains(e.target)) suggest.classList.remove('active');
-  });
-
-  if (clearBtn){
-    clearBtn.addEventListener('click', function(){
-      selected = [];
-      input.value = '';
-      renderChips();
-      renderSuggest();
-      renderMatches();
-      updateCount();
-    });
-  }
-
-  renderChips();
-  renderMatches();
-  updateCount();
-})();
-</script>
 <script>
 (function(){
   var KEY = 'recipesViewedNew';
