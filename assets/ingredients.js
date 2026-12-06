@@ -71,11 +71,13 @@
         '</span><span class="wdyh-match-cat">' + escapeHtml(recipe.category) +
         '</span><span class="wdyh-match-score' + (row.missing.length ? ' partial' : '') + '">' +
         Math.round(row.have / row.total * 100) + '%</span></span>' +
+        '<span class="rating-card" data-rating-card data-rating-url="' + escapeHtml(recipe.url) + '">Not rated</span>' +
         '<span class="wdyh-match-need">' + need + '</span></a>';
     }
     var html = full.length ? "<h3>All indexed ingredients selected (" + full.length + ")</h3>" + full.map(card).join("") : "";
     if (partial.length) html += "<h3>Close — missing ingredients</h3>" + partial.map(card).join("");
     matches.innerHTML = html || '<div class="wdyh-empty-state">No recipes match those ingredients yet.</div>';
+    window.RecipesRatings.refreshCards();
   }
   function renderGroups(data) {
     var categorized = new Map(groups.map(function (group) { return [group[0], []]; }));

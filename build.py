@@ -1348,6 +1348,7 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
+<script src="assets/ratings.js" defer></script>
 <script src="assets/index.js" defer></script>
 <script src="assets/ingredients.js" defer></script>
 </head><body class="home-page">
@@ -1411,6 +1412,16 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
     </div>
   </dialog>
   {new_banner}
+  <details class="rating-backup" id="rating-backup">
+    <summary>Back up or restore recipe ratings</summary>
+    <p>Ratings are saved in this browser on this device. Clearing browser data can remove them. Export a backup to keep or move them to another device; importing merges ratings and replaces matching ratings on this device.</p>
+    <div class="rating-backup-actions">
+      <button class="action-btn" type="button" data-rating-export>Export ratings</button>
+      <label for="rating-import">Import ratings (JSON)</label>
+      <input id="rating-import" type="file" accept=".json,application/json" data-rating-import>
+    </div>
+    <p class="rating-message" role="status" aria-live="polite" data-rating-backup-status></p>
+  </details>
   {wdyh_panel}
   <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
   <div id="results" class="search-results"><ul id="results-list"></ul></div>
@@ -1605,7 +1616,8 @@ def _recipe_li(r: dict) -> str:
     new_badge = ' <span class="tag new">NEW</span>' if r.get("new") else ''
     return (
         f'<li><a href="{escape(r["url"])}"><span class="recipe-name">{escape(r["title"])}</span>'
-        f'<span class="tag {t}">{t}</span>{new_badge}</a></li>'
+        f'<span class="tag {t}">{t}</span>{new_badge}'
+        f'<span class="rating-card" data-rating-card data-rating-url="{escape(r["url"])}">Not rated</span></a></li>'
     )
 
 
@@ -1633,6 +1645,7 @@ def render_new_page(recipes: list[dict], new_count: int) -> str:
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
+<script src="assets/ratings.js" defer></script>
 </head><body class="new-page">
 <a class="skip-link" href="#main-content">Skip to new recipes</a>
 <header class="site-header"><div class="header-inner header-simple">
@@ -1682,6 +1695,7 @@ def render_recipe_page(title: str, category: str, sub: str, body: str, url: str 
 <link rel="icon" href="{root}favicon.svg">
 <link rel="stylesheet" href="{root}assets/site.css">
 <script src="{root}assets/site.js" defer></script>
+<script src="{root}assets/ratings.js" defer></script>
 <script src="{root}assets/recipe.js" defer></script>
 </head><body class="recipe-page" data-food-family="{family}" data-recipe-title="{escape(title)}" data-recipe-category="{escape(category)}" data-root="{root}">
 <a class="skip-link" href="#main-content">Skip to recipe</a>
@@ -1696,6 +1710,16 @@ def render_recipe_page(title: str, category: str, sub: str, body: str, url: str 
   <div class="crumbs">{crumbs}</div>
   <div class="recipe-title-row"><h1 class="page-title">{escape(title)}</h1></div>
   <p class="food-family-label">{escape(family_label)}{(' <span aria-hidden="true">&middot;</span> ' + escape(category_label)) if category_label else ''}</p>
+  <section class="recipe-rating" data-rating-editor data-rating-url="{escape(url)}" aria-labelledby="rating-heading">
+    <h2 id="rating-heading">Your rating</h2>
+    <fieldset class="rating-stars">
+      <legend>Rate this recipe from 1 to 5 stars</legend>
+      {''.join(f'<label><input type="radio" name="recipe-rating" value="{n}"><span class="star" aria-hidden="true">☆</span><span class="sr-only">{n} star{"s" if n != 1 else ""}</span></label>' for n in range(1, 6))}
+    </fieldset>
+    <button class="action-btn" type="button" data-rating-clear>Clear rating</button>
+    <p class="rating-message" role="status" aria-live="polite" data-rating-status></p>
+    <p class="rating-note">Saved in this browser on this device. Clearing browser data can remove ratings. <a href="{root}index.html#rating-backup">Back up or restore ratings</a>.</p>
+  </section>
   <div class="recipe-toolbar" aria-label="Recipe tools">
     <button class="action-btn" type="button" data-favorite data-title="{escape(title)}" data-category="{escape(category)}" aria-pressed="false"><span data-favorite-icon aria-hidden="true">♡</span><span class="button-label" data-favorite-label>Save</span></button>
     <button class="action-btn" type="button" data-cook-mode aria-pressed="false"><span aria-hidden="true">◉</span><span class="button-label">Cook mode</span></button>

@@ -62,6 +62,13 @@ from the actual recipes into filterable checkboxes, with an Other group for name
 that cannot be classified. Matching uses the existing ingredient index, which may
 be incomplete; consult the recipe before cooking. Selections are temporary.
 
+Recipe ratings are saved in this browser on this device, separately from checklist
+progress. They are not synced automatically and can be lost when browser data is
+cleared. Use the home page's Export ratings control to download a JSON backup;
+Import ratings merges a backup and replaces ratings for matching recipe URLs.
+Backups do not contain checklist or favorite data. The site validates imports
+and reports storage errors rather than claiming a failed save succeeded.
+
 The Appearance menu offers eight palettes (Autumn, Winter, Spring, Summer, Ocean,
 Lavender, Terracotta and Forest), each with an independent light/dark mode and
 animation preference saved in this browser. Preferences are applied before the

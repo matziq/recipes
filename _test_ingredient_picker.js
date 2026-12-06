@@ -32,7 +32,8 @@ async function main() {
   ids.wdyh.setAttribute("data-open", "false");
   const context = {
     document: { getElementById: id => ids[id], createElement: tag => new Element(tag) },
-    window: { RecipesApp: { compareTitles: (a, b) => a.localeCompare(b) } },
+    window: { RecipesApp: { compareTitles: (a, b) => a.localeCompare(b) },
+      RecipesRatings: { refreshCards() {} } },
     fetch: async path => ({ ok: true, json: async () => path === "recipes_index.json" ? recipes : ingredients }),
     console, Set, Map
   };

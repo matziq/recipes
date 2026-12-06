@@ -81,6 +81,7 @@
     return '<li><a href="' + escapeHtml(recipe.url) + '">' +
       '<span>' + escapeHtml(recipe.title) + "</span> " + badge +
       '<div class="meta">' + escapeHtml(recipe.category) + sub + "</div>" +
+      '<span class="rating-card" data-rating-card data-rating-url="' + escapeHtml(recipe.url) + '">Not rated</span>' +
       "</a></li>";
   }
 
@@ -113,6 +114,7 @@
     list.innerHTML = matches.length
       ? matches.map(cardMarkup).join("")
       : '<li class="empty">No recipes matched. Try a category, ingredient, or shorter phrase.</li>';
+    window.RecipesRatings.refreshCards();
     browse.hidden = true;
     collection.classList.remove("active");
     results.classList.add("active");
@@ -145,6 +147,7 @@
         return '<article class="collection-card"><a href="' + escapeHtml(recipe.url) + '">' +
           escapeHtml(recipe.title) +
           '<div class="collection-meta">' + escapeHtml(recipe.category || "") + "</div>" +
+          '<span class="rating-card" data-rating-card data-rating-url="' + escapeHtml(recipe.url) + '">Not rated</span>' +
           "</a></article>";
       }).join("")
       : '<div class="empty-state">' +
@@ -152,6 +155,7 @@
           ? "No favorites yet. Open a recipe and tap the heart to save it here."
           : "Recipes you open will appear here for quick access.") +
         "</div>";
+    window.RecipesRatings.refreshCards();
     q.value = "";
     results.classList.remove("active");
     browse.hidden = true;

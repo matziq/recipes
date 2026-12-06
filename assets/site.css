@@ -430,6 +430,7 @@ button { touch-action: manipulation; }
 }
 .recipes a {
   display: flex;
+  flex-wrap: wrap;
   min-height: 54px;
   align-items: center;
   gap: 7px;
@@ -441,6 +442,41 @@ button { touch-action: manipulation; }
 }
 .recipes a:hover { background: var(--cp-accent-soft); color: var(--cp-accent); }
 .recipes .recipe-name { min-width: 0; flex: 1; }
+.rating-card { color: var(--cp-text-muted); font-size: 0.8rem; font-weight: 650; white-space: nowrap; }
+.recipes .rating-card { flex-basis: 100%; }
+.recipe-rating, .rating-backup {
+  margin: 0 0 18px;
+  padding: 14px;
+  border: 1px solid var(--cp-border);
+  border-radius: 12px;
+  background: var(--cp-surface);
+  color: var(--cp-text);
+}
+.recipe-rating h2 { margin: 0; font-size: 1.05rem; }
+.rating-stars { display: flex; gap: 2px; margin: 4px 0 8px; padding: 0; border: 0; }
+.rating-stars legend { font-size: 0.9rem; }
+.rating-stars label {
+  position: relative;
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: var(--cp-text);
+  cursor: pointer;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+.rating-stars label:focus-within { outline: 2px solid var(--cp-accent); outline-offset: 2px; }
+.rating-stars input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.rating-stars label:hover { background: var(--cp-accent-soft); }
+.rating-note, .rating-backup p { color: var(--cp-text-muted); font-size: 0.9rem; }
+.rating-backup > summary { font-weight: 700; cursor: pointer; }
+.rating-backup-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.rating-backup-actions input { max-width: 100%; }
+.rating-message:empty { display: none; }
+@media print { .recipe-rating, .rating-backup { display: none; } }
 .tag {
   display: inline-flex;
   flex: 0 0 auto;
