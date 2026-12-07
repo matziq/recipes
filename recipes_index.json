@@ -37,12 +37,12 @@
     "url": "recipes/appetizers/blazing-monster-eyes.html",
     "type": "html",
     "ingredients": [
-      "t softened butter",
-      "t paprika",
+      "butter",
+      "paprika",
       "cayenne pepper",
-      "c extra sharp cheddar",
-      "c mild cheddar cheese",
-      "c flour",
+      "sharp cheddar cheese",
+      "mild cheddar cheese",
+      "flour",
       "black olive",
       "chunks of pepperoni"
     ]
@@ -73,7 +73,7 @@
       "avocado",
       "lime juice",
       "cilantro",
-      "garlic",
+      "cloves garlic",
       "serrano chili",
       "salt"
     ]
@@ -129,7 +129,7 @@
     "ingredients": [
       "spinach",
       "artichoke heart",
-      "garlic",
+      "cloves garlic",
       "mayonnaise",
       "cream cheese",
       "lemon juice",
@@ -199,7 +199,7 @@
       "red bell pepper",
       "olive oil",
       "spinach leaves fresh or",
-      "garlic",
+      "cloves minced garlic",
       "basil",
       "kosher salt",
       "black pepper",
@@ -244,8 +244,9 @@
       "serrano chili peppers adjust",
       "with a jalape o",
       "tomatillo",
-      "garlic",
+      "cloves of garlic",
       "kosher salt",
+      "clove of garlic",
       "half-and-half",
       "velveeta queso blanco",
       "butter",
@@ -331,13 +332,13 @@
       "beef",
       "bread crumb",
       "egg",
-      "t onion salt",
-      "t garlic salt",
-      "t italian seasoning",
-      "t thyme",
+      "onion salt",
+      "garlic salt",
+      "italian seasoning",
+      "thyme",
       "rosemary",
-      "t oregano",
-      "t salt"
+      "oregano",
+      "salt"
     ]
   },
   {
@@ -348,11 +349,12 @@
     "type": "html",
     "ingredients": [
       "olive oil",
-      "garlic",
+      "clove garlic",
       "curry powder",
       "cayenne pepper",
       "beef top sirloin steak",
       "salt",
+      "garlic",
       "beef seasoning",
       "balsamic vinegar",
       "splash of red wine",
@@ -370,7 +372,7 @@
       "olive oil for coating",
       "garlic-infused extra-virgin olive oil",
       "sugar",
-      "mixed black",
+      "black",
       "kosher salt",
       "red pepper"
     ]
@@ -411,6 +413,7 @@
       "black pepper",
       "cumin",
       "mexican oregano",
+      "clove",
       "cinnamon",
       "ginger",
       "bay leaf",
@@ -438,6 +441,7 @@
       "black pepper",
       "cumin",
       "mexican oregano",
+      "clove",
       "cinnamon",
       "ginger",
       "bay leaf",
@@ -479,7 +483,7 @@
       "juice of lime",
       "juice of orange",
       "olive oil",
-      "garlic",
+      "cloves garlic",
       "cilantro",
       "cumin",
       "chili powder",
@@ -558,10 +562,10 @@
       "beef",
       "egg",
       "stack of saltine cracker",
-      "t dried onion",
-      "t salt",
-      "t ground black pepper",
-      "c milk",
+      "onion",
+      "salt",
+      "black pepper",
+      "milk",
       "tomato sauce",
       "tomato soup"
     ]
@@ -774,7 +778,7 @@
       "butter",
       "bread flour",
       "multigrain hot cereal",
-      "packed light brown sugar",
+      "light brown sugar",
       "salt",
       "bread machine yeast"
     ],
@@ -986,17 +990,17 @@
     "url": "recipes/breads/exquisite-pumpkin-bread.html",
     "type": "html",
     "ingredients": [
-      "c canned pumpkin",
-      "c vegetable oil",
-      "c white sugar",
+      "pumpkin",
+      "vegetable oil",
+      "white sugar",
       "egg",
-      "c all-purpose flour",
-      "t baking powder",
-      "t baking soda",
-      "t salt",
-      "t ground cinnamon",
-      "t ground nutmeg",
-      "t ground clove"
+      "flour",
+      "baking powder",
+      "baking soda",
+      "salt",
+      "cinnamon",
+      "nutmeg",
+      "clove"
     ]
   },
   {
@@ -1007,11 +1011,11 @@
     "type": "html",
     "ingredients": [
       "very warm water",
-      "t yeast",
+      "yeast",
       "sugar",
       "flour",
       "salt",
-      "t olive oil"
+      "olive oil"
     ],
     "new": true
   },
@@ -1022,7 +1026,7 @@
     "url": "recipes/breads/fleischmanns-30-minute-pizza-crust.html",
     "type": "html",
     "ingredients": [
-      "to cups all-purpose flour",
+      "flour",
       "fleischmann's pizza crust yeast",
       "sugar",
       "salt",
@@ -1056,12 +1060,12 @@
     "url": "recipes/breads/grandmas-quick-rolls.html",
     "type": "html",
     "ingredients": [
-      "c milk",
+      "milk",
       "butter",
-      "c sugar",
+      "sugar",
       "eggs well",
       "yeast dissolved in water",
-      "c warm water",
+      "water",
       "salt"
     ]
   },
@@ -1072,13 +1076,13 @@
     "url": "recipes/breads/grandmas-rolls.html",
     "type": "html",
     "ingredients": [
-      "t yeast",
-      "c plenty-warm water",
-      "c sugar",
-      "c butter",
-      "t salt",
+      "yeast",
+      "plenty-warm water",
+      "sugar",
+      "butter",
+      "salt",
       "egg",
-      "c flour"
+      "flour"
     ]
   },
   {
@@ -1110,7 +1114,7 @@
       "active dry yeast",
       "sugar",
       "flour",
-      "to tsp kosher salt",
+      "kosher salt",
       "olive oil"
     ]
   },
@@ -1128,7 +1132,7 @@
       "salt",
       "butter",
       "egg",
-      "to cups all-purpose flour"
+      "flour"
     ],
     "new": true
   },
@@ -1179,11 +1183,12 @@
       "baking soda",
       "cinnamon",
       "nutmeg",
+      "clove",
       "ginger",
       "salt",
       "egg",
       "granulated sugar",
-      "packed light or dark",
+      "light or dark brown",
       "and cups pumpkin puree",
       "vegetable oil",
       "orange juice",
@@ -1236,7 +1241,7 @@
       "sugar",
       "salt",
       "kosher salt",
-      "garlic",
+      "cloves garlic",
       "rosemary"
     ],
     "new": true
@@ -1250,7 +1255,7 @@
     "ingredients": [
       "wheat flour",
       "oat bran",
-      "packed brown sugar",
+      "brown sugar",
       "milk",
       "flaxseed",
       "cinnamon",
@@ -1274,12 +1279,12 @@
     "url": "recipes/breads/pizza-crust.html",
     "type": "html",
     "ingredients": [
-      "c quite warm water",
-      "t yeast",
-      "t sugar",
-      "t oil",
-      "c flour",
-      "t salt"
+      "quite warm water",
+      "yeast",
+      "sugar",
+      "oil",
+      "flour",
+      "salt"
     ]
   },
   {
@@ -1367,7 +1372,7 @@
       "salt",
       "white pepper",
       "olive oil",
-      "firmly packed"
+      "rosemary and sage"
     ]
   },
   {
@@ -1467,12 +1472,12 @@
     "url": "recipes/breads/travis-pizza-crust.html",
     "type": "html",
     "ingredients": [
-      "c quite warm water",
-      "t yeast",
-      "t sugar",
-      "c olive oil",
-      "c flour",
-      "t sea salt"
+      "quite warm water",
+      "yeast",
+      "sugar",
+      "olive oil",
+      "flour",
+      "sea salt"
     ]
   },
   {
@@ -1564,7 +1569,7 @@
       "green onion",
       "monterey jack cheese",
       "sharp cheddar cheese",
-      "and",
+      "half-and-half",
       "egg",
       "salt"
     ]
@@ -1596,7 +1601,7 @@
     "type": "html",
     "ingredients": [
       "butter",
-      "packed brown sugar",
+      "brown sugar",
       "corn syrup",
       "loaf texas toast bread",
       "egg",
@@ -1654,7 +1659,7 @@
     "url": "recipes/sides/healthy-pumpkin-oatmeal-blender-pancakes.html",
     "type": "html",
     "ingredients": [
-      "c gluten free rolled",
+      "gluten free rolled oats",
       "almond milk",
       "pumpkin puree",
       "egg",
@@ -1796,22 +1801,22 @@
     "url": "recipes/breakfast/pumpkin-pancakes-with-nutella-syrup.html",
     "type": "html",
     "ingredients": [
-      "c pumpkin",
-      "c whole wheat flour",
-      "c white flour",
-      "c oats",
-      "c milk",
+      "pumpkin",
+      "wheat flour",
+      "white flour",
+      "oats",
+      "milk",
       "egg",
-      "t coconut oil",
-      "t vinegar",
-      "t brown sugar",
-      "t baking powder",
-      "t baking soda",
-      "t allspice",
-      "t cinnamon",
-      "t ground ginger",
-      "t nutmeg",
-      "t salt"
+      "coconut oil",
+      "vinegar",
+      "brown sugar",
+      "baking powder",
+      "baking soda",
+      "allspice",
+      "cinnamon",
+      "ginger",
+      "nutmeg",
+      "salt"
     ],
     "new": true
   },
@@ -1917,6 +1922,7 @@
     "ingredients": [
       "olive oil",
       "vertically sliced red onion",
+      "chicken breast",
       "goat cheese",
       "salsa verde",
       "tortilla"
@@ -1940,7 +1946,7 @@
       "lemon",
       "lime",
       "olive oil",
-      "garlic",
+      "cloves minced garlic",
       "honey",
       "salt pepper"
     ],
@@ -2014,7 +2020,7 @@
       "chili powder",
       "coriander powder",
       "paprika",
-      "to teaspoon salt",
+      "salt",
       "garlic powder",
       "onion powder",
       "cumin powder",
@@ -2042,7 +2048,7 @@
       "onion powder",
       "cayenne pepper",
       "cilantro",
-      "garlic",
+      "cloves garlic",
       "vegetable oil",
       "butter",
       "red",
@@ -2075,7 +2081,7 @@
       "chicken breast",
       "wooden skewer",
       "butter",
-      "garlic",
+      "clove garlic",
       "paprika",
       "chili powder",
       "tomato sauce",
@@ -2173,20 +2179,20 @@
     "url": "recipes/chicken/hot-chicken-salad.html",
     "type": "html",
     "ingredients": [
-      "t flour",
-      "t butter",
+      "flour",
+      "butter",
       "seasoned chicken broth",
-      "c diced celery",
+      "celery",
       "green onion",
-      "c mayo",
+      "mayo",
       "white chicken meat",
-      "c almond",
+      "almond",
       "hard boiled egg",
       "salt",
       "pepper",
       "worcestershire sauce",
-      "t lemon juice",
-      "c crushed potato chip"
+      "lemon juice",
+      "potato chip"
     ]
   },
   {
@@ -2261,7 +2267,7 @@
       "light brown sugar",
       "fish sauce",
       "lime juice",
-      "loosely packed basil leaf",
+      "basil leaf",
       "rice"
     ],
     "new": true
@@ -2287,7 +2293,7 @@
       "light brown sugar",
       "fish sauce",
       "lime juice",
-      "loosely packed basil leaf",
+      "basil leaf",
       "rice"
     ],
     "new": true
@@ -2302,6 +2308,7 @@
       "olive oil",
       "salt",
       "black pepper and teaspoon",
+      "chicken breast half",
       "sourdough bread",
       "provolone cheese",
       "trimmed arugula",
@@ -2320,6 +2327,7 @@
     "url": "recipes/chicken/shredded-chicken-for-tacos.html",
     "type": "html",
     "ingredients": [
+      "chicken breast",
       "chicken broth",
       "chicken taco seasoning"
     ],
@@ -2355,10 +2363,11 @@
     "url": "recipes/chicken/the-best-greek-chicken-marinade.html",
     "type": "html",
     "ingredients": [
+      "chicken breast",
       "greek yogurt",
       "olive oil",
       "lemon",
-      "garlic",
+      "cloves garlic",
       "oregano",
       "kosher salt",
       "black pepper"
@@ -2395,6 +2404,7 @@
     "url": "recipes/chicken/ts-coq-au-vin.html",
     "type": "html",
     "ingredients": [
+      "chicken breast halves cut",
       "garlic clove",
       "salt",
       "black peppercorn",
@@ -2484,7 +2494,7 @@
     "type": "html",
     "ingredients": [
       "butter",
-      "packed brown sugar",
+      "brown sugar",
       "vanilla extract",
       "heavy whipping cream",
       "milk"
@@ -2546,7 +2556,7 @@
     "type": "html",
     "ingredients": [
       "instant chocolate pudding",
-      "and",
+      "half and half or whole milk",
       "cream cheese at",
       "cool whip"
     ]
@@ -2678,17 +2688,17 @@
     "url": "recipes/desserts/cream-puffs.html",
     "type": "html",
     "ingredients": [
-      "c water",
-      "c butter",
+      "water",
+      "butter",
       "egg",
-      "t salt",
-      "c flour",
+      "salt",
+      "flour",
       "or small boxes of",
       "heavy whipping cream",
-      "t clear vanilla",
-      "c sugar",
+      "clear vanilla",
+      "sugar",
       "chocolate chip",
-      "t evaporated milk",
+      "evaporated milk",
       "powdered sugar"
     ]
   },
@@ -2774,11 +2784,9 @@
       "white sugar",
       "salt",
       "egg",
-      "filling",
       "brown sugar",
       "cinnamon",
-      "c powdered sugar",
-      "t melted butter",
+      "powdered sugar",
       "vanilla"
     ],
     "new": true
@@ -2797,11 +2805,9 @@
       "white sugar",
       "salt",
       "egg",
-      "filling",
       "brown sugar",
       "cinnamon",
-      "c powdered sugar",
-      "t melted butter",
+      "powdered sugar",
       "vanilla"
     ],
     "new": true
@@ -2844,19 +2850,19 @@
     "url": "recipes/desserts/fruit-pizza.html",
     "type": "html",
     "ingredients": [
-      "c butter margarine",
-      "c sugar",
+      "butter margarine",
+      "sugar",
       "egg",
       "vanilla",
-      "c flour",
+      "flour",
       "baking powder",
       "salt",
       "cream cheese",
-      "c sour cream",
-      "c pineapple juice",
+      "sour cream",
+      "pineapple juice",
       "corn starch",
       "lemon juice",
-      "c water"
+      "water"
     ]
   },
   {
@@ -2955,9 +2961,9 @@
     "type": "html",
     "ingredients": [
       "egg",
-      "c sugar",
+      "sugar",
       "evaporated milk",
-      "t vanilla",
+      "vanilla",
       "heavy whipping cream",
       "milk"
     ]
@@ -3074,7 +3080,7 @@
       "butter",
       "cream cheese",
       "egg",
-      "c pumpkin puree",
+      "pumpkin puree",
       "pumpkin pie spice",
       "vanilla",
       "salt",
@@ -3138,7 +3144,7 @@
       "brown sugar",
       "sugar",
       "heavy cream",
-      "t sea salt flake"
+      "sea salt flake"
     ],
     "new": true
   },
@@ -3438,13 +3444,13 @@
     "type": "html",
     "ingredients": [
       "egg white",
-      "c oil",
+      "oil",
       "vanilla",
-      "c buttermilk",
+      "buttermilk",
       "white cake mix",
       "white chocolate jell-o instant",
-      "c white chocolate chip",
-      "c sour cream"
+      "white chocolate chip",
+      "sour cream"
     ],
     "new": true
   },
@@ -3608,7 +3614,7 @@
       "baking powder",
       "table salt",
       "granulated sugar",
-      "packed brown sugar",
+      "brown sugar",
       "egg",
       "aged vanilla extract",
       "english toffee bit"
@@ -3741,7 +3747,7 @@
     "ingredients": [
       "butter",
       "plus tbsp granulated sugar",
-      "packed light brown sugar",
+      "light brown sugar",
       "egg",
       "vanilla",
       "lemon juice",
@@ -3878,7 +3884,7 @@
       "salt",
       "butter",
       "egg",
-      "packed brown sugar",
+      "brown sugar",
       "pecan",
       "coconut",
       "honey",
@@ -3894,7 +3900,7 @@
     "type": "html",
     "ingredients": [
       "margarine",
-      "packed brown sugar",
+      "brown sugar",
       "granulated sugar",
       "egg",
       "vanilla",
@@ -3986,6 +3992,7 @@
     "url": "recipes/desserts/pies/ivy-house-southern-pecan-pie.html",
     "type": "html",
     "ingredients": [
+      "rich -inch pie crust",
       "egg",
       "yellow sugar",
       "white karo syrup",
@@ -4032,12 +4039,12 @@
     "type": "html",
     "ingredients": [
       "cream cheese",
-      "c sugar",
-      "c powdered sugar",
-      "c caramel",
-      "c heavy cream",
+      "sugar",
+      "powdered sugar",
+      "caramel",
+      "heavy cream",
       "store-bought pie crust",
-      "c sweetened shredded coconut",
+      "coconut",
       "chocolate"
     ]
   },
@@ -4156,7 +4163,7 @@
     "ingredients": [
       "water",
       "sugar",
-      "t whole clove",
+      "clove",
       "cinnamon stick",
       "ginger root or t",
       "allspice berries or t",
@@ -4220,7 +4227,7 @@
     "url": "recipes/luau/aloha-sweet-potatoes.html",
     "type": "html",
     "ingredients": [
-      "to medium sweet potato",
+      "sweet potato",
       "butter",
       "brown sugar",
       "water",
@@ -4280,7 +4287,7 @@
     "url": "recipes/luau/hawaiian-sweet-bread.html",
     "type": "html",
     "ingredients": [
-      "to cups all-purpose flour",
+      "flour",
       "active dry yeast",
       "pineapple",
       "sugar",
@@ -4311,7 +4318,7 @@
     "ingredients": [
       "maraschino cherry",
       "butter",
-      "packed brown sugar",
+      "brown sugar",
       "flaked coconut",
       "pineapple",
       "yellow cake mix"
@@ -4483,7 +4490,7 @@
       "soy sauce",
       "brown sugar",
       "chicken broth",
-      "garlic",
+      "cloves garlic",
       "red pepper flake"
     ],
     "new": true
@@ -4502,7 +4509,7 @@
       "chunky peanut butter",
       "garlic clove",
       "sesame oil",
-      "to tsp dried crushed",
+      "red pepper",
       "salt",
       "soba noodles",
       "carrot",
@@ -4550,6 +4557,7 @@
     "type": "html",
     "ingredients": [
       "olive oil",
+      "chicken tender",
       "thai red curry rub",
       "pad thai noodles",
       "chicken stock",
@@ -4620,7 +4628,7 @@
     "ingredients": [
       "baby back pork rib",
       "paprika",
-      "packed brown sugar",
+      "brown sugar",
       "salt",
       "chili powder",
       "garlic powder",
@@ -4631,7 +4639,6 @@
       "cayenne pepper",
       "ketchup",
       "molass",
-      "brown sugar",
       "seedless blackberry preserve",
       "apple cider vinegar",
       "reserved spice rub from",
@@ -4654,6 +4661,7 @@
       "white pepper",
       "brown sugar",
       "paprika",
+      "weight unspecified",
       "apple juice",
       "oil",
       "bbq sauce"
@@ -4715,11 +4723,12 @@
       "white onion",
       "pineapple juice",
       "white vinegar",
-      "garlic",
+      "cloves garlic",
       "salt",
       "mexican oregano",
       "cumin",
       "cinnamon",
+      "clove",
       "epazote",
       "flour or corn tortilla",
       "cilantro",
@@ -4747,11 +4756,12 @@
       "white onion",
       "pineapple juice",
       "white vinegar",
-      "garlic",
+      "cloves garlic",
       "salt",
       "mexican oregano",
       "cumin",
       "cinnamon",
+      "clove",
       "epazote",
       "flour or corn tortilla",
       "cilantro",
@@ -4898,7 +4908,7 @@
       "lemon",
       "lime",
       "olive oil",
-      "garlic",
+      "cloves minced garlic",
       "honey",
       "salt pepper"
     ],
@@ -5038,10 +5048,10 @@
     "ingredients": [
       "couscous",
       "water",
-      "t salt",
-      "t black pepper",
-      "t olive oil",
-      "t lemon juice",
+      "salt",
+      "black pepper",
+      "olive oil",
+      "lemon juice",
       "broccoli",
       "basil",
       "feta cheese",
@@ -5058,10 +5068,10 @@
     "type": "html",
     "ingredients": [
       "couscous",
-      "t salt",
-      "t black pepper",
-      "t olive oil",
-      "t lemon juice",
+      "salt",
+      "black pepper",
+      "olive oil",
+      "lemon juice",
       "broccoli - heated",
       "basil",
       "feta cheese",
@@ -5078,7 +5088,7 @@
     "url": "recipes/salads/greek-salad-dressing-the-best.html",
     "type": "html",
     "ingredients": [
-      "garlic",
+      "clove garlic",
       "olive oil",
       "red wine vinegar",
       "fresh-squeezed lemon juice",
@@ -5160,12 +5170,12 @@
     "url": "recipes/salads/raspberry-spinach-salad.html",
     "type": "html",
     "ingredients": [
-      "t raspberry vinegar",
-      "t raspberry jam",
-      "c olive oil",
-      "c spinach",
-      "c coarsely chopped macadamia",
-      "c fresh raspberry",
+      "raspberry vinegar",
+      "raspberry jam",
+      "olive oil",
+      "spinach",
+      "macadamia nut",
+      "raspberry",
       "kiwis"
     ]
   },
@@ -5193,7 +5203,7 @@
     "url": "recipes/sandwiches/grilled-chicken-pesto-panini.html",
     "type": "html",
     "ingredients": [
-      "thin sliced chicken breast",
+      "chicken breast",
       "italian panella bread",
       "mozzarella cheese",
       "plum tomato",
@@ -5202,7 +5212,7 @@
       "basil",
       "pecorino romano cheese",
       "pine nut",
-      "garlic",
+      "cloves garlic",
       "olive oil",
       "kosher salt",
       "black pepper"
@@ -5274,7 +5284,7 @@
       "olive oil",
       "yellow onion",
       "jalapeno pepper",
-      "garlic",
+      "cloves garlic",
       "tomato",
       "chicken broth",
       "cilantro",
@@ -5298,7 +5308,7 @@
     "ingredients": [
       "plum tomatoes cut into",
       "onion cut into wedge",
-      "packed fresh cilantro leaf",
+      "cilantro leaf",
       "jalapeno pepper",
       "garlic",
       "salt",
@@ -5313,7 +5323,7 @@
     "url": "recipes/sauces-dips/bbq-sauce.html",
     "type": "html",
     "ingredients": [
-      "garlic",
+      "cloves minced garlic",
       "jack daniel",
       "black pepper",
       "salt",
@@ -5321,7 +5331,7 @@
       "apple cider vinegar",
       "liquid smoke",
       "worcestershire sauce",
-      "packed brown sugar",
+      "brown sugar",
       "pepper sauce",
       "onion",
       "tomato paste"
@@ -5336,7 +5346,7 @@
     "ingredients": [
       "olive oil",
       "shallot",
-      "garlic",
+      "cloves garlic",
       "tomato sauce",
       "piquillo peppers or roasted",
       "green chile",
@@ -5397,7 +5407,7 @@
       "jalapeno",
       "cilantro",
       "ranch dip mix",
-      "garlic"
+      "cloves garlic"
     ],
     "new": true
   },
@@ -5441,8 +5451,8 @@
       "cilantro",
       "lime",
       "jalape o",
-      "garlic",
-      "c mayonnaise"
+      "cloves garlic",
+      "mayonnaise"
     ],
     "new": true
   },
@@ -5519,7 +5529,7 @@
       "olive oil",
       "cumin",
       "salt",
-      "to tablespoons cold water",
+      "water or aquafaba",
       "paprika"
     ],
     "new": true
@@ -5609,7 +5619,7 @@
       "roma tomato",
       "jalapeno",
       "chipotle pepper in adobo",
-      "garlic",
+      "cloves garlic",
       "ancho chile powder",
       "cumin",
       "oregano",
@@ -5685,6 +5695,7 @@
       "ginger",
       "cinnamon",
       "salt",
+      "clove",
       "nutmeg",
       "jalape o pepper",
       "sweet cherry",
@@ -5737,8 +5748,8 @@
     "type": "html",
     "ingredients": [
       "black beans",
-      "c medium-hot salsa",
-      "c cilantro leaf",
+      "medium-hot salsa",
+      "cilantro leaf",
       "lemon juice",
       "garlic l clove",
       "cayenne pepper"
@@ -5775,7 +5786,7 @@
       "pineapple",
       "habanero pepper",
       "white onion",
-      "garlic",
+      "cloves garlic",
       "apple cider vinegar",
       "water",
       "lime juice",
@@ -5792,9 +5803,12 @@
     "type": "html",
     "ingredients": [
       "olive oil",
+      "yellow onion",
       "jalapeno pepper",
+      "clove",
       "tomato",
       "chicken broth",
+      "cilantro",
       "ancho powder",
       "guajillo powder",
       "chipotle powder",
@@ -5988,10 +6002,11 @@
     "url": "recipes/sauces-dips/the-best-greek-chicken-marinade.html",
     "type": "html",
     "ingredients": [
+      "chicken breast",
       "greek yogurt",
       "olive oil",
       "lemon",
-      "garlic",
+      "cloves garlic",
       "oregano",
       "kosher salt",
       "black pepper"
@@ -6020,7 +6035,7 @@
     "url": "recipes/sauces-dips/warm-chocolate-sauce.html",
     "type": "html",
     "ingredients": [
-      "packed light brown sugar",
+      "light brown sugar",
       "cocoa",
       "corn starch",
       "evaporated milk",
@@ -6182,7 +6197,7 @@
       "cayenne pepper",
       "jalapeno pepper",
       "green onion",
-      "garlic",
+      "cloves garlic",
       "parsley"
     ],
     "new": true
@@ -6270,7 +6285,7 @@
     "url": "recipes/seafood/grilled-salmon.html",
     "type": "html",
     "ingredients": [
-      "garlic",
+      "cloves garlic",
       "light olive oil",
       "basil",
       "salt",
@@ -6335,7 +6350,7 @@
       "kosher salt",
       "black pepper",
       "tequila",
-      "thin slices of fresh",
+      "lime",
       "cilantro",
       "wedges of fresh lime"
     ],
@@ -6541,6 +6556,7 @@
       "avocado",
       "cilantro",
       "jalape o",
+      "cloves garlic",
       "limes juiced",
       "greek yogurt",
       "water",
@@ -6574,13 +6590,13 @@
     "url": "recipes/seafood/thai-coconut-shrimp.html",
     "type": "html",
     "ingredients": [
-      "garlic",
+      "cloves garlic",
       "ginger",
-      "to jalapeno chili",
+      "jalapeno chili",
       "cilantro leaf",
-      "juice and zest of",
+      "lime",
       "salt",
-      "light",
+      "light unsweetened coconut milk",
       "olive oil",
       "white wine",
       "shrimp"
@@ -6617,7 +6633,7 @@
     "ingredients": [
       "medium-size yellow squash",
       "egg",
-      "to cups bread crumb",
+      "bread crumb",
       "butter or margarine",
       "granulated sugar",
       "salt",
@@ -6635,7 +6651,7 @@
       "black beans",
       "bacon",
       "small-medium onion",
-      "garlic",
+      "cloves garlic",
       "vegetable broth",
       "water",
       "kosher salt",
@@ -6653,7 +6669,7 @@
     "ingredients": [
       "oil",
       "small-medium onion",
-      "garlic",
+      "cloves garlic",
       "jasmine or basmati rice",
       "boiling water",
       "kosher salt"
@@ -6670,7 +6686,7 @@
       "butter",
       "honey",
       "thyme",
-      "garlic",
+      "clove garlic",
       "salt",
       "black pepper",
       "carrot",
@@ -6724,8 +6740,8 @@
       "cheddar cheese",
       "monterey jack cheese",
       "flour",
-      "t garlic powder",
-      "t cayenne pepper",
+      "garlic powder",
+      "cayenne pepper",
       "fat free",
       "chicken flavored bouillon granule",
       "parmesan cheese",
@@ -6797,7 +6813,7 @@
       "sweet potato pieces or",
       "egg white",
       "flour",
-      "firmly packed brown sugar",
+      "brown sugar",
       "light butter",
       "pecan"
     ]
@@ -6856,7 +6872,7 @@
     "ingredients": [
       "green cabbage",
       "olive oil",
-      "to large garlic clove",
+      "garlic clove",
       "kosher salt",
       "black pepper",
       "spray olive oil or"
@@ -7029,7 +7045,7 @@
       "black pepper",
       "cayenne pepper",
       "bay leaf",
-      "garlic",
+      "clove garlic",
       "light red kidney beans",
       "dark red kidney beans"
     ]
@@ -7167,7 +7183,7 @@
       "garlic clove",
       "flour",
       "chicken stock or vegetable",
-      "milk",
+      "half-and-half",
       "kosher salt",
       "black pepper",
       "thyme leaf",
@@ -7220,7 +7236,7 @@
     "ingredients": [
       "zucchini",
       "olive oil",
-      "garlic",
+      "cloves garlic",
       "onion",
       "mushroom",
       "spinach",
@@ -7272,15 +7288,15 @@
     "type": "html",
     "ingredients": [
       "sized baked sweet potato",
-      "c sugar",
+      "sugar",
       "salt",
       "egg",
       "butter",
-      "c milk",
+      "milk",
       "vanilla",
-      "c brown sugar",
-      "c chopped walnut",
-      "c coconut",
+      "brown sugar",
+      "walnut",
+      "coconut",
       "flour"
     ]
   },
@@ -7292,14 +7308,14 @@
     "type": "html",
     "ingredients": [
       "sized baked sweet potato",
-      "c brown sugar",
+      "brown sugar",
       "salt",
       "egg",
       "butter",
-      "c milk",
+      "milk",
       "vanilla",
-      "c chopped walnut",
-      "c coconut",
+      "walnut",
+      "coconut",
       "flour"
     ]
   },
@@ -7324,7 +7340,7 @@
     "ingredients": [
       "asparagus",
       "water",
-      "to tbs butter",
+      "butter",
       "garlic salt",
       "black pepper",
       "parmesan cheese",
@@ -7393,7 +7409,7 @@
       "quick-cooking oats",
       "nut",
       "butter",
-      "firmly packed brown sugar",
+      "brown sugar",
       "honey",
       "craisin",
       "fruit",
@@ -7499,16 +7515,16 @@
     "type": "html",
     "ingredients": [
       "onion",
-      "c oil",
-      "c water",
-      "t red pepper flake",
-      "t garlic powder",
+      "oil",
+      "water",
+      "red pepper flake",
+      "garlic powder",
       "salt pepper",
       "carrot",
       "sweet potato",
       "russet potato",
       "tomato",
-      "c peanut butter",
+      "peanut butter",
       "stew beef",
       "beef w bone"
     ]
@@ -7543,7 +7559,7 @@
       "spicy italian sausage mild",
       "bacon",
       "yellow onion",
-      "garlic",
+      "cloves garlic",
       "flour cornstarch can be",
       "chicken stock",
       "russet potato",
@@ -7566,8 +7582,8 @@
       "carrot",
       "garlic clove",
       "cumin",
-      "to teaspoons chopped jalape",
-      "to -ounce cans black",
+      "jalape o chile with",
+      "ounce cans black beans",
       "petite diced tomatoes in",
       "low-salt chicken broth",
       "cilantro",
@@ -7607,7 +7623,7 @@
       "enchilada sauce",
       "onion",
       "green chile pepper",
-      "garlic",
+      "cloves garlic",
       "chicken stock",
       "cumin",
       "chili powder",
@@ -7634,7 +7650,7 @@
       "onion",
       "carrot",
       "celery",
-      "garlic",
+      "cloves garlic",
       "thyme",
       "chicken broth",
       "rice",
@@ -7696,11 +7712,12 @@
     "url": "recipes/breads/slow-cooker-chicken-tortilla-soup.html",
     "type": "html",
     "ingredients": [
+      "chicken",
       "tomato",
       "enchilada sauce",
       "green chile pepper",
       "onion",
-      "garlic",
+      "cloves garlic",
       "water",
       "chicken broth",
       "cumin",
@@ -7742,7 +7759,7 @@
     "url": "recipes/soups/tortellini-soup.html",
     "type": "html",
     "ingredients": [
-      "garlic",
+      "cloves crushed garlic",
       "olive oil",
       "or cups chicken broth",
       "or frozen tortellini",
@@ -7764,6 +7781,7 @@
       "black peppercorn",
       "allspice",
       "ginger",
+      "clove",
       "bay leaf",
       "or frozen turkey",
       "orange",
@@ -7774,6 +7792,7 @@
       "thyme sprig",
       "parsley sprig",
       "onion",
+      "less-sodium chicken broth",
       "butter",
       "black pepper",
       "salt"
@@ -7859,7 +7878,7 @@
     "ingredients": [
       "zucchini",
       "olive oil",
-      "garlic",
+      "cloves garlic",
       "onion",
       "mushroom",
       "spinach",

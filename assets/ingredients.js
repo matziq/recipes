@@ -35,6 +35,7 @@
   var count = document.getElementById("wdyh-count");
   var selected = new Set();
   var recipes = [];
+  var aliasRules = Object.create(null);
 
   head.addEventListener("click", function () {
     var open = panel.getAttribute("data-open") !== "true";
@@ -47,9 +48,16 @@
       matches.innerHTML = '<div class="wdyh-empty-state">Select ingredients above to see matching recipes.</div>';
       return;
     }
+    function isAvailable(sourceName) {
+      var rule = aliasRules[sourceName];
+      if (!rule) return selected.has(sourceName);
+      if (rule.all) return rule.all.every(function (name) { return selected.has(name); });
+      if (rule.any) return rule.any.some(function (name) { return selected.has(name); });
+      return false;
+    }
     var scored = recipes.map(function (recipe) {
       var ingredients = recipe.ingredients || [];
-      var missing = ingredients.filter(function (name) { return !selected.has(name); });
+      var missing = ingredients.filter(function (name) { return !isAvailable(name); });
       return { recipe: recipe, missing: missing, total: ingredients.length,
         have: ingredients.length - missing.length };
     }).filter(function (row) { return row.have > 0; });
@@ -133,13 +141,14 @@
     list.querySelectorAll('input[type="checkbox"]').forEach(function (box) { box.checked = false; });
     renderMatches();
   });
-  Promise.all(["recipes_index.json", "ingredients_master.json"].map(function (path) {
+  Promise.all(["recipes_index.json", "ingredients_master.json", "ingredient_aliases.json"].map(function (path) {
     return fetch(path).then(function (response) {
       if (!response.ok) throw new Error("Could not load ingredient data");
       return response.json();
     });
   })).then(function (data) {
     recipes = data[0];
+    aliasRules = data[2];
     renderGroups(data[1]);
     filter.disabled = false;
     filter.placeholder = "Filter ingredients";
@@ -148,5 +157,15 @@
     list.textContent = "Could not load recipe ingredients. Reload to try again.";
     list.setAttribute("role", "alert");
   });
-  window.RecipeIngredientGroups = { groupFor: groupFor };
+  window.RecipeIngredientGroups = {
+    groupFor: groupFor,
+    isAvailable: function (sourceName, selectedNames) {
+      var rule = aliasRules[sourceName];
+      var selectedSet = selectedNames instanceof Set ? selectedNames : new Set(selectedNames || []);
+      if (!rule) return selectedSet.has(sourceName);
+      if (rule.all) return rule.all.every(function (name) { return selectedSet.has(name); });
+      if (rule.any) return rule.any.some(function (name) { return selectedSet.has(name); });
+      return false;
+    }
+  };
 })();

@@ -50,8 +50,13 @@ class BrowseUpdatesTest(unittest.TestCase):
     def test_ingredient_master_is_exactly_recipe_derived(self):
         recipes = json.loads(Path("recipes_index.json").read_text(encoding="utf-8"))
         master = json.loads(Path("ingredients_master.json").read_text(encoding="utf-8"))
-        self.assertEqual({i["name"] for i in master},
-                         {name for recipe in recipes for name in recipe["ingredients"]})
+        aliases = json.loads(Path("ingredient_aliases.json").read_text(encoding="utf-8"))
+        raw_names = {name for recipe in recipes for name in recipe["ingredients"]}
+        self.assertEqual(set(aliases), raw_names)
+        canonical_names = {
+            name for rule in aliases.values() for names in rule.values() for name in names
+        }
+        self.assertEqual({i["name"] for i in master}, canonical_names)
 
 
 if __name__ == "__main__":

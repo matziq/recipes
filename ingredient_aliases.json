@@ -1,0 +1,5592 @@
+{
+  "medjool date": {
+    "any": [
+      "medjool date"
+    ]
+  },
+  "green food coloring": {
+    "any": [
+      "green food coloring"
+    ]
+  },
+  "marzipan": {
+    "any": [
+      "marzipan"
+    ]
+  },
+  "powdered sugar": {
+    "any": [
+      "powdered sugar"
+    ]
+  },
+  "flour": {
+    "any": [
+      "flour"
+    ]
+  },
+  "sheet frozen puff pastry": {
+    "any": [
+      "sheet puff pastry"
+    ]
+  },
+  "parmesan cheese": {
+    "any": [
+      "parmesan cheese"
+    ]
+  },
+  "gruyere cheese": {
+    "any": [
+      "gruyere cheese"
+    ]
+  },
+  "asparagus": {
+    "any": [
+      "asparagus"
+    ]
+  },
+  "olive oil": {
+    "any": [
+      "olive oil"
+    ]
+  },
+  "thyme": {
+    "any": [
+      "thyme"
+    ]
+  },
+  "salt and pepper": {
+    "all": [
+      "salt",
+      "pepper"
+    ]
+  },
+  "butter": {
+    "any": [
+      "butter"
+    ]
+  },
+  "paprika": {
+    "any": [
+      "paprika"
+    ]
+  },
+  "cayenne pepper": {
+    "any": [
+      "cayenne pepper"
+    ]
+  },
+  "sharp cheddar cheese": {
+    "any": [
+      "sharp cheddar cheese"
+    ]
+  },
+  "mild cheddar cheese": {
+    "any": [
+      "mild cheddar cheese"
+    ]
+  },
+  "black olive": {
+    "any": [
+      "black olive"
+    ]
+  },
+  "chunks of pepperoni": {
+    "any": [
+      "chunks pepperoni"
+    ]
+  },
+  "jalape os": {
+    "any": [
+      "jalape os"
+    ]
+  },
+  "brie cheese": {
+    "any": [
+      "brie cheese"
+    ]
+  },
+  "blueberry": {
+    "any": [
+      "blueberry"
+    ]
+  },
+  "honey": {
+    "any": [
+      "honey"
+    ]
+  },
+  "walnut": {
+    "any": [
+      "walnut"
+    ]
+  },
+  "salt and black pepper": {
+    "all": [
+      "salt",
+      "black pepper"
+    ]
+  },
+  "avocado": {
+    "any": [
+      "avocado"
+    ]
+  },
+  "lime juice": {
+    "any": [
+      "lime juice"
+    ]
+  },
+  "cilantro": {
+    "any": [
+      "cilantro"
+    ]
+  },
+  "cloves garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "serrano chili": {
+    "any": [
+      "serrano chili"
+    ]
+  },
+  "salt": {
+    "any": [
+      "salt"
+    ]
+  },
+  "mango": {
+    "any": [
+      "mango"
+    ]
+  },
+  "whole-kernel corn": {
+    "any": [
+      "whole kernel corn"
+    ]
+  },
+  "green onion": {
+    "any": [
+      "green onion"
+    ]
+  },
+  "or lite mayonnaise": {
+    "any": [
+      "lite mayonnaise"
+    ]
+  },
+  "lump crabmeat": {
+    "any": [
+      "lump crabmeat"
+    ]
+  },
+  "jalape o pepper": {
+    "any": [
+      "jalape o pepper"
+    ]
+  },
+  "ice water": {
+    "any": [
+      "ice water"
+    ]
+  },
+  "cider vinegar": {
+    "any": [
+      "cider vinegar"
+    ]
+  },
+  "vegetable shortening": {
+    "any": [
+      "vegetable shortening"
+    ]
+  },
+  "kernel corn": {
+    "any": [
+      "kernel corn"
+    ]
+  },
+  "fat free mayonnaise": {
+    "any": [
+      "fat free mayonnaise"
+    ]
+  },
+  "prepared empanada dough": {
+    "any": [
+      "prepared empanada dough"
+    ]
+  },
+  "water": {
+    "any": [
+      "water"
+    ]
+  },
+  "egg": {
+    "any": [
+      "egg"
+    ]
+  },
+  "cooking spray": {
+    "any": [
+      "cooking spray"
+    ]
+  },
+  "spinach": {
+    "any": [
+      "spinach"
+    ]
+  },
+  "artichoke heart": {
+    "any": [
+      "artichoke heart"
+    ]
+  },
+  "mayonnaise": {
+    "any": [
+      "mayonnaise"
+    ]
+  },
+  "cream cheese": {
+    "any": [
+      "cream cheese"
+    ]
+  },
+  "lemon juice": {
+    "any": [
+      "lemon juice"
+    ]
+  },
+  "container sour cream": {
+    "any": [
+      "container sour cream"
+    ]
+  },
+  "onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "celery salt": {
+    "any": [
+      "celery salt"
+    ]
+  },
+  "tabasco sauce": {
+    "any": [
+      "tabasco sauce"
+    ]
+  },
+  "garlic powder": {
+    "any": [
+      "garlic powder"
+    ]
+  },
+  "shrimp": {
+    "any": [
+      "shrimp"
+    ]
+  },
+  "bacon": {
+    "any": [
+      "bacon"
+    ]
+  },
+  "panko breadcrumb": {
+    "any": [
+      "panko breadcrumb"
+    ]
+  },
+  "chives": {
+    "any": [
+      "chives"
+    ]
+  },
+  "zest of medium lemon": {
+    "any": [
+      "zest lemon"
+    ]
+  },
+  "kosher salt": {
+    "any": [
+      "salt"
+    ]
+  },
+  "black pepper": {
+    "any": [
+      "black pepper"
+    ]
+  },
+  "garlic salt": {
+    "any": [
+      "garlic salt"
+    ]
+  },
+  "quinoa": {
+    "any": [
+      "quinoa"
+    ]
+  },
+  "reduced sodium vegetable stock": {
+    "any": [
+      "reduced sodium vegetable stock"
+    ]
+  },
+  "red bell pepper": {
+    "any": [
+      "red bell pepper"
+    ]
+  },
+  "spinach leaves fresh or": {
+    "any": [
+      "spinach"
+    ]
+  },
+  "cloves minced garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "basil": {
+    "any": [
+      "basil"
+    ]
+  },
+  "parsley": {
+    "any": [
+      "parsley"
+    ]
+  },
+  "part skim mozzarella": {
+    "any": [
+      "part skim mozzarella"
+    ]
+  },
+  "greek yogurt": {
+    "any": [
+      "greek yogurt"
+    ]
+  },
+  "pork or ground beef": {
+    "any": [
+      "pork",
+      "beef"
+    ]
+  },
+  "sesame oil": {
+    "any": [
+      "sesame oil"
+    ]
+  },
+  "panko or breadcrumb": {
+    "any": [
+      "panko",
+      "breadcrumb"
+    ]
+  },
+  "ginger": {
+    "any": [
+      "ginger"
+    ]
+  },
+  "garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "thinly-sliced green onion": {
+    "any": [
+      "green onion"
+    ]
+  },
+  "garnish toasted sesame seed": {
+    "any": [
+      "toasted sesame seed"
+    ]
+  },
+  "hoisin sauce": {
+    "any": [
+      "hoisin sauce"
+    ]
+  },
+  "rice vinegar": {
+    "any": [
+      "rice vinegar"
+    ]
+  },
+  "garlic clove": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "soy sauce": {
+    "any": [
+      "soy sauce"
+    ]
+  },
+  "hatch green chile": {
+    "any": [
+      "hatch green chile"
+    ]
+  },
+  "roma tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "serrano chili peppers adjust": {
+    "any": [
+      "serrano chili peppers adjust"
+    ]
+  },
+  "with a jalape o": {
+    "any": [
+      "jalape o"
+    ]
+  },
+  "tomatillo": {
+    "any": [
+      "tomatillo"
+    ]
+  },
+  "cloves of garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "clove of garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "half-and-half": {
+    "any": [
+      "half-and-half"
+    ]
+  },
+  "velveeta queso blanco": {
+    "any": [
+      "velveeta queso blanco"
+    ]
+  },
+  "sharp cheddar": {
+    "any": [
+      "sharp cheddar"
+    ]
+  },
+  "tortilla": {
+    "any": [
+      "tortilla"
+    ]
+  },
+  "fish fillet": {
+    "any": [
+      "fish fillet"
+    ]
+  },
+  "salsa or pico de": {
+    "any": [
+      "salsa",
+      "pico de"
+    ]
+  },
+  "sugar-free": {
+    "any": [
+      "sugar free"
+    ]
+  },
+  "breast milk or formula": {
+    "any": [
+      "breast milk",
+      "formula"
+    ]
+  },
+  "first vegetable pur e": {
+    "any": [
+      "first vegetable pur e"
+    ]
+  },
+  "sweet eating apples or": {
+    "any": [
+      "sweet eating apples"
+    ]
+  },
+  "carrot": {
+    "any": [
+      "carrot"
+    ]
+  },
+  "first fruit pur e": {
+    "any": [
+      "first fruit pur e"
+    ]
+  },
+  "beef": {
+    "any": [
+      "beef"
+    ]
+  },
+  "bread crumb": {
+    "any": [
+      "breadcrumb"
+    ]
+  },
+  "onion salt": {
+    "any": [
+      "onion salt"
+    ]
+  },
+  "italian seasoning": {
+    "any": [
+      "italian seasoning"
+    ]
+  },
+  "rosemary": {
+    "any": [
+      "rosemary"
+    ]
+  },
+  "oregano": {
+    "any": [
+      "oregano"
+    ]
+  },
+  "clove garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "curry powder": {
+    "any": [
+      "curry powder"
+    ]
+  },
+  "beef top sirloin steak": {
+    "any": [
+      "beef top sirloin steak"
+    ]
+  },
+  "beef seasoning": {
+    "any": [
+      "beef seasoning"
+    ]
+  },
+  "balsamic vinegar": {
+    "any": [
+      "balsamic vinegar"
+    ]
+  },
+  "splash of red wine": {
+    "any": [
+      "splash red wine"
+    ]
+  },
+  "steak": {
+    "any": [
+      "steak"
+    ]
+  },
+  "olive oil for coating": {
+    "any": [
+      "olive oil coating"
+    ]
+  },
+  "garlic-infused extra-virgin olive oil": {
+    "any": [
+      "garlic infused olive oil"
+    ]
+  },
+  "sugar": {
+    "any": [
+      "sugar"
+    ]
+  },
+  "black": {
+    "any": [
+      "black"
+    ]
+  },
+  "red pepper": {
+    "any": [
+      "red pepper flakes"
+    ]
+  },
+  "beef chuck roast": {
+    "any": [
+      "beef chuck roast"
+    ]
+  },
+  "bay leaf": {
+    "any": [
+      "bay leaf"
+    ]
+  },
+  "guajillo chile": {
+    "any": [
+      "guajillo chile"
+    ]
+  },
+  "ancho chili": {
+    "any": [
+      "ancho chili"
+    ]
+  },
+  "arbol chili": {
+    "any": [
+      "arbol chili"
+    ]
+  },
+  "white onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "beef broth": {
+    "any": [
+      "beef broth"
+    ]
+  },
+  "apple cider vinegar": {
+    "any": [
+      "apple cider vinegar"
+    ]
+  },
+  "cumin": {
+    "any": [
+      "cumin"
+    ]
+  },
+  "mexican oregano": {
+    "any": [
+      "mexican oregano"
+    ]
+  },
+  "clove": {
+    "any": [
+      "clove"
+    ]
+  },
+  "cinnamon": {
+    "any": [
+      "cinnamon"
+    ]
+  },
+  "hamburger meat": {
+    "any": [
+      "hamburger meat"
+    ]
+  },
+  "pinto beans": {
+    "any": [
+      "pinto beans"
+    ]
+  },
+  "cheese": {
+    "any": [
+      "cheese"
+    ]
+  },
+  "taco seasoning": {
+    "any": [
+      "taco seasoning"
+    ]
+  },
+  "fat free refried beans": {
+    "any": [
+      "fat free refried beans"
+    ]
+  },
+  "flank steak": {
+    "any": [
+      "flank steak"
+    ]
+  },
+  "corn tortilla": {
+    "any": [
+      "corn tortilla"
+    ]
+  },
+  "pico de gallo": {
+    "any": [
+      "pico de gallo"
+    ]
+  },
+  "guacamole": {
+    "any": [
+      "guacamole"
+    ]
+  },
+  "lime wedge": {
+    "any": [
+      "lime wedge"
+    ]
+  },
+  "juice of lime": {
+    "any": [
+      "juice lime"
+    ]
+  },
+  "juice of orange": {
+    "any": [
+      "juice orange"
+    ]
+  },
+  "chili powder": {
+    "any": [
+      "chili powder"
+    ]
+  },
+  "flour tortilla": {
+    "any": [
+      "flour tortilla"
+    ]
+  },
+  "nacho cheese sauce": {
+    "any": [
+      "nacho cheese sauce"
+    ]
+  },
+  "tostada shell": {
+    "any": [
+      "tostada shell"
+    ]
+  },
+  "sour cream": {
+    "any": [
+      "sour cream"
+    ]
+  },
+  "iceberg lettuce": {
+    "any": [
+      "iceberg lettuce"
+    ]
+  },
+  "tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "mexican cheese blend": {
+    "any": [
+      "mexican cheese blend"
+    ]
+  },
+  "round steak": {
+    "any": [
+      "round steak"
+    ]
+  },
+  "ketchup or tomato sauce": {
+    "any": [
+      "ketchup",
+      "tomato sauce"
+    ]
+  },
+  "vinegar": {
+    "any": [
+      "vinegar"
+    ]
+  },
+  "tabasco": {
+    "any": [
+      "tabasco"
+    ]
+  },
+  "pepper": {
+    "any": [
+      "pepper"
+    ]
+  },
+  "oil": {
+    "any": [
+      "oil"
+    ]
+  },
+  "stack of saltine cracker": {
+    "any": [
+      "stack saltine cracker"
+    ]
+  },
+  "milk": {
+    "any": [
+      "milk"
+    ]
+  },
+  "tomato sauce": {
+    "any": [
+      "tomato sauce"
+    ]
+  },
+  "tomato soup": {
+    "any": [
+      "tomato soup"
+    ]
+  },
+  "bone-in or boneless rib": {
+    "any": [
+      "bone in"
+    ]
+  },
+  "few sprigs fresh parsley": {
+    "any": [
+      "few parsley"
+    ]
+  },
+  "wine and stock and": {
+    "all": [
+      "wine",
+      "stock"
+    ]
+  },
+  "potato wedge": {
+    "any": [
+      "potato wedge"
+    ]
+  },
+  "pumpkin": {
+    "any": [
+      "pumpkin"
+    ]
+  },
+  "brown sugar": {
+    "any": [
+      "brown sugar"
+    ]
+  },
+  "mushroom": {
+    "any": [
+      "mushroom"
+    ]
+  },
+  "cream of mushroom or": {
+    "any": [
+      "cream mushroom"
+    ]
+  },
+  "rice": {
+    "any": [
+      "rice"
+    ]
+  },
+  "water chestnut": {
+    "any": [
+      "water chestnut"
+    ]
+  },
+  "lime": {
+    "any": [
+      "lime"
+    ]
+  },
+  "avocado oil": {
+    "any": [
+      "avocado oil"
+    ]
+  },
+  "serrano pepper": {
+    "any": [
+      "serrano pepper"
+    ]
+  },
+  "agave": {
+    "any": [
+      "agave"
+    ]
+  },
+  "cilantro leaf": {
+    "any": [
+      "cilantro"
+    ]
+  },
+  "chile powder": {
+    "any": [
+      "chile powder"
+    ]
+  },
+  "bell pepper": {
+    "any": [
+      "bell pepper"
+    ]
+  },
+  "flat-cut corned beef with": {
+    "any": [
+      "flat corned beef"
+    ]
+  },
+  "prepared horseradish": {
+    "any": [
+      "prepared horseradish"
+    ]
+  },
+  "gold potato": {
+    "any": [
+      "gold potato"
+    ]
+  },
+  "very small green cabbage": {
+    "any": [
+      "very green cabbage"
+    ]
+  },
+  "italian parsley": {
+    "any": [
+      "italian parsley"
+    ]
+  },
+  "dijon mustard": {
+    "any": [
+      "dijon mustard"
+    ]
+  },
+  "white wine vinegar": {
+    "any": [
+      "white wine vinegar"
+    ]
+  },
+  "agave nectar": {
+    "any": [
+      "agave nectar"
+    ]
+  },
+  "molass": {
+    "any": [
+      "molass"
+    ]
+  },
+  "grain wheat flour": {
+    "any": [
+      "grain wheat flour"
+    ]
+  },
+  "active yeast": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "lukewarm water": {
+    "any": [
+      "lukewarm water"
+    ]
+  },
+  "olive oil or vegetable": {
+    "any": [
+      "olive oil",
+      "vegetable oil"
+    ]
+  },
+  "honey or maple syrup": {
+    "any": [
+      "honey",
+      "maple syrup"
+    ]
+  },
+  "golden whole wheat flour": {
+    "any": [
+      "golden whole wheat flour"
+    ]
+  },
+  "sunflower": {
+    "any": [
+      "sunflower"
+    ]
+  },
+  "vital wheat gluten": {
+    "any": [
+      "vital wheat gluten"
+    ]
+  },
+  "table salt": {
+    "any": [
+      "salt"
+    ]
+  },
+  "instant yeast": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "active dry yeast": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "clarified butter or vegetable": {
+    "any": [
+      "clarified butter",
+      "vegetable oil"
+    ]
+  },
+  "margarine": {
+    "any": [
+      "margarine"
+    ]
+  },
+  "white sugar": {
+    "any": [
+      "sugar"
+    ]
+  },
+  "baking soda": {
+    "any": [
+      "baking soda"
+    ]
+  },
+  "baking powder": {
+    "any": [
+      "baking powder"
+    ]
+  },
+  "buttermilk": {
+    "any": [
+      "buttermilk"
+    ]
+  },
+  "vanilla": {
+    "any": [
+      "vanilla"
+    ]
+  },
+  "instant vanilla or chocolate": {
+    "any": [
+      "instant vanilla",
+      "chocolate"
+    ]
+  },
+  "nut": {
+    "any": [
+      "nut"
+    ]
+  },
+  "regular oats": {
+    "any": [
+      "regular oats"
+    ]
+  },
+  "banana": {
+    "any": [
+      "banana"
+    ]
+  },
+  "vegetable oil": {
+    "any": [
+      "vegetable oil"
+    ]
+  },
+  "vanilla extract": {
+    "any": [
+      "vanilla extract"
+    ]
+  },
+  "bread flour": {
+    "any": [
+      "bread flour"
+    ]
+  },
+  "multigrain hot cereal": {
+    "any": [
+      "multigrain cereal"
+    ]
+  },
+  "light brown sugar": {
+    "any": [
+      "brown sugar"
+    ]
+  },
+  "bread machine yeast": {
+    "any": [
+      "bread machine yeast"
+    ]
+  },
+  "instant dry yeast": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "yogurt": {
+    "any": [
+      "yogurt"
+    ]
+  },
+  "neutral oil": {
+    "any": [
+      "neutral oil"
+    ]
+  },
+  "granulated sugar": {
+    "any": [
+      "sugar"
+    ]
+  },
+  "yeast or x g": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "honey or sugar": {
+    "any": [
+      "honey",
+      "sugar"
+    ]
+  },
+  "just over pint tepid": {
+    "any": [
+      "just over pint tepid"
+    ]
+  },
+  "just over lb strong": {
+    "any": [
+      "just over strong"
+    ]
+  },
+  "cumin seed": {
+    "any": [
+      "cumin seed"
+    ]
+  },
+  "coriander seed": {
+    "any": [
+      "coriander seed"
+    ]
+  },
+  "g tin chickpea": {
+    "any": [
+      "tin chickpea"
+    ]
+  },
+  "flour for dusting": {
+    "any": [
+      "flour dusting"
+    ]
+  },
+  "nonstick cooking spray": {
+    "any": [
+      "nonstick cooking spray"
+    ]
+  },
+  "whole-wheat flour": {
+    "any": [
+      "whole wheat flour"
+    ]
+  },
+  "egg white": {
+    "any": [
+      "egg"
+    ]
+  },
+  "applesauce": {
+    "any": [
+      "applesauce"
+    ]
+  },
+  "cranberry": {
+    "any": [
+      "cranberry"
+    ]
+  },
+  "quick yeast": {
+    "any": [
+      "quick yeast"
+    ]
+  },
+  "rosemary sprig": {
+    "any": [
+      "rosemary"
+    ]
+  },
+  "lukewarm milk": {
+    "any": [
+      "lukewarm milk"
+    ]
+  },
+  "unbleached all-purpose flour": {
+    "any": [
+      "flour"
+    ]
+  },
+  "active dry yeast or": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "egg yolk with tablespoon": {
+    "any": [
+      "egg"
+    ]
+  },
+  "pretzel salt": {
+    "any": [
+      "salt"
+    ]
+  },
+  "non-stick cooking spray": {
+    "any": [
+      "non cooking spray"
+    ]
+  },
+  "cheddar cheese": {
+    "any": [
+      "cheddar cheese"
+    ]
+  },
+  "velveeta cheese sauce": {
+    "any": [
+      "velveeta cheese sauce"
+    ]
+  },
+  "salsa verde": {
+    "any": [
+      "salsa verde"
+    ]
+  },
+  "nutmeg": {
+    "any": [
+      "nutmeg"
+    ]
+  },
+  "very warm water": {
+    "any": [
+      "very water"
+    ]
+  },
+  "yeast": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "fleischmann's pizza crust yeast": {
+    "any": [
+      "fleischmann s pizza crust yeast"
+    ]
+  },
+  "pizza sauce": {
+    "any": [
+      "pizza sauce"
+    ]
+  },
+  "eggs well": {
+    "any": [
+      "egg"
+    ]
+  },
+  "yeast dissolved in water": {
+    "any": [
+      "yeast dissolved in water"
+    ]
+  },
+  "plenty-warm water": {
+    "any": [
+      "plenty water"
+    ]
+  },
+  "semolina flour": {
+    "any": [
+      "semolina flour"
+    ]
+  },
+  "seasoning tablespoon each dried": {
+    "any": [
+      "italian seasoning"
+    ]
+  },
+  "instant nonfat dry milk": {
+    "any": [
+      "instant nonfat milk"
+    ]
+  },
+  "chunk pineapple": {
+    "any": [
+      "chunk pineapple"
+    ]
+  },
+  "raisin": {
+    "any": [
+      "raisin"
+    ]
+  },
+  "buttermilk biscuit": {
+    "any": [
+      "buttermilk biscuit"
+    ]
+  },
+  "and cups all-purpose flour": {
+    "any": [
+      "flour"
+    ]
+  },
+  "light or dark brown": {
+    "any": [
+      "light",
+      "dark brown"
+    ]
+  },
+  "and cups pumpkin puree": {
+    "any": [
+      "pumpkin puree"
+    ]
+  },
+  "orange juice": {
+    "any": [
+      "orange juice"
+    ]
+  },
+  "semi-sweet chocolate chip": {
+    "any": [
+      "semi sweet chocolate chip"
+    ]
+  },
+  "water or milk": {
+    "any": [
+      "water",
+      "milk"
+    ]
+  },
+  "vegetable oil for frying": {
+    "any": [
+      "vegetable oil frying"
+    ]
+  },
+  "wheat flour": {
+    "any": [
+      "wheat flour"
+    ]
+  },
+  "oat bran": {
+    "any": [
+      "oat bran"
+    ]
+  },
+  "flaxseed": {
+    "any": [
+      "flaxseed"
+    ]
+  },
+  "granny smith apple": {
+    "any": [
+      "granny smith apple"
+    ]
+  },
+  "canola oil": {
+    "any": [
+      "canola oil"
+    ]
+  },
+  "thin-skinned orange": {
+    "any": [
+      "skinned orange"
+    ]
+  },
+  "quite warm water": {
+    "any": [
+      "quite water"
+    ]
+  },
+  "corn oil": {
+    "any": [
+      "corn oil"
+    ]
+  },
+  "i cups warm water": {
+    "any": [
+      "i water"
+    ]
+  },
+  "or ounce active dry": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "or bread flour": {
+    "any": [
+      "bread flour"
+    ]
+  },
+  "salt for sprinkling": {
+    "any": [
+      "salt sprinkling"
+    ]
+  },
+  "less-fat cream cheese": {
+    "any": [
+      "less fat cream cheese"
+    ]
+  },
+  "or frozen raspberry": {
+    "any": [
+      "raspberry"
+    ]
+  },
+  "bisquick": {
+    "any": [
+      "bisquick"
+    ]
+  },
+  "butter or margarine": {
+    "any": [
+      "butter",
+      "margarine"
+    ]
+  },
+  "white pepper": {
+    "any": [
+      "white pepper"
+    ]
+  },
+  "rosemary and sage": {
+    "all": [
+      "rosemary",
+      "sage"
+    ]
+  },
+  "g bread flour": {
+    "any": [
+      "bread flour"
+    ]
+  },
+  "g salt": {
+    "any": [
+      "salt"
+    ]
+  },
+  "g powdered milk": {
+    "any": [
+      "powdered milk"
+    ]
+  },
+  "g sugar": {
+    "any": [
+      "sugar"
+    ]
+  },
+  "and cups warm water": {
+    "any": [
+      "water"
+    ]
+  },
+  "and teaspoons instant or": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "brown sugar or granulated": {
+    "any": [
+      "brown sugar",
+      "granulated"
+    ]
+  },
+  "topping coarse salt coarse": {
+    "any": [
+      "topping coarse salt coarse"
+    ]
+  },
+  "spicy cheese sauce or": {
+    "any": [
+      "spicy cheese sauce"
+    ]
+  },
+  "yellow cornmeal": {
+    "any": [
+      "yellow cornmeal"
+    ]
+  },
+  "cholula green pepper hot": {
+    "any": [
+      "cholula green pepper"
+    ]
+  },
+  "cream-style corn": {
+    "any": [
+      "cream style corn"
+    ]
+  },
+  "sea salt": {
+    "any": [
+      "salt"
+    ]
+  },
+  "almond flavoring": {
+    "any": [
+      "almond flavoring"
+    ]
+  },
+  "coconut flavoring": {
+    "any": [
+      "coconut flavoring"
+    ]
+  },
+  "flaked coconut": {
+    "any": [
+      "flaked coconut"
+    ]
+  },
+  "macadamia nut": {
+    "any": [
+      "macadamia nut"
+    ]
+  },
+  "well-drained tidbit pineapple": {
+    "any": [
+      "tidbit pineapple"
+    ]
+  },
+  "refrigerated pie crust": {
+    "any": [
+      "refrigerated pie crust"
+    ]
+  },
+  "green chili": {
+    "any": [
+      "green chili"
+    ]
+  },
+  "monterey jack cheese": {
+    "any": [
+      "monterey jack cheese"
+    ]
+  },
+  "best ranchero sauce recipe": {
+    "any": [
+      "best ranchero sauce recipe"
+    ]
+  },
+  "old el paso flour": {
+    "any": [
+      "old el paso flour"
+    ]
+  },
+  "mexican chorizo": {
+    "any": [
+      "mexican chorizo"
+    ]
+  },
+  "black beans": {
+    "any": [
+      "black beans"
+    ]
+  },
+  "queso fresco": {
+    "any": [
+      "queso fresco"
+    ]
+  },
+  "possible add-ons cilantro": {
+    "any": [
+      "possible add ons cilantro"
+    ]
+  },
+  "corn syrup": {
+    "any": [
+      "corn syrup"
+    ]
+  },
+  "loaf texas toast bread": {
+    "any": [
+      "loaf texas toast bread"
+    ]
+  },
+  "half-and half cream": {
+    "any": [
+      "half-and-half"
+    ]
+  },
+  "vegetable oil or melted": {
+    "any": [
+      "vegetable oil"
+    ]
+  },
+  "gold medal flour": {
+    "any": [
+      "gold medal flour"
+    ]
+  },
+  "soda": {
+    "any": [
+      "soda"
+    ]
+  },
+  "tart apple": {
+    "any": [
+      "tart apple"
+    ]
+  },
+  "gluten free rolled oats": {
+    "any": [
+      "gluten free rolled oats"
+    ]
+  },
+  "almond milk": {
+    "any": [
+      "almond milk"
+    ]
+  },
+  "pumpkin puree": {
+    "any": [
+      "pumpkin puree"
+    ]
+  },
+  "coconut oil": {
+    "any": [
+      "coconut oil"
+    ]
+  },
+  "pumpkin pie spice": {
+    "any": [
+      "pumpkin pie spice"
+    ]
+  },
+  "handful crushed walnut": {
+    "any": [
+      "handful walnut"
+    ]
+  },
+  "whey protein powder": {
+    "any": [
+      "whey protein powder"
+    ]
+  },
+  "cooking oil": {
+    "any": [
+      "cooking oil"
+    ]
+  },
+  "inch-thick french bread slice": {
+    "any": [
+      "french bread"
+    ]
+  },
+  "maple syrup": {
+    "any": [
+      "maple syrup"
+    ]
+  },
+  "allspice": {
+    "any": [
+      "allspice"
+    ]
+  },
+  "white flour": {
+    "any": [
+      "flour"
+    ]
+  },
+  "oats": {
+    "any": [
+      "oats"
+    ]
+  },
+  "batch mile high biscuit": {
+    "any": [
+      "batch mile high biscuit"
+    ]
+  },
+  "double batch white gravy": {
+    "any": [
+      "double batch white gravy"
+    ]
+  },
+  "hashbrowns bag size unspecified": {
+    "any": [
+      "hashbrowns size"
+    ]
+  },
+  "country breakfast sausage": {
+    "any": [
+      "country breakfast sausage"
+    ]
+  },
+  "bacon quantity unspecified": {
+    "any": [
+      "bacon"
+    ]
+  },
+  "cheese quantity unspecified": {
+    "any": [
+      "cheese"
+    ]
+  },
+  "jalapeno": {
+    "any": [
+      "jalapeno"
+    ]
+  },
+  "fried egg": {
+    "any": [
+      "egg"
+    ]
+  },
+  "pork breakfast sausage": {
+    "any": [
+      "pork breakfast sausage"
+    ]
+  },
+  "butter or bacon fat": {
+    "any": [
+      "butter",
+      "bacon fat"
+    ]
+  },
+  "strawberry": {
+    "any": [
+      "strawberry"
+    ]
+  },
+  "red food coloring": {
+    "any": [
+      "red food coloring"
+    ]
+  },
+  "nutella syrup": {
+    "any": [
+      "nutella syrup"
+    ]
+  },
+  "heaping tablespoons nutella": {
+    "any": [
+      "heaping nutella"
+    ]
+  },
+  "vertically sliced red onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "chicken breast": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "goat cheese": {
+    "any": [
+      "goat cheese"
+    ]
+  },
+  "corn kernel": {
+    "any": [
+      "corn kernel"
+    ]
+  },
+  "lettuce": {
+    "any": [
+      "lettuce"
+    ]
+  },
+  "lemon": {
+    "any": [
+      "lemon"
+    ]
+  },
+  "salt pepper": {
+    "any": [
+      "salt pepper"
+    ]
+  },
+  "chicken tenderloin": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "seasoning salt": {
+    "any": [
+      "seasoning salt"
+    ]
+  },
+  "jalape o cheddar wrap": {
+    "any": [
+      "jalape o cheddar wrap"
+    ]
+  },
+  "caesar dressing": {
+    "any": [
+      "caesar dressing"
+    ]
+  },
+  "muenster cheese": {
+    "any": [
+      "muenster cheese"
+    ]
+  },
+  "pre-chopped onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "bottled minced garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "chipotle chili pepper": {
+    "any": [
+      "chipotle chili pepper"
+    ]
+  },
+  "bottled salsa": {
+    "any": [
+      "bottled salsa"
+    ]
+  },
+  "pre-shredded reduced-fat mexican cheese": {
+    "any": [
+      "pre reduced fat mexican cheese"
+    ]
+  },
+  "chicken tender": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "chicken broth": {
+    "any": [
+      "chicken broth"
+    ]
+  },
+  "chicken taco seasoning": {
+    "any": [
+      "chicken taco seasoning"
+    ]
+  },
+  "baby portabella mushroom": {
+    "any": [
+      "baby portabella mushroom"
+    ]
+  },
+  "green chili sauce": {
+    "any": [
+      "green chili sauce"
+    ]
+  },
+  "coriander powder": {
+    "any": [
+      "coriander powder"
+    ]
+  },
+  "onion powder": {
+    "any": [
+      "onion powder"
+    ]
+  },
+  "cumin powder": {
+    "any": [
+      "cumin powder"
+    ]
+  },
+  "black pepper powder": {
+    "any": [
+      "black pepper powder"
+    ]
+  },
+  "cayenne pepper powder": {
+    "any": [
+      "cayenne pepper powder"
+    ]
+  },
+  "and pounds chicken thigh": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "liquid smoke": {
+    "any": [
+      "liquid smoke"
+    ]
+  },
+  "red": {
+    "any": [
+      "bell pepper"
+    ]
+  },
+  "chipotle mayo": {
+    "any": [
+      "chipotle mayo"
+    ]
+  },
+  "garam masala": {
+    "any": [
+      "garam masala"
+    ]
+  },
+  "wooden skewer": {
+    "any": [
+      "wooden skewer"
+    ]
+  },
+  "heavy cream": {
+    "any": [
+      "heavy cream"
+    ]
+  },
+  "naan bread": {
+    "any": [
+      "naan bread"
+    ]
+  },
+  "jasmine rice": {
+    "any": [
+      "jasmine rice"
+    ]
+  },
+  "raita": {
+    "any": [
+      "raita"
+    ]
+  },
+  "chicken thigh": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "poblano pepper": {
+    "any": [
+      "poblano pepper"
+    ]
+  },
+  "jalape o": {
+    "any": [
+      "jalape o"
+    ]
+  },
+  "white vinegar": {
+    "any": [
+      "white vinegar"
+    ]
+  },
+  "kraft roasted red pepper": {
+    "any": [
+      "kraft roasted red pepper"
+    ]
+  },
+  "reduced-sodium chicken broth": {
+    "any": [
+      "reduced sodium chicken broth"
+    ]
+  },
+  "minute brown rice": {
+    "any": [
+      "minute brown rice"
+    ]
+  },
+  "philadelphia neufchatel cheese": {
+    "any": [
+      "philadelphia neufchatel cheese"
+    ]
+  },
+  "baby or torn spinach": {
+    "any": [
+      "baby",
+      "torn spinach"
+    ]
+  },
+  "kraft grated parmesan cheese": {
+    "any": [
+      "kraft parmesan cheese"
+    ]
+  },
+  "flat-leaf parsley": {
+    "any": [
+      "flat parsley"
+    ]
+  },
+  "seasoned chicken broth": {
+    "any": [
+      "seasoned chicken broth"
+    ]
+  },
+  "celery": {
+    "any": [
+      "celery"
+    ]
+  },
+  "mayo": {
+    "any": [
+      "mayonnaise"
+    ]
+  },
+  "white chicken meat": {
+    "any": [
+      "white chicken meat"
+    ]
+  },
+  "almond": {
+    "any": [
+      "almond"
+    ]
+  },
+  "hard boiled egg": {
+    "any": [
+      "egg"
+    ]
+  },
+  "worcestershire sauce": {
+    "any": [
+      "worcestershire sauce"
+    ]
+  },
+  "potato chip": {
+    "any": [
+      "potato chip"
+    ]
+  },
+  "chicken": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "pineapple": {
+    "any": [
+      "pineapple"
+    ]
+  },
+  "tomato ketchup": {
+    "any": [
+      "tomato ketchup"
+    ]
+  },
+  "sriracha": {
+    "any": [
+      "sriracha"
+    ]
+  },
+  "mustard": {
+    "any": [
+      "mustard"
+    ]
+  },
+  "sherry vinegar": {
+    "any": [
+      "sherry vinegar"
+    ]
+  },
+  "oil spray": {
+    "any": [
+      "oil spray"
+    ]
+  },
+  "herb": {
+    "any": [
+      "herb"
+    ]
+  },
+  "rotisserie chicken": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "salami or soppressata": {
+    "any": [
+      "salami",
+      "soppressata"
+    ]
+  },
+  "pepperoni": {
+    "any": [
+      "pepperoni"
+    ]
+  },
+  "provolone": {
+    "any": [
+      "provolone"
+    ]
+  },
+  "feta": {
+    "any": [
+      "feta"
+    ]
+  },
+  "grape tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "banana pepper": {
+    "any": [
+      "banana pepper"
+    ]
+  },
+  "red onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "parmesan": {
+    "any": [
+      "parmesan cheese"
+    ]
+  },
+  "red wine vinegar": {
+    "any": [
+      "red wine vinegar"
+    ]
+  },
+  "banana pepper juice from": {
+    "any": [
+      "banana pepper juice"
+    ]
+  },
+  "cracked pepper": {
+    "any": [
+      "pepper"
+    ]
+  },
+  "panang curry paste": {
+    "any": [
+      "panang curry paste"
+    ]
+  },
+  "peanut butter": {
+    "any": [
+      "peanut butter"
+    ]
+  },
+  "green bell pepper": {
+    "any": [
+      "green bell pepper"
+    ]
+  },
+  "coconut milk": {
+    "any": [
+      "coconut milk"
+    ]
+  },
+  "cornstarch": {
+    "any": [
+      "cornstarch"
+    ]
+  },
+  "fish sauce": {
+    "any": [
+      "fish sauce"
+    ]
+  },
+  "basil leaf": {
+    "any": [
+      "basil"
+    ]
+  },
+  "black pepper and teaspoon": {
+    "any": [
+      "black pepper"
+    ]
+  },
+  "chicken breast half": {
+    "any": [
+      "chicken breast half"
+    ]
+  },
+  "sourdough bread": {
+    "any": [
+      "sourdough bread"
+    ]
+  },
+  "provolone cheese": {
+    "any": [
+      "provolone cheese"
+    ]
+  },
+  "trimmed arugula": {
+    "any": [
+      "trimmed arugula"
+    ]
+  },
+  "shallot": {
+    "any": [
+      "shallot"
+    ]
+  },
+  "light sour cream": {
+    "any": [
+      "light sour cream"
+    ]
+  },
+  "lettuce leaf": {
+    "any": [
+      "lettuce"
+    ]
+  },
+  "purple cabbage": {
+    "any": [
+      "purple cabbage"
+    ]
+  },
+  "chicken part": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "seedless grape": {
+    "any": [
+      "seedless grape"
+    ]
+  },
+  "celery rib": {
+    "any": [
+      "celery"
+    ]
+  },
+  "scallion": {
+    "any": [
+      "scallion"
+    ]
+  },
+  "dill": {
+    "any": [
+      "dill"
+    ]
+  },
+  "juice of lemon": {
+    "any": [
+      "juice lemon"
+    ]
+  },
+  "chicken breast halves cut": {
+    "any": [
+      "chicken breast halves"
+    ]
+  },
+  "black peppercorn": {
+    "any": [
+      "black pepper"
+    ]
+  },
+  "marjoram": {
+    "any": [
+      "marjoram"
+    ]
+  },
+  "burgundy": {
+    "any": [
+      "burgundy"
+    ]
+  },
+  "portabella mushroom top": {
+    "any": [
+      "portabella mushroom top"
+    ]
+  },
+  "new potato": {
+    "any": [
+      "new potato"
+    ]
+  },
+  "cake flour - spooned": {
+    "any": [
+      "cake flour spooned"
+    ]
+  },
+  "bread flour - spooned": {
+    "any": [
+      "bread flour spooned"
+    ]
+  },
+  "butter cold and cut": {
+    "any": [
+      "butter"
+    ]
+  },
+  "white chocolate chips or": {
+    "any": [
+      "white chocolate chips"
+    ]
+  },
+  "macadamia nuts - roughly": {
+    "any": [
+      "macadamia nuts"
+    ]
+  },
+  "heavy whipping cream": {
+    "any": [
+      "heavy whipping cream"
+    ]
+  },
+  "g caramel popcorn": {
+    "any": [
+      "caramel popcorn"
+    ]
+  },
+  "full-fat cream": {
+    "any": [
+      "full fat cream"
+    ]
+  },
+  "cocoa powder": {
+    "any": [
+      "cocoa powder"
+    ]
+  },
+  "heavy cream or milk": {
+    "any": [
+      "heavy cream",
+      "milk"
+    ]
+  },
+  "graham cracker crumb": {
+    "any": [
+      "graham cracker crumb"
+    ]
+  },
+  "condensed milk": {
+    "any": [
+      "condensed milk"
+    ]
+  },
+  "coconut flake": {
+    "any": [
+      "coconut flake"
+    ]
+  },
+  "instant chocolate pudding": {
+    "any": [
+      "instant chocolate pudding"
+    ]
+  },
+  "half and half or whole milk": {
+    "any": [
+      "half-and-half",
+      "whole milk"
+    ]
+  },
+  "cream cheese at": {
+    "any": [
+      "cream cheese at"
+    ]
+  },
+  "cool whip": {
+    "any": [
+      "cool whip"
+    ]
+  },
+  "bittersweet chocolate": {
+    "any": [
+      "bittersweet chocolate"
+    ]
+  },
+  "milk chocolate": {
+    "any": [
+      "milk chocolate"
+    ]
+  },
+  "cognac": {
+    "any": [
+      "cognac"
+    ]
+  },
+  "dippers such as fruit": {
+    "any": [
+      "dippers such as fruit"
+    ]
+  },
+  "instant vanilla pudding": {
+    "any": [
+      "instant vanilla pudding"
+    ]
+  },
+  "confectioners sugar": {
+    "any": [
+      "powdered sugar"
+    ]
+  },
+  "bars unsweetened baking chocolate": {
+    "any": [
+      "bars unsweetened baking chocolate"
+    ]
+  },
+  "mil": {
+    "any": [
+      "milk"
+    ]
+  },
+  "egg yolk": {
+    "any": [
+      "egg"
+    ]
+  },
+  "pineapple juice": {
+    "any": [
+      "pineapple juice"
+    ]
+  },
+  "cream of coconut": {
+    "any": [
+      "cream coconut"
+    ]
+  },
+  "lime juice -- or": {
+    "any": [
+      "lime juice"
+    ]
+  },
+  "pinches of freshly grated": {
+    "any": [
+      "pinches"
+    ]
+  },
+  "full-fat coconut milk": {
+    "any": [
+      "coconut milk"
+    ]
+  },
+  "coconut water": {
+    "any": [
+      "coconut water"
+    ]
+  },
+  "g white sugar or": {
+    "any": [
+      "sugar"
+    ]
+  },
+  "biscoff cookie butter": {
+    "any": [
+      "biscoff cookie butter"
+    ]
+  },
+  "or small boxes of": {
+    "any": [
+      "boxes"
+    ]
+  },
+  "clear vanilla": {
+    "any": [
+      "clear vanilla"
+    ]
+  },
+  "chocolate chip": {
+    "any": [
+      "chocolate chip"
+    ]
+  },
+  "evaporated milk": {
+    "any": [
+      "evaporated milk"
+    ]
+  },
+  "g dried kataifi pastry": {
+    "any": [
+      "kataifi pastry"
+    ]
+  },
+  "g unsalted butter": {
+    "any": [
+      "butter"
+    ]
+  },
+  "g pistachio cream": {
+    "any": [
+      "pistachio cream"
+    ]
+  },
+  "tahini": {
+    "any": [
+      "tahini"
+    ]
+  },
+  "g dark or milk": {
+    "any": [
+      "dark chocolate",
+      "milk chocolate"
+    ]
+  },
+  "instant coffee": {
+    "any": [
+      "instant coffee"
+    ]
+  },
+  "marscarpone cheese or cream": {
+    "any": [
+      "marscarpone cheese",
+      "cream"
+    ]
+  },
+  "semi-sweet baking chocolate": {
+    "any": [
+      "semi sweet baking chocolate"
+    ]
+  },
+  "banana liqueur": {
+    "any": [
+      "banana liqueur"
+    ]
+  },
+  "myers rum": {
+    "any": [
+      "myers rum"
+    ]
+  },
+  "vanilla ice cream": {
+    "any": [
+      "vanilla ice cream"
+    ]
+  },
+  "instant or 'rapid rise": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "g ferrero rocher chocolate": {
+    "any": [
+      "ferrero rocher chocolate"
+    ]
+  },
+  "g unsweetened cocoa powder": {
+    "any": [
+      "unsweetened cocoa powder"
+    ]
+  },
+  "g oat milk": {
+    "any": [
+      "oat milk"
+    ]
+  },
+  "g heavy cream": {
+    "any": [
+      "heavy cream"
+    ]
+  },
+  "g powdered sugar": {
+    "any": [
+      "powdered sugar"
+    ]
+  },
+  "clear vanilla extract": {
+    "any": [
+      "clear vanilla extract"
+    ]
+  },
+  "heavy cream can sub": {
+    "any": [
+      "heavy cream sub"
+    ]
+  },
+  "butter margarine": {
+    "any": [
+      "butter margarine"
+    ]
+  },
+  "corn starch": {
+    "any": [
+      "corn starch"
+    ]
+  },
+  "confectioners' sugar": {
+    "any": [
+      "powdered sugar"
+    ]
+  },
+  "up to cup vegetable": {
+    "any": [
+      "up vegetable"
+    ]
+  },
+  "marshmallow": {
+    "any": [
+      "marshmallow"
+    ]
+  },
+  "clear gluten free vanilla": {
+    "any": [
+      "clear gluten free vanilla"
+    ]
+  },
+  "clear butter flavoured extract": {
+    "any": [
+      "clear butter flavoured extract"
+    ]
+  },
+  "white corn syrup": {
+    "any": [
+      "white corn syrup"
+    ]
+  },
+  "flavoring": {
+    "any": [
+      "flavoring"
+    ]
+  },
+  "skim milk": {
+    "any": [
+      "skim milk"
+    ]
+  },
+  "ice": {
+    "any": [
+      "ice"
+    ]
+  },
+  "sticky rice": {
+    "any": [
+      "sticky rice"
+    ]
+  },
+  "or fresh coconut milk": {
+    "any": [
+      "coconut milk"
+    ]
+  },
+  "palm sugar": {
+    "any": [
+      "palm sugar"
+    ]
+  },
+  "mangoe": {
+    "any": [
+      "mangoe"
+    ]
+  },
+  "peaches or papaya": {
+    "any": [
+      "peaches",
+      "papaya"
+    ]
+  },
+  "cube butter": {
+    "any": [
+      "cube butter"
+    ]
+  },
+  "light corn syrup": {
+    "any": [
+      "light corn syrup"
+    ]
+  },
+  "g good-quality milk chocolate": {
+    "any": [
+      "good quality milk chocolate"
+    ]
+  },
+  "smallish egg": {
+    "any": [
+      "egg"
+    ]
+  },
+  "broken up chocolate of": {
+    "any": [
+      "broken up chocolate"
+    ]
+  },
+  "berries and ice cream": {
+    "all": [
+      "berries",
+      "ice cream"
+    ]
+  },
+  "shortening": {
+    "any": [
+      "shortening"
+    ]
+  },
+  "cream of tartar": {
+    "any": [
+      "cream tartar"
+    ]
+  },
+  "g powdered peanut butter": {
+    "any": [
+      "powdered peanut butter"
+    ]
+  },
+  "scoop vanilla protein powder": {
+    "any": [
+      "scoop vanilla protein powder"
+    ]
+  },
+  "instant vanilla pudding mix": {
+    "any": [
+      "instant vanilla pudding mix"
+    ]
+  },
+  "tbls butter": {
+    "any": [
+      "tbls butter"
+    ]
+  },
+  "dairy sour cream": {
+    "any": [
+      "dairy sour cream"
+    ]
+  },
+  "crispy rice cereal": {
+    "any": [
+      "crispy rice cereal"
+    ]
+  },
+  "store-bought soft caramel": {
+    "any": [
+      "store bought soft caramel"
+    ]
+  },
+  "egg wash": {
+    "any": [
+      "egg"
+    ]
+  },
+  "flake sea salt": {
+    "any": [
+      "salt"
+    ]
+  },
+  "crystal sanding sugar": {
+    "any": [
+      "crystal sanding sugar"
+    ]
+  },
+  "brioche or challah bread": {
+    "any": [
+      "brioche",
+      "challah bread"
+    ]
+  },
+  "half-n-half may": {
+    "any": [
+      "half n half may"
+    ]
+  },
+  "sea salt flake": {
+    "any": [
+      "sea salt flake"
+    ]
+  },
+  "dutch-process cocoa powder": {
+    "any": [
+      "dutch process cocoa powder"
+    ]
+  },
+  "tablepoon baking soda": {
+    "any": [
+      "tablepoon baking soda"
+    ]
+  },
+  "plus tablespoons safflower oil": {
+    "any": [
+      "safflower oil"
+    ]
+  },
+  "plus tablespoons dutch-process cocoa": {
+    "any": [
+      "dutch process cocoa"
+    ]
+  },
+  "semisweet chocolate": {
+    "any": [
+      "semisweet chocolate"
+    ]
+  },
+  "garnish flaked sea salt": {
+    "any": [
+      "flaked sea salt"
+    ]
+  },
+  "light coconut milk": {
+    "any": [
+      "coconut milk"
+    ]
+  },
+  "granulated tapioca": {
+    "any": [
+      "granulated tapioca"
+    ]
+  },
+  "sesame seed": {
+    "any": [
+      "sesame seed"
+    ]
+  },
+  "rice krispies cereal": {
+    "any": [
+      "rice krispies cereal"
+    ]
+  },
+  "golden graham cereal": {
+    "any": [
+      "golden graham cereal"
+    ]
+  },
+  "corn chex": {
+    "any": [
+      "corn chex"
+    ]
+  },
+  "coconut": {
+    "any": [
+      "coconut"
+    ]
+  },
+  "karo syrup": {
+    "any": [
+      "karo syrup"
+    ]
+  },
+  "instant yeast or active": {
+    "any": [
+      "yeast"
+    ]
+  },
+  "peanut oil or vegetable": {
+    "any": [
+      "peanut oil",
+      "vegetable oil"
+    ]
+  },
+  "packaged white cake mix": {
+    "any": [
+      "packaged white cake mix"
+    ]
+  },
+  "strawberry jell-o": {
+    "any": [
+      "strawberry jell o"
+    ]
+  },
+  "strawberries with juice": {
+    "any": [
+      "strawberries juice"
+    ]
+  },
+  "yellow cake mix": {
+    "any": [
+      "yellow cake mix"
+    ]
+  },
+  "pecan": {
+    "any": [
+      "pecan"
+    ]
+  },
+  "caramel sauce for drizzling": {
+    "any": [
+      "caramel sauce drizzling"
+    ]
+  },
+  "ice cream": {
+    "any": [
+      "ice cream"
+    ]
+  },
+  "smuckers chocolate magic shell": {
+    "any": [
+      "smuckers chocolate magic shell"
+    ]
+  },
+  "applesauce or oil": {
+    "any": [
+      "applesauce",
+      "oil"
+    ]
+  },
+  "pineapple in juice": {
+    "any": [
+      "pineapple in juice"
+    ]
+  },
+  "strawberries or other fruit": {
+    "any": [
+      "strawberries",
+      "other fruit"
+    ]
+  },
+  "white cake mix": {
+    "any": [
+      "white cake mix"
+    ]
+  },
+  "instant white chocolate pudding": {
+    "any": [
+      "instant white chocolate pudding"
+    ]
+  },
+  "white chocolate chip": {
+    "any": [
+      "white chocolate chip"
+    ]
+  },
+  "red raspberry preserve": {
+    "any": [
+      "red raspberry preserve"
+    ]
+  },
+  "white chocolate jell-o instant": {
+    "any": [
+      "white chocolate jell o instant"
+    ]
+  },
+  "white cake mix package": {
+    "any": [
+      "white cake mix"
+    ]
+  },
+  "almond extract": {
+    "any": [
+      "almond extract"
+    ]
+  },
+  "generous cups heavy cream": {
+    "any": [
+      "generous heavy cream"
+    ]
+  },
+  "generous cup grand marnier": {
+    "any": [
+      "generous grand marnier"
+    ]
+  },
+  "tempered bittersweet chocolate": {
+    "any": [
+      "tempered bittersweet chocolate"
+    ]
+  },
+  "tempered white chocolate": {
+    "any": [
+      "tempered white chocolate"
+    ]
+  },
+  "sifted dutch-process cocoa": {
+    "any": [
+      "sifted dutch process cocoa"
+    ]
+  },
+  "pecan half": {
+    "any": [
+      "pecan half"
+    ]
+  },
+  "broken nut": {
+    "any": [
+      "broken nut"
+    ]
+  },
+  "slivered almond": {
+    "any": [
+      "slivered almond"
+    ]
+  },
+  "dark brown sugar": {
+    "any": [
+      "brown sugar"
+    ]
+  },
+  "browned butter": {
+    "any": [
+      "browned butter"
+    ]
+  },
+  "aged vanilla extract": {
+    "any": [
+      "aged vanilla extract"
+    ]
+  },
+  "cake flour": {
+    "any": [
+      "cake flour"
+    ]
+  },
+  "solid milk chocolate": {
+    "any": [
+      "solid milk chocolate"
+    ]
+  },
+  "semisweet chocolate chip": {
+    "any": [
+      "semisweet chocolate chip"
+    ]
+  },
+  "english toffee bit": {
+    "any": [
+      "english toffee bit"
+    ]
+  },
+  "flour source alternative cup": {
+    "any": [
+      "flour source alternative"
+    ]
+  },
+  "margarine or butter": {
+    "any": [
+      "margarine",
+      "butter"
+    ]
+  },
+  "milk chocolate chip": {
+    "any": [
+      "milk chocolate chip"
+    ]
+  },
+  "date": {
+    "any": [
+      "date"
+    ]
+  },
+  "rice krispy": {
+    "any": [
+      "rice krispy"
+    ]
+  },
+  "plus tbsp granulated sugar": {
+    "any": [
+      "sugar"
+    ]
+  },
+  "rolled oats": {
+    "any": [
+      "rolled oats"
+    ]
+  },
+  "nestle tollhouse semisweet chocolate": {
+    "any": [
+      "nestle tollhouse semisweet chocolate"
+    ]
+  },
+  "butterscotch chip": {
+    "any": [
+      "butterscotch chip"
+    ]
+  },
+  "oatmeal": {
+    "any": [
+      "oatmeal"
+    ]
+  },
+  "cocoa": {
+    "any": [
+      "cocoa"
+    ]
+  },
+  "plus tbsp creamy peanut": {
+    "any": [
+      "creamy peanut"
+    ]
+  },
+  "peanut butter cup": {
+    "any": [
+      "peanut butter"
+    ]
+  },
+  "peanut butter chocolate chip": {
+    "any": [
+      "peanut butter chocolate chip"
+    ]
+  },
+  "reese's pieces or mini": {
+    "any": [
+      "reese s",
+      "mini"
+    ]
+  },
+  "light cream": {
+    "any": [
+      "light cream"
+    ]
+  },
+  "soft butter": {
+    "any": [
+      "soft butter"
+    ]
+  },
+  "creamy peanut butter": {
+    "any": [
+      "creamy peanut butter"
+    ]
+  },
+  "reese's peanut butter cup": {
+    "any": [
+      "reese s peanut butter"
+    ]
+  },
+  "chocolate or vanilla shakeology": {
+    "any": [
+      "chocolate",
+      "vanilla shakeology"
+    ]
+  },
+  "all-natural peanut butter": {
+    "any": [
+      "all natural peanut butter"
+    ]
+  },
+  "quick-cooking rolled oats": {
+    "any": [
+      "quick cooking rolled oats"
+    ]
+  },
+  "cookies cup butter": {
+    "any": [
+      "cookies butter"
+    ]
+  },
+  "each baking soda": {
+    "any": [
+      "baking soda"
+    ]
+  },
+  "granulated sugar for pressing": {
+    "any": [
+      "granulated sugar pressing"
+    ]
+  },
+  "frosting cup butter": {
+    "any": [
+      "frosting butter"
+    ]
+  },
+  "cream or milk": {
+    "any": [
+      "cream",
+      "milk"
+    ]
+  },
+  "rich -inch pie crust": {
+    "any": [
+      "rich pie crust"
+    ]
+  },
+  "yellow sugar": {
+    "any": [
+      "yellow sugar"
+    ]
+  },
+  "white karo syrup": {
+    "any": [
+      "white karo syrup"
+    ]
+  },
+  "tub of cool whip": {
+    "any": [
+      "tub cool whip"
+    ]
+  },
+  "hershey bar": {
+    "any": [
+      "hershey bar"
+    ]
+  },
+  "oreo pie crust": {
+    "any": [
+      "oreo pie crust"
+    ]
+  },
+  "chunky peanut butter": {
+    "any": [
+      "chunky peanut butter"
+    ]
+  },
+  "chocolate pie crust": {
+    "any": [
+      "chocolate pie crust"
+    ]
+  },
+  "caramel": {
+    "any": [
+      "caramel"
+    ]
+  },
+  "store-bought pie crust": {
+    "any": [
+      "store bought pie crust"
+    ]
+  },
+  "chocolate": {
+    "any": [
+      "chocolate"
+    ]
+  },
+  "scoop chocolate protein powder": {
+    "any": [
+      "scoop chocolate protein powder"
+    ]
+  },
+  "milk of choice": {
+    "any": [
+      "milk"
+    ]
+  },
+  "edy's slow churn vanilla": {
+    "any": [
+      "edy s slow churn vanilla"
+    ]
+  },
+  "vingar": {
+    "any": [
+      "vingar"
+    ]
+  },
+  "m ms": {
+    "any": [
+      "m ms"
+    ]
+  },
+  "oreo": {
+    "any": [
+      "oreo"
+    ]
+  },
+  "knifefulls of peanut butter": {
+    "any": [
+      "knifefulls peanut butter"
+    ]
+  },
+  "spoonful of chocolate milk": {
+    "any": [
+      "spoonful chocolate milk"
+    ]
+  },
+  "white rice": {
+    "any": [
+      "white rice"
+    ]
+  },
+  "cinnamon stick": {
+    "any": [
+      "cinnamon"
+    ]
+  },
+  "syrup": {
+    "any": [
+      "syrup"
+    ]
+  },
+  "carbonated water": {
+    "any": [
+      "carbonated water"
+    ]
+  },
+  "cream": {
+    "any": [
+      "cream"
+    ]
+  },
+  "root beer extract": {
+    "any": [
+      "root beer extract"
+    ]
+  },
+  "fruit punch concentrate": {
+    "any": [
+      "fruit punch concentrate"
+    ]
+  },
+  "oz-can pineapple juice": {
+    "any": [
+      "pineapple juice"
+    ]
+  },
+  "ginger ale": {
+    "any": [
+      "ginger ale"
+    ]
+  },
+  "ice cube": {
+    "any": [
+      "ice cube"
+    ]
+  },
+  "ginger root or t": {
+    "any": [
+      "ginger"
+    ]
+  },
+  "allspice berries or t": {
+    "any": [
+      "allspice"
+    ]
+  },
+  "apple cider": {
+    "any": [
+      "apple cider"
+    ]
+  },
+  "thyme leaf": {
+    "any": [
+      "thyme"
+    ]
+  },
+  "seasonal fruit": {
+    "any": [
+      "seasonal fruit"
+    ]
+  },
+  "fat free half-and-half": {
+    "any": [
+      "half-and-half"
+    ]
+  },
+  "white balsamic vinegar": {
+    "any": [
+      "white balsamic vinegar"
+    ]
+  },
+  "kiwifruit": {
+    "any": [
+      "kiwifruit"
+    ]
+  },
+  "yellow peach": {
+    "any": [
+      "yellow peach"
+    ]
+  },
+  "blackberry": {
+    "any": [
+      "blackberry"
+    ]
+  },
+  "seeds from medium pomegranate": {
+    "any": [
+      "seeds pomegranate"
+    ]
+  },
+  "sweet potato": {
+    "any": [
+      "sweet potato"
+    ]
+  },
+  "onion chip": {
+    "any": [
+      "onion"
+    ]
+  },
+  "potato": {
+    "any": [
+      "potato"
+    ]
+  },
+  "shell macaroni": {
+    "any": [
+      "shell macaroni"
+    ]
+  },
+  "crab": {
+    "any": [
+      "crab"
+    ]
+  },
+  "celery stalks": {
+    "any": [
+      "celery stalks"
+    ]
+  },
+  "pickle": {
+    "any": [
+      "pickle"
+    ]
+  },
+  "petite peas": {
+    "any": [
+      "petite peas"
+    ]
+  },
+  "pork loin": {
+    "any": [
+      "pork loin"
+    ]
+  },
+  "maraschino cherry": {
+    "any": [
+      "maraschino cherry"
+    ]
+  },
+  "baking potato": {
+    "any": [
+      "baking potato"
+    ]
+  },
+  "lamb": {
+    "any": [
+      "lamb"
+    ]
+  },
+  "cube beef bouillon": {
+    "any": [
+      "cube beef bouillon"
+    ]
+  },
+  "button mushroom": {
+    "any": [
+      "button mushroom"
+    ]
+  },
+  "baked beans": {
+    "any": [
+      "baked beans"
+    ]
+  },
+  "brown gravy mix": {
+    "any": [
+      "brown gravy mix"
+    ]
+  },
+  "pasta": {
+    "any": [
+      "pasta"
+    ]
+  },
+  "cracks black pepper": {
+    "any": [
+      "cracks black pepper"
+    ]
+  },
+  "pine nut": {
+    "any": [
+      "pine nut"
+    ]
+  },
+  "spaghetti": {
+    "any": [
+      "spaghetti"
+    ]
+  },
+  "giant can of tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "tomato paste": {
+    "any": [
+      "tomato paste"
+    ]
+  },
+  "italian seasonings oregano": {
+    "any": [
+      "italian seasonings oregano"
+    ]
+  },
+  "olive": {
+    "any": [
+      "olive"
+    ]
+  },
+  "velveeta cheese": {
+    "any": [
+      "velveeta cheese"
+    ]
+  },
+  "cream of chicken soup": {
+    "any": [
+      "cream chicken soup"
+    ]
+  },
+  "mozzarella cheese": {
+    "any": [
+      "mozzarella cheese"
+    ]
+  },
+  "ramen noodles": {
+    "any": [
+      "ramen noodles"
+    ]
+  },
+  "red pepper flake": {
+    "any": [
+      "red pepper flake"
+    ]
+  },
+  "cucumber": {
+    "any": [
+      "cucumber"
+    ]
+  },
+  "rice wine vinegar": {
+    "any": [
+      "rice wine vinegar"
+    ]
+  },
+  "soba noodles": {
+    "any": [
+      "soba noodles"
+    ]
+  },
+  "green onions cut diagonally": {
+    "any": [
+      "green onions"
+    ]
+  },
+  "cavatappi pasta": {
+    "any": [
+      "cavatappi pasta"
+    ]
+  },
+  "pesto": {
+    "any": [
+      "pesto"
+    ]
+  },
+  "fettuccine": {
+    "any": [
+      "fettuccine"
+    ]
+  },
+  "whipping cream": {
+    "any": [
+      "whipping cream"
+    ]
+  },
+  "real parmesan cheese": {
+    "any": [
+      "real parmesan cheese"
+    ]
+  },
+  "thai red curry rub": {
+    "any": [
+      "thai red curry rub"
+    ]
+  },
+  "pad thai noodles": {
+    "any": [
+      "pad thai noodles"
+    ]
+  },
+  "chicken stock": {
+    "any": [
+      "chicken stock"
+    ]
+  },
+  "green onions with top": {
+    "any": [
+      "green onions top"
+    ]
+  },
+  "prepared pad thai sauce": {
+    "any": [
+      "prepared pad thai sauce"
+    ]
+  },
+  "bean sprouts": {
+    "any": [
+      "bean sprouts"
+    ]
+  },
+  "peanut": {
+    "any": [
+      "peanut"
+    ]
+  },
+  "pork roast": {
+    "any": [
+      "pork roast"
+    ]
+  },
+  "salsa": {
+    "any": [
+      "salsa"
+    ]
+  },
+  "dr pepper": {
+    "any": [
+      "dr pepper"
+    ]
+  },
+  "water to half-fill crockpot": {
+    "any": [
+      "water half fill crockpot"
+    ]
+  },
+  "buttermilk ranch dressing": {
+    "any": [
+      "buttermilk ranch dressing"
+    ]
+  },
+  "cubes chicken bouillon": {
+    "any": [
+      "cubes chicken bouillon"
+    ]
+  },
+  "black or pinto beans": {
+    "any": [
+      "black",
+      "pinto beans"
+    ]
+  },
+  "corn": {
+    "any": [
+      "corn"
+    ]
+  },
+  "rubbed sage": {
+    "any": [
+      "rubbed sage"
+    ]
+  },
+  "cayenne": {
+    "any": [
+      "cayenne"
+    ]
+  },
+  "center-cut pork chop": {
+    "any": [
+      "center pork chop"
+    ]
+  },
+  "baby back pork rib": {
+    "any": [
+      "baby back pork"
+    ]
+  },
+  "chipotle pepper": {
+    "any": [
+      "chipotle pepper"
+    ]
+  },
+  "ketchup": {
+    "any": [
+      "ketchup"
+    ]
+  },
+  "seedless blackberry preserve": {
+    "any": [
+      "seedless blackberry preserve"
+    ]
+  },
+  "reserved spice rub from": {
+    "any": [
+      "reserved spice rub"
+    ]
+  },
+  "weight unspecified": {
+    "any": [
+      "weight"
+    ]
+  },
+  "apple juice": {
+    "any": [
+      "apple juice"
+    ]
+  },
+  "bbq sauce": {
+    "any": [
+      "bbq sauce"
+    ]
+  },
+  "pork shoulder roast": {
+    "any": [
+      "pork shoulder roast"
+    ]
+  },
+  "mexican beer": {
+    "any": [
+      "mexican beer"
+    ]
+  },
+  "pork tenderloin": {
+    "any": [
+      "pork tenderloin"
+    ]
+  },
+  "jalapeno with seed": {
+    "any": [
+      "jalapeno seed"
+    ]
+  },
+  "salt and freshly ground": {
+    "all": [
+      "salt",
+      "black pepper"
+    ]
+  },
+  "pork shoulder": {
+    "any": [
+      "pork shoulder"
+    ]
+  },
+  "achiote paste": {
+    "any": [
+      "achiote paste"
+    ]
+  },
+  "epazote": {
+    "any": [
+      "epazote"
+    ]
+  },
+  "flour or corn tortilla": {
+    "any": [
+      "flour tortilla",
+      "corn tortilla"
+    ]
+  },
+  "tomato salsa": {
+    "any": [
+      "tomato salsa"
+    ]
+  },
+  "pasilla dried chile": {
+    "any": [
+      "pasilla chile"
+    ]
+  },
+  "chiles de arbol": {
+    "any": [
+      "chiles de arbol"
+    ]
+  },
+  "ono s hawaiian seasoning": {
+    "any": [
+      "ono s hawaiian seasoning"
+    ]
+  },
+  "herdez guacamole salsa": {
+    "any": [
+      "herdez guacamole salsa"
+    ]
+  },
+  "ranch dressing": {
+    "any": [
+      "ranch dressing"
+    ]
+  },
+  "brown or white rice": {
+    "any": [
+      "brown",
+      "white rice"
+    ]
+  },
+  "water for white": {
+    "any": [
+      "water white"
+    ]
+  },
+  "chicken bouillon for white": {
+    "any": [
+      "chicken bouillon white"
+    ]
+  },
+  "onion or a dash": {
+    "any": [
+      "onion"
+    ]
+  },
+  "or cans black beans": {
+    "any": [
+      "black beans"
+    ]
+  },
+  "napa cabbage": {
+    "any": [
+      "napa cabbage"
+    ]
+  },
+  "trimmed -oz bone-in center-cut": {
+    "any": [
+      "trimmed bone in center"
+    ]
+  },
+  "sherry": {
+    "any": [
+      "sherry"
+    ]
+  },
+  "sage": {
+    "any": [
+      "sage"
+    ]
+  },
+  "bacon slice": {
+    "any": [
+      "bacon"
+    ]
+  },
+  "seeded jalapeno": {
+    "any": [
+      "jalapeno"
+    ]
+  },
+  "kosher salt and freshly": {
+    "all": [
+      "salt",
+      "black pepper"
+    ]
+  },
+  "romaine lettuce": {
+    "any": [
+      "romaine lettuce"
+    ]
+  },
+  "ovaline fresh mozzarella": {
+    "any": [
+      "ovaline mozzarella"
+    ]
+  },
+  "cherry tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "coleslaw mix": {
+    "any": [
+      "coleslaw mix"
+    ]
+  },
+  "or head cabbage": {
+    "any": [
+      "cabbage"
+    ]
+  },
+  "chicken or cooked chicken": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "cashew piece": {
+    "any": [
+      "cashew"
+    ]
+  },
+  "flavor packets from ramen": {
+    "any": [
+      "flavor packets ramen"
+    ]
+  },
+  "bacon chopped and browned": {
+    "all": [
+      "bacon",
+      "browned"
+    ]
+  },
+  "hard-boiled egg": {
+    "any": [
+      "egg"
+    ]
+  },
+  "blue cheese": {
+    "any": [
+      "blue cheese"
+    ]
+  },
+  "natural sour cream or": {
+    "any": [
+      "natural sour cream"
+    ]
+  },
+  "dill or teaspoon fresh": {
+    "any": [
+      "dill"
+    ]
+  },
+  "breaded spicy chicken breast": {
+    "any": [
+      "breaded spicy chicken breast"
+    ]
+  },
+  "baby spinach": {
+    "any": [
+      "baby spinach"
+    ]
+  },
+  "tomato cut into wedge": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "green pepper": {
+    "any": [
+      "green pepper"
+    ]
+  },
+  "baby carrot": {
+    "any": [
+      "baby carrot"
+    ]
+  },
+  "mexicorn": {
+    "any": [
+      "mexicorn"
+    ]
+  },
+  "barbecue sauce": {
+    "any": [
+      "barbecue sauce"
+    ]
+  },
+  "prepared ranch dressing": {
+    "any": [
+      "prepared ranch dressing"
+    ]
+  },
+  "mexican blend cheese": {
+    "any": [
+      "mexican cheese blend"
+    ]
+  },
+  "english cucumber": {
+    "any": [
+      "english cucumber"
+    ]
+  },
+  "pistachio": {
+    "any": [
+      "pistachio"
+    ]
+  },
+  "feta cheese": {
+    "any": [
+      "feta cheese"
+    ]
+  },
+  "chili lime seasoning": {
+    "any": [
+      "chili lime seasoning"
+    ]
+  },
+  "couscous": {
+    "any": [
+      "couscous"
+    ]
+  },
+  "broccoli": {
+    "any": [
+      "broccoli"
+    ]
+  },
+  "calamata olive": {
+    "any": [
+      "calamata olive"
+    ]
+  },
+  "sun dried tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "broccoli - heated": {
+    "any": [
+      "broccoli heated"
+    ]
+  },
+  "kalamata olive": {
+    "any": [
+      "kalamata olive"
+    ]
+  },
+  "fresh-squeezed lemon juice": {
+    "any": [
+      "squeezed lemon juice"
+    ]
+  },
+  "high quality extra virgin": {
+    "any": [
+      "high quality"
+    ]
+  },
+  "high quality red wine": {
+    "any": [
+      "high quality red wine"
+    ]
+  },
+  "sea salt black pepper": {
+    "any": [
+      "sea salt black pepper"
+    ]
+  },
+  "seeded jalapeno pepper": {
+    "any": [
+      "jalapeno pepper"
+    ]
+  },
+  "dark red kidney beans": {
+    "any": [
+      "dark red kidney beans"
+    ]
+  },
+  "white beans": {
+    "any": [
+      "white beans"
+    ]
+  },
+  "chickpea": {
+    "any": [
+      "chickpea"
+    ]
+  },
+  "marinated artichoke heart": {
+    "any": [
+      "marinated artichoke heart"
+    ]
+  },
+  "sun dried tomatoes packed": {
+    "any": [
+      "sun tomatoes"
+    ]
+  },
+  "squeeze of lemon juice": {
+    "any": [
+      "squeeze lemon juice"
+    ]
+  },
+  "few grinds of black": {
+    "any": [
+      "few grinds black"
+    ]
+  },
+  "raspberry vinegar": {
+    "any": [
+      "raspberry vinegar"
+    ]
+  },
+  "raspberry jam": {
+    "any": [
+      "raspberry jam"
+    ]
+  },
+  "raspberry": {
+    "any": [
+      "raspberry"
+    ]
+  },
+  "kiwis": {
+    "any": [
+      "kiwis"
+    ]
+  },
+  "italian panella bread": {
+    "any": [
+      "italian panella bread"
+    ]
+  },
+  "plum tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "prepared pesto": {
+    "any": [
+      "prepared pesto"
+    ]
+  },
+  "pecorino romano cheese": {
+    "any": [
+      "pecorino romano cheese"
+    ]
+  },
+  "corned beef": {
+    "any": [
+      "corned beef"
+    ]
+  },
+  "rye bread": {
+    "any": [
+      "rye bread"
+    ]
+  },
+  "sauerkraut": {
+    "any": [
+      "sauerkraut"
+    ]
+  },
+  "swiss cheese": {
+    "any": [
+      "swiss cheese"
+    ]
+  },
+  "chili garlic sauce": {
+    "any": [
+      "chili garlic sauce"
+    ]
+  },
+  "creamy horseradish": {
+    "any": [
+      "creamy horseradish"
+    ]
+  },
+  "peppered turkey": {
+    "any": [
+      "peppered turkey"
+    ]
+  },
+  "portabella mushroom": {
+    "any": [
+      "portabella mushroom"
+    ]
+  },
+  "sun-dried tomato mayo": {
+    "any": [
+      "sun tomato mayo"
+    ]
+  },
+  "panini bread": {
+    "any": [
+      "panini bread"
+    ]
+  },
+  "italian salad dressing": {
+    "any": [
+      "italian salad dressing"
+    ]
+  },
+  "croissants split": {
+    "any": [
+      "croissants split"
+    ]
+  },
+  "plump tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "yellow onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "jalapeno pepper": {
+    "any": [
+      "jalapeno pepper"
+    ]
+  },
+  "ancho powder": {
+    "any": [
+      "ancho powder"
+    ]
+  },
+  "guajillo powder": {
+    "any": [
+      "guajillo powder"
+    ]
+  },
+  "chipotle powder": {
+    "any": [
+      "chipotle powder"
+    ]
+  },
+  "juice from lime": {
+    "any": [
+      "juice lime"
+    ]
+  },
+  "plum tomatoes cut into": {
+    "any": [
+      "plum tomatoes"
+    ]
+  },
+  "onion cut into wedge": {
+    "any": [
+      "onion"
+    ]
+  },
+  "tortilla chip": {
+    "any": [
+      "tortilla chip"
+    ]
+  },
+  "jack daniel": {
+    "any": [
+      "jack daniel"
+    ]
+  },
+  "pepper sauce": {
+    "any": [
+      "pepper sauce"
+    ]
+  },
+  "piquillo peppers or roasted": {
+    "any": [
+      "piquillo peppers",
+      "roasted"
+    ]
+  },
+  "green chile": {
+    "any": [
+      "green chile"
+    ]
+  },
+  "real mayonnaise": {
+    "any": [
+      "real mayonnaise"
+    ]
+  },
+  "avocado oil mayo": {
+    "any": [
+      "avocado oil mayo"
+    ]
+  },
+  "chile": {
+    "any": [
+      "chile"
+    ]
+  },
+  "ranch dip mix": {
+    "any": [
+      "ranch dip mix"
+    ]
+  },
+  "cotija cheese": {
+    "any": [
+      "cotija cheese"
+    ]
+  },
+  "sauce": {
+    "any": [
+      "sauce"
+    ]
+  },
+  "well-stirred tahini": {
+    "any": [
+      "stirred tahini"
+    ]
+  },
+  "water or aquafaba": {
+    "any": [
+      "water",
+      "aquafaba"
+    ]
+  },
+  "chicken stock cube bouillon": {
+    "any": [
+      "chicken stock cube bouillon"
+    ]
+  },
+  "beef stock cube bouillon": {
+    "any": [
+      "beef stock cube bouillon"
+    ]
+  },
+  "boiling water": {
+    "any": [
+      "boiling water"
+    ]
+  },
+  "g tbsp butter": {
+    "any": [
+      "butter"
+    ]
+  },
+  "chipotle pepper in adobo": {
+    "any": [
+      "chipotle pepper in adobo"
+    ]
+  },
+  "ancho chile powder": {
+    "any": [
+      "ancho chile powder"
+    ]
+  },
+  "ketchup-style chili sauce": {
+    "any": [
+      "ketchup style chili sauce"
+    ]
+  },
+  "dill pickle": {
+    "any": [
+      "dill pickle"
+    ]
+  },
+  "horseradish": {
+    "any": [
+      "horseradish"
+    ]
+  },
+  "caper": {
+    "any": [
+      "caper"
+    ]
+  },
+  "dill relish": {
+    "any": [
+      "dill relish"
+    ]
+  },
+  "lime or lemon juice": {
+    "any": [
+      "lime",
+      "lemon juice"
+    ]
+  },
+  "dashes of tabasco sauce": {
+    "any": [
+      "dashes tabasco sauce"
+    ]
+  },
+  "sweet cherry": {
+    "any": [
+      "sweet cherry"
+    ]
+  },
+  "grain mustard": {
+    "any": [
+      "grain mustard"
+    ]
+  },
+  "parsely": {
+    "any": [
+      "parsely"
+    ]
+  },
+  "snipped chives": {
+    "any": [
+      "snipped chives"
+    ]
+  },
+  "creole seasoning": {
+    "any": [
+      "creole seasoning"
+    ]
+  },
+  "medium-hot salsa": {
+    "any": [
+      "salsa"
+    ]
+  },
+  "garlic l clove": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "chiles de rbol stem": {
+    "any": [
+      "chiles de rbol stem"
+    ]
+  },
+  "white onion roughly chopped": {
+    "any": [
+      "onion"
+    ]
+  },
+  "white vinegar or tbsp": {
+    "any": [
+      "white vinegar"
+    ]
+  },
+  "cilantro leaves lightly packed": {
+    "any": [
+      "cilantro"
+    ]
+  },
+  "mexican oregano or a": {
+    "any": [
+      "mexican oregano"
+    ]
+  },
+  "sugar or a splash": {
+    "any": [
+      "sugar",
+      "orange juice"
+    ]
+  },
+  "chipotle in adobo for": {
+    "any": [
+      "chipotle in adobo"
+    ]
+  },
+  "avocado for a creamy": {
+    "any": [
+      "avocado creamy"
+    ]
+  },
+  "habanero pepper": {
+    "any": [
+      "habanero pepper"
+    ]
+  },
+  "chipotle peppers in adobo": {
+    "any": [
+      "chipotle peppers in adobo"
+    ]
+  },
+  "pi a colada non": {
+    "any": [
+      "pi colada non"
+    ]
+  },
+  "green chilies by old": {
+    "any": [
+      "green chilies by old"
+    ]
+  },
+  "jalape os by old": {
+    "any": [
+      "jalape os by old"
+    ]
+  },
+  "g neutral oil": {
+    "any": [
+      "neutral oil"
+    ]
+  },
+  "g red-skinned peanut": {
+    "any": [
+      "red skinned peanut"
+    ]
+  },
+  "g pumpkin seed": {
+    "any": [
+      "pumpkin seed"
+    ]
+  },
+  "g garlic clove": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "g ancho chile": {
+    "any": [
+      "ancho chile"
+    ]
+  },
+  "g morita chile": {
+    "any": [
+      "morita chile"
+    ]
+  },
+  "g chiles de rbol": {
+    "any": [
+      "chiles de rbol"
+    ]
+  },
+  "g sesame seed": {
+    "any": [
+      "sesame seed"
+    ]
+  },
+  "g dried mexican oregano": {
+    "any": [
+      "mexican oregano"
+    ]
+  },
+  "g whole coriander seed": {
+    "any": [
+      "coriander seed"
+    ]
+  },
+  "g apple cider vinegar": {
+    "any": [
+      "apple cider vinegar"
+    ]
+  },
+  "g diamond crystal kosher": {
+    "any": [
+      "diamond crystal kosher"
+    ]
+  },
+  "unbleached cane sugar": {
+    "any": [
+      "sugar"
+    ]
+  },
+  "srirachi sauce": {
+    "any": [
+      "srirachi sauce"
+    ]
+  },
+  "bottled hot sauce": {
+    "any": [
+      "bottled sauce"
+    ]
+  },
+  "adobo sauce": {
+    "any": [
+      "adobo sauce"
+    ]
+  },
+  "american cheese": {
+    "any": [
+      "american cheese"
+    ]
+  },
+  "bacon fat": {
+    "any": [
+      "bacon fat"
+    ]
+  },
+  "sharp processed cheese": {
+    "any": [
+      "sharp processed cheese"
+    ]
+  },
+  "alaska king crab": {
+    "any": [
+      "alaska king crab"
+    ]
+  },
+  "extracted vanilla bean pod": {
+    "any": [
+      "extracted vanilla bean pod"
+    ]
+  },
+  "food-grade drinking alcohol": {
+    "any": [
+      "food grade drinking alcohol"
+    ]
+  },
+  "xanthan gum": {
+    "any": [
+      "xanthan gum"
+    ]
+  },
+  "salmon fillet": {
+    "any": [
+      "salmon fillet"
+    ]
+  },
+  "cracked black pepper": {
+    "any": [
+      "black pepper"
+    ]
+  },
+  "italian herb seasoning blend": {
+    "any": [
+      "italian herb seasoning blend"
+    ]
+  },
+  "ears of corn": {
+    "any": [
+      "ears corn"
+    ]
+  },
+  "sausage": {
+    "any": [
+      "sausage"
+    ]
+  },
+  "shrimp seasoning": {
+    "any": [
+      "shrimp seasoning"
+    ]
+  },
+  "old bay seasoning": {
+    "any": [
+      "old bay seasoning"
+    ]
+  },
+  "tilapia fillet": {
+    "any": [
+      "tilapia fillet"
+    ]
+  },
+  "sweet paprika": {
+    "any": [
+      "sweet paprika"
+    ]
+  },
+  "tuna steak": {
+    "any": [
+      "tuna steak"
+    ]
+  },
+  "white rice - cooled": {
+    "any": [
+      "white rice cooled"
+    ]
+  },
+  "imitation crab": {
+    "any": [
+      "imitation crab"
+    ]
+  },
+  "lemon - sliced extra": {
+    "any": [
+      "lemon"
+    ]
+  },
+  "pickled sushi ginger": {
+    "any": [
+      "pickled sushi ginger"
+    ]
+  },
+  "avocado - sliced or": {
+    "any": [
+      "avocado"
+    ]
+  },
+  "sheet dried seaweed": {
+    "any": [
+      "sheet seaweed"
+    ]
+  },
+  "sesame seeds": {
+    "any": [
+      "sesame seeds"
+    ]
+  },
+  "light mayo": {
+    "any": [
+      "light mayo"
+    ]
+  },
+  "lump crab meat": {
+    "any": [
+      "lump crab meat"
+    ]
+  },
+  "and diced cucumber": {
+    "any": [
+      "cucumber"
+    ]
+  },
+  "hass avocado": {
+    "any": [
+      "hass avocado"
+    ]
+  },
+  "furikake": {
+    "any": [
+      "furikake"
+    ]
+  },
+  "gluten-free soy sauce": {
+    "any": [
+      "gluten free soy sauce"
+    ]
+  },
+  "white grits": {
+    "any": [
+      "white grits"
+    ]
+  },
+  "white cheddar cheese": {
+    "any": [
+      "white cheddar cheese"
+    ]
+  },
+  "cajun seasoning": {
+    "any": [
+      "cajun seasoning"
+    ]
+  },
+  "crab claw": {
+    "any": [
+      "crab claw"
+    ]
+  },
+  "italian dressing": {
+    "any": [
+      "italian dressing"
+    ]
+  },
+  "white or brown rice": {
+    "any": [
+      "white",
+      "brown rice"
+    ]
+  },
+  "mirin": {
+    "any": [
+      "mirin"
+    ]
+  },
+  "jalapeno chile": {
+    "any": [
+      "jalapeno"
+    ]
+  },
+  "light olive oil": {
+    "any": [
+      "light olive oil"
+    ]
+  },
+  "fillets salmon": {
+    "any": [
+      "fillets salmon"
+    ]
+  },
+  "ancho chili powder": {
+    "any": [
+      "ancho chili powder"
+    ]
+  },
+  "cleaned and divined shrimp": {
+    "all": [
+      "cleaned",
+      "divined shrimp"
+    ]
+  },
+  "tequila": {
+    "any": [
+      "tequila"
+    ]
+  },
+  "wedges of fresh lime": {
+    "any": [
+      "wedges lime"
+    ]
+  },
+  "kung pao sauce": {
+    "any": [
+      "kung pao sauce"
+    ]
+  },
+  "chile pod": {
+    "any": [
+      "chile pod"
+    ]
+  },
+  "romano tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "lemon juice to cover": {
+    "any": [
+      "lemon juice cover"
+    ]
+  },
+  "louisiana sauce": {
+    "any": [
+      "louisiana sauce"
+    ]
+  },
+  "salmon": {
+    "any": [
+      "salmon"
+    ]
+  },
+  "cracker": {
+    "any": [
+      "cracker"
+    ]
+  },
+  "lemon peel": {
+    "any": [
+      "lemon peel"
+    ]
+  },
+  "pizza crust mix": {
+    "any": [
+      "pizza crust mix"
+    ]
+  },
+  "bay scallop": {
+    "any": [
+      "bay scallop"
+    ]
+  },
+  "and deveined cooked shrimp": {
+    "any": [
+      "deveined shrimp"
+    ]
+  },
+  "imitation crabmeat": {
+    "any": [
+      "imitation crabmeat"
+    ]
+  },
+  "part-skim mozzarella cheese": {
+    "any": [
+      "part skim mozzarella cheese"
+    ]
+  },
+  "tiny shrimp": {
+    "any": [
+      "tiny shrimp"
+    ]
+  },
+  "celery stalk": {
+    "any": [
+      "celery"
+    ]
+  },
+  "big cloves garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "shrimp of or pound": {
+    "any": [
+      "shrimp"
+    ]
+  },
+  "flour tortillas and fajita": {
+    "all": [
+      "flour tortillas",
+      "fajita"
+    ]
+  },
+  "dozen jumbo shrimp": {
+    "any": [
+      "dozen jumbo shrimp"
+    ]
+  },
+  "shopped cilantro": {
+    "any": [
+      "shopped cilantro"
+    ]
+  },
+  "dark chili powder": {
+    "any": [
+      "dark chili powder"
+    ]
+  },
+  "limes juiced": {
+    "any": [
+      "limes juiced"
+    ]
+  },
+  "green cabbage": {
+    "any": [
+      "green cabbage"
+    ]
+  },
+  "dry-packed sun-dried tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "jalapeno chili": {
+    "any": [
+      "jalapeno"
+    ]
+  },
+  "light unsweetened coconut milk": {
+    "any": [
+      "coconut milk"
+    ]
+  },
+  "white wine": {
+    "any": [
+      "white wine"
+    ]
+  },
+  "center-cut loin pork chop": {
+    "any": [
+      "center loin pork chop"
+    ]
+  },
+  "medium-grain rice": {
+    "any": [
+      "grain rice"
+    ]
+  },
+  "ham": {
+    "any": [
+      "ham"
+    ]
+  },
+  "spanish stuffed olive": {
+    "any": [
+      "spanish stuffed olive"
+    ]
+  },
+  "garbanzo beans": {
+    "any": [
+      "garbanzo beans"
+    ]
+  },
+  "medium-size yellow squash": {
+    "any": [
+      "size yellow squash"
+    ]
+  },
+  "small-medium onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "vegetable broth": {
+    "any": [
+      "vegetable broth"
+    ]
+  },
+  "jasmine or basmati rice": {
+    "any": [
+      "jasmine",
+      "basmati rice"
+    ]
+  },
+  "purple onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "grits": {
+    "any": [
+      "grits"
+    ]
+  },
+  "havarti cheese": {
+    "any": [
+      "havarti cheese"
+    ]
+  },
+  "fat free": {
+    "any": [
+      "fat free"
+    ]
+  },
+  "chicken flavored bouillon granule": {
+    "any": [
+      "chicken flavored bouillon granule"
+    ]
+  },
+  "corn flakes or bread": {
+    "any": [
+      "corn flakes",
+      "bread"
+    ]
+  },
+  "edamame thawed and": {
+    "any": [
+      "edamame"
+    ]
+  },
+  "poultry seasoning": {
+    "any": [
+      "poultry seasoning"
+    ]
+  },
+  "white bread cube": {
+    "any": [
+      "white bread cube"
+    ]
+  },
+  "brown bread cube": {
+    "any": [
+      "brown bread cube"
+    ]
+  },
+  "sweet potato pieces or": {
+    "any": [
+      "sweet potato"
+    ]
+  },
+  "light butter": {
+    "any": [
+      "light butter"
+    ]
+  },
+  "broccoli floret": {
+    "any": [
+      "broccoli floret"
+    ]
+  },
+  "vegetable stock": {
+    "any": [
+      "vegetable stock"
+    ]
+  },
+  "sweet and hot garlic": {
+    "all": [
+      "sweet",
+      "garlic"
+    ]
+  },
+  "pinto beans with liquid": {
+    "any": [
+      "pinto beans liquid"
+    ]
+  },
+  "chipotle chiles with adobo": {
+    "any": [
+      "chipotle chiles adobo"
+    ]
+  },
+  "pork chorizo": {
+    "any": [
+      "pork chorizo"
+    ]
+  },
+  "pepper jack": {
+    "any": [
+      "pepper jack"
+    ]
+  },
+  "pickled jalape os": {
+    "any": [
+      "pickled jalape os"
+    ]
+  },
+  "red potato": {
+    "any": [
+      "red potato"
+    ]
+  },
+  "spray olive oil or": {
+    "any": [
+      "spray olive oil"
+    ]
+  },
+  "green beans": {
+    "any": [
+      "green beans"
+    ]
+  },
+  "walnut half": {
+    "any": [
+      "walnut half"
+    ]
+  },
+  "chicken bouillon cube": {
+    "any": [
+      "chicken bouillon cube"
+    ]
+  },
+  "lime zest or lemon": {
+    "any": [
+      "lime zest",
+      "lemon"
+    ]
+  },
+  "basmati rice": {
+    "any": [
+      "basmati rice"
+    ]
+  },
+  "ghee": {
+    "any": [
+      "ghee"
+    ]
+  },
+  "thai green chile": {
+    "any": [
+      "thai green chile"
+    ]
+  },
+  "egg well": {
+    "any": [
+      "egg"
+    ]
+  },
+  "saltine cracker": {
+    "any": [
+      "saltine cracker"
+    ]
+  },
+  "queso fresca": {
+    "any": [
+      "queso fresca"
+    ]
+  },
+  "jalapen chopped onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "masa harina": {
+    "any": [
+      "masa harina"
+    ]
+  },
+  "cornmeal": {
+    "any": [
+      "cornmeal"
+    ]
+  },
+  "bread cube": {
+    "any": [
+      "bread cube"
+    ]
+  },
+  "celery and leaf": {
+    "any": [
+      "celery"
+    ]
+  },
+  "poultry seasoning quantity unspecified": {
+    "any": [
+      "poultry seasoning"
+    ]
+  },
+  "egg quantity unspecified": {
+    "any": [
+      "egg"
+    ]
+  },
+  "pam": {
+    "any": [
+      "cooking spray"
+    ]
+  },
+  "bacon drippings or cup": {
+    "any": [
+      "bacon drippings"
+    ]
+  },
+  "sweet onion": {
+    "any": [
+      "onion"
+    ]
+  },
+  "light red kidney beans": {
+    "any": [
+      "light red kidney beans"
+    ]
+  },
+  "kidney beans": {
+    "any": [
+      "kidney beans"
+    ]
+  },
+  "tsp- tbsp butter": {
+    "any": [
+      "butter"
+    ]
+  },
+  "coriander": {
+    "any": [
+      "coriander"
+    ]
+  },
+  "herbs such as cilantro": {
+    "any": [
+      "herbs such as cilantro"
+    ]
+  },
+  "feta cheese or goat": {
+    "any": [
+      "feta cheese",
+      "goat"
+    ]
+  },
+  "baby potato": {
+    "any": [
+      "baby potato"
+    ]
+  },
+  "breakfast sausage": {
+    "any": [
+      "breakfast sausage"
+    ]
+  },
+  "white or yellow onion": {
+    "any": [
+      "white",
+      "onion"
+    ]
+  },
+  "chicken stock or vegetable": {
+    "any": [
+      "chicken stock",
+      "vegetable stock"
+    ]
+  },
+  "yukon gold potato": {
+    "any": [
+      "yukon gold potato"
+    ]
+  },
+  "freshly-grated sharp cheddar cheese": {
+    "any": [
+      "sharp cheddar cheese"
+    ]
+  },
+  "freshly-grated parmesan cheese": {
+    "any": [
+      "parmesan cheese"
+    ]
+  },
+  "sausage link": {
+    "any": [
+      "sausage link"
+    ]
+  },
+  "oil for sauteing": {
+    "any": [
+      "oil sauteing"
+    ]
+  },
+  "pepper to season": {
+    "any": [
+      "pepper season"
+    ]
+  },
+  "zucchini": {
+    "any": [
+      "zucchini"
+    ]
+  },
+  "ricotta cheese": {
+    "any": [
+      "ricotta cheese"
+    ]
+  },
+  "japanese short-grain rice": {
+    "any": [
+      "japanese short grain rice"
+    ]
+  },
+  "square of kombu": {
+    "any": [
+      "square kombu"
+    ]
+  },
+  "unseasoned rice vinegar": {
+    "any": [
+      "unseasoned rice vinegar"
+    ]
+  },
+  "sized baked sweet potato": {
+    "any": [
+      "sized baked sweet potato"
+    ]
+  },
+  "cool water for soaking": {
+    "any": [
+      "cool water soaking"
+    ]
+  },
+  "water for steaming": {
+    "any": [
+      "water steaming"
+    ]
+  },
+  "handful of shredded parmesan": {
+    "any": [
+      "handful parmesan"
+    ]
+  },
+  "hamburger": {
+    "any": [
+      "hamburger"
+    ]
+  },
+  "beans": {
+    "any": [
+      "beans"
+    ]
+  },
+  "catsup": {
+    "any": [
+      "catsup"
+    ]
+  },
+  "broken cashew": {
+    "any": [
+      "broken cashew"
+    ]
+  },
+  "ribbon coconut": {
+    "any": [
+      "ribbon coconut"
+    ]
+  },
+  "real sea salt": {
+    "any": [
+      "real sea salt"
+    ]
+  },
+  "old fashioned rolled oats": {
+    "any": [
+      "old fashioned rolled oats"
+    ]
+  },
+  "olive or canola oil": {
+    "any": [
+      "olive oil",
+      "canola oil"
+    ]
+  },
+  "maple syrup--mixed together": {
+    "any": [
+      "maple syrup mixed together"
+    ]
+  },
+  "quick-cooking oats": {
+    "any": [
+      "quick cooking oats"
+    ]
+  },
+  "craisin": {
+    "any": [
+      "craisin"
+    ]
+  },
+  "fruit": {
+    "any": [
+      "fruit"
+    ]
+  },
+  "your favorite cereal": {
+    "any": [
+      "your favorite cereal"
+    ]
+  },
+  "raspberry-flavored jell-o gelatin": {
+    "any": [
+      "raspberry flavored jell o gelatin"
+    ]
+  },
+  "knox unflavored gelatin": {
+    "any": [
+      "knox unflavored gelatin"
+    ]
+  },
+  "knox gelatin": {
+    "any": [
+      "knox gelatin"
+    ]
+  },
+  "jell-o": {
+    "any": [
+      "jell o"
+    ]
+  },
+  "pretzels or pretzel stick": {
+    "any": [
+      "pretzels",
+      "pretzel"
+    ]
+  },
+  "natural peanut butter": {
+    "any": [
+      "natural peanut butter"
+    ]
+  },
+  "chia seed": {
+    "any": [
+      "chia seed"
+    ]
+  },
+  "russet potato": {
+    "any": [
+      "russet potato"
+    ]
+  },
+  "stew beef": {
+    "any": [
+      "stew beef"
+    ]
+  },
+  "beef w bone": {
+    "any": [
+      "beef w bone"
+    ]
+  },
+  "spicy italian sausage mild": {
+    "any": [
+      "spicy italian sausage mild"
+    ]
+  },
+  "flour cornstarch can be": {
+    "any": [
+      "flour cornstarch be"
+    ]
+  },
+  "kale": {
+    "any": [
+      "kale"
+    ]
+  },
+  "jalape o chile with": {
+    "any": [
+      "jalape o chile"
+    ]
+  },
+  "ounce cans black beans": {
+    "any": [
+      "black beans"
+    ]
+  },
+  "petite diced tomatoes in": {
+    "any": [
+      "petite tomatoes in"
+    ]
+  },
+  "low-salt chicken broth": {
+    "any": [
+      "low salt chicken broth"
+    ]
+  },
+  "butternut squash": {
+    "any": [
+      "butternut squash"
+    ]
+  },
+  "salt and white pepper": {
+    "all": [
+      "salt",
+      "white pepper"
+    ]
+  },
+  "or frozen chicken breast": {
+    "any": [
+      "chicken"
+    ]
+  },
+  "fire roasted diced tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "enchilada sauce": {
+    "any": [
+      "enchilada sauce"
+    ]
+  },
+  "green chile pepper": {
+    "any": [
+      "green chile pepper"
+    ]
+  },
+  "milk or cream": {
+    "any": [
+      "milk",
+      "cream"
+    ]
+  },
+  "tomato juice or part": {
+    "any": [
+      "tomato juice",
+      "part"
+    ]
+  },
+  "washed fresh basil leaf": {
+    "any": [
+      "washed basil"
+    ]
+  },
+  "sweet": {
+    "any": [
+      "sweet"
+    ]
+  },
+  "pablano pepper": {
+    "any": [
+      "pablano pepper"
+    ]
+  },
+  "tyme": {
+    "any": [
+      "tyme"
+    ]
+  },
+  "chicken bullion": {
+    "any": [
+      "chicken bullion"
+    ]
+  },
+  "or cans of tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "container mushroom": {
+    "any": [
+      "container mushroom"
+    ]
+  },
+  "cabbage": {
+    "any": [
+      "cabbage"
+    ]
+  },
+  "lipton onion soup mix": {
+    "any": [
+      "lipton onion soup mix"
+    ]
+  },
+  "or cubes bouillon": {
+    "any": [
+      "cubes bouillon"
+    ]
+  },
+  "v juice": {
+    "any": [
+      "v juice"
+    ]
+  },
+  "season": {
+    "any": [
+      "season"
+    ]
+  },
+  "cloves crushed garlic": {
+    "any": [
+      "garlic"
+    ]
+  },
+  "or cups chicken broth": {
+    "any": [
+      "chicken broth"
+    ]
+  },
+  "or frozen tortellini": {
+    "any": [
+      "tortellini"
+    ]
+  },
+  "stewed tomato": {
+    "any": [
+      "tomato"
+    ]
+  },
+  "or frozen turkey": {
+    "any": [
+      "turkey"
+    ]
+  },
+  "orange": {
+    "any": [
+      "orange"
+    ]
+  },
+  "turkey-sized oven bag": {
+    "any": [
+      "turkey sized oven"
+    ]
+  },
+  "sage leaf": {
+    "any": [
+      "sage"
+    ]
+  },
+  "thyme sprig": {
+    "any": [
+      "thyme"
+    ]
+  },
+  "parsley sprig": {
+    "any": [
+      "parsley"
+    ]
+  },
+  "less-sodium chicken broth": {
+    "any": [
+      "less sodium chicken broth"
+    ]
+  },
+  "portobello mushroom": {
+    "any": [
+      "portobello mushroom"
+    ]
+  },
+  "l egg": {
+    "any": [
+      "egg"
+    ]
+  },
+  "plus tablespoons panko or": {
+    "any": [
+      "panko"
+    ]
+  },
+  "montreal steak seasoning": {
+    "any": [
+      "montreal steak seasoning"
+    ]
+  },
+  "worcestershire for full vegetarian": {
+    "any": [
+      "worcestershire full vegetarian"
+    ]
+  },
+  "parmesan look for vegetarian": {
+    "any": [
+      "parmesan look vegetarian"
+    ]
+  },
+  "pepper ham": {
+    "any": [
+      "pepper ham"
+    ]
+  },
+  "asparagus spear": {
+    "any": [
+      "asparagus spear"
+    ]
+  },
+  "lodo red adobo": {
+    "any": [
+      "lodo red adobo"
+    ]
+  },
+  "water-packed extra firm tofu": {
+    "any": [
+      "water firm tofu"
+    ]
+  },
+  "thai fish sauce": {
+    "any": [
+      "thai fish sauce"
+    ]
+  },
+  "lemongrass": {
+    "any": [
+      "lemongrass"
+    ]
+  },
+  "red thai chile": {
+    "any": [
+      "red thai chile"
+    ]
+  }
+}

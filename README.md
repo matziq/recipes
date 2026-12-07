@@ -57,10 +57,25 @@ have visible text labels, light/dark palettes, mobile layouts, and neutral print
 Saved progress retains inactive legacy slots as well as active cooking slots.
 
 Browse cards, category headings, and subcategory headings use matching color accents
-alongside their names. “What do you have?” groups the ingredient names extracted
-from the actual recipes into filterable checkboxes, with an Other group for names
-that cannot be classified. Matching uses the existing ingredient index, which may
-be incomplete; consult the recipe before cooking. Selections are temporary.
+alongside their names. “What do you have?” groups canonical ingredient names
+extracted from the actual recipes into filterable checkboxes, with an Other group
+for names that cannot be classified. Source variants such as egg white, egg yolk,
+fried egg, and hard-boiled egg map to the basic egg option; alternatives match
+either option and combined ingredients require every component. Recipe ingredient
+lines remain unchanged. The index may be incomplete; consult the recipe before
+cooking. Selections are temporary.
+
+Known source clippings are mapped only when the recipe context identifies them:
+the pudding's `mil` is milk, the fajita source's `red` is bell pepper, `PAM` is
+cooking spray, and the Grissini source identifies Italian seasoning. Quantity
+fragments and the cinnamon-roll `Filling` heading are not pantry ingredients.
+Unspecified flavoring stays unspecified rather than being guessed.
+
+The source's “well beaten” egg wording describes preparation, and the soft
+pretzel source specifies an egg yolk with a tablespoon of water for its wash;
+both map to egg. “Smallish egg” is a size description. Mom's Dressing is an
+explicitly incomplete transcription that says only “Beaten egg; quantity
+unspecified”; no amount is inferred or added.
 
 Recipe ratings are saved in this browser on this device, separately from checklist
 progress. They are not synced automatically and can be lost when browser data is

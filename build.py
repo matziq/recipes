@@ -14,6 +14,7 @@ import re
 import shutil
 import stat
 import time
+import unicodedata
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -106,14 +107,15 @@ _UNIT_WORDS = {
     "ounce", "oz", "pound", "lb", "lbs", "gram", "grams", "kilogram", "kg",
     "milliliter", "ml", "liter", "liters", "pint", "pt", "quart", "qt",
     "gallon", "gal", "package", "pkg", "can", "bottle", "jar", "box",
-    "bag", "slice", "piece", "clove", "sprig", "bunch", "dash", "pinch",
+    "bag", "slice", "piece", "sprig", "bunch", "dash", "pinch",
     "drop", "stick", "head", "stalk", "envelope", "packet", "rib",
     "inch", "fluid", "tsp.", "tbsp.",
 }
 UNITS = set(_UNIT_WORDS) | {w + "s" for w in _UNIT_WORDS if not w.endswith(".")}
 
 # Article/filler words to strip when they appear at the front of a phrase.
-_FILLER = {"of", "a", "an", "the", "some"}
+_FILLER = {"of", "a", "an", "the", "some", "to"}
+_SHORT_UNITS = {"c", "t", "tb"}
 
 # Equipment/cookware words that, if seen as the final noun, mean the line is
 # an instruction ("in a large skillet") rather than an ingredient.
@@ -178,6 +180,7 @@ DESCRIPTORS = {
     "thickly", "freshly", "preferably", "optional", "about", "approximately",
     "good", "good-quality", "quality", "low-sodium", "reduced-fat",
     "all-purpose", "all", "purpose", "self-rising", "hot-cooked",
+    "thin", "thick", "firmly", "loosely", "packed", "mixed",
 }
 
 # Words that, if they appear AS THE FINAL TOKEN, indicate the line is not
@@ -234,12 +237,36 @@ def _clean_phrase(s: str) -> str:
     if not s:
         return ""
 
+    # Preserve this dairy product before "half" is treated as a quantity
+    # descriptor; it is one ingredient, not the conjunction "and".
+    if re.search(r"\bhalf\s*(?:-\s*)?and\s*half\s*\(\s*or\s+whole\s+milk\s*\)",
+                 s, re.IGNORECASE):
+        return "half and half or whole milk"
+    if re.search(r"\bhalf\s*(?:-\s*)?and\s*half\b", s, re.IGNORECASE):
+        return "half-and-half"
+    # These are part of the ingredient name, not prep notes after a comma.
+    s = re.sub(r"\blight,\s*unsweetened\s+coconut\s+milk\b",
+               "light unsweetened coconut milk", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bjuice\s+and\s+zest\s+of\s+", "", s, flags=re.IGNORECASE)
+
     # Drop parentheticals like "(10 ounce)" or "(optional)".
     s = _PAREN.sub(" ", s)
 
-    # Anything after the first comma is usually preparation: "garlic, minced".
+    # A comma after only a quantity/unit/descriptive phrase does not separate
+    # the ingredient: "1/4 cup firmly packed, finely chopped rosemary".
     if "," in s:
-        s = s.split(",", 1)[0]
+        prefix = s.split(",", 1)[0]
+        prefix = _QTY_PREFIX.sub("", prefix).lower()
+        prefix_tokens = _NON_ALPHA.sub(" ", prefix).split()
+        has_ingredient_noun = any(
+            token not in _FILLER
+            and token not in UNITS
+            and token not in _SHORT_UNITS
+            and token not in DESCRIPTORS
+            for token in prefix_tokens
+        )
+        if has_ingredient_noun:
+            s = prefix
 
     # Strip well-known trailing phrases.
     low = s.lower()
@@ -266,7 +293,7 @@ def _clean_phrase(s: str) -> str:
     # 'large' (descriptor), then 'cloves' (unit) off the front.
     while tokens:
         first = tokens[0]
-        if first in _FILLER or first in UNITS or first in DESCRIPTORS:
+        if first in _FILLER or first in UNITS or first in _SHORT_UNITS or first in DESCRIPTORS:
             tokens.pop(0)
             continue
         break
@@ -322,7 +349,7 @@ def normalize_ingredient_line(line: str) -> list[str]:
     if not line:
         return []
 
-    # Split on "substitute" so both halves are added as alternates.
+    # Both "or" and "substitute" identify alternatives in the source line.
     parts = [line]
     sub_match = re.search(r"\bsubstitute[sd]?\b", line, re.IGNORECASE)
     if sub_match:
@@ -338,6 +365,188 @@ def normalize_ingredient_line(line: str) -> list[str]:
             seen.add(cleaned)
             out.append(cleaned)
     return out
+
+
+_BASIC_INGREDIENT_DESCRIPTORS = {
+    "fresh", "dried", "dry", "ground", "chopped", "minced", "diced", "sliced",
+    "shredded", "grated", "crushed", "finely", "coarsely", "roughly", "thin",
+    "thick", "cut", "cubed", "peeled", "pitted", "seeded", "drained", "rinsed",
+    "cooked", "uncooked", "raw", "frozen", "thawed", "softened", "melted",
+    "unsalted", "salted", "cold", "warm", "hot", "firmly", "loosely", "small",
+    "smallish", "medium", "large", "xl", "extra", "ripe", "boneless", "skinless",
+    "lean", "packed", "plus", "optional", "garnish", "garnished", "for", "serving",
+    "taste", "quantity", "unspecified", "well", "beaten", "pressed", "halved",
+    "quartered", "lengthwise", "diagonally", "vertically", "cracked", "lightly",
+    "finely", "freshly", "loosely", "firmly", "extra-virgin", "virgin", "unbleached",
+}
+_BASIC_INGREDIENT_NOISE = {
+    "and", "of", "a", "an", "the", "with", "into", "from", "to", "or",
+    "tablespoon", "tablespoons", "teaspoon", "teaspoons", "tbsp", "tbs", "tb",
+    "tsp", "ts", "cup", "cups", "ounce", "ounces", "oz", "pound", "pounds",
+    "lb", "lbs", "gram", "grams", "g", "kg", "ml", "liter", "liters",
+    "package", "packages", "pkg", "can", "cans", "bottle", "jar", "box", "bag",
+    "slice", "slices", "piece", "pieces", "sprig", "sprigs",
+    "bunch", "dash", "pinch", "drop", "stick", "sticks", "head", "stalk",
+    "envelope", "packet", "rib", "inch", "fluid", "for", "about", "approximately",
+    "each", "or", "choice", "leaf", "leaves", "x",
+}
+_BASIC_INGREDIENT_ALIASES = {
+    "garbanzo bean": "chickpea",
+    "mayo": "mayonnaise",
+    "confectioner sugar": "powdered sugar",
+    "confectioners sugar": "powdered sugar",
+    "icing sugar": "powdered sugar",
+    "white sugar": "sugar",
+    "granulated sugar": "sugar",
+    "unbleached cane sugar": "sugar",
+    "light brown sugar": "brown sugar",
+    "dark brown sugar": "brown sugar",
+    "packed brown sugar": "brown sugar",
+    "packed light brown sugar": "brown sugar",
+    "firmly packed brown sugar": "brown sugar",
+    "whole wheat flour": "whole wheat flour",
+    "whole-wheat flour": "whole wheat flour",
+    "all purpose flour": "flour",
+    "unbleached all purpose flour": "flour",
+    "white flour": "flour",
+    "whole coriander seed": "coriander seed",
+    "hard boiled egg": "egg",
+    "hard-boiled egg": "egg",
+    "bay leaf": "bay leaf",
+}
+_BASIC_INGREDIENT_SOURCE_ALIASES = {
+    # Recovered clipped labels from the corresponding recipe source documents.
+    "mil": ["milk"],
+    "red": ["bell pepper"],
+    "red pepper": ["red pepper flakes"],
+    "pam": ["cooking spray"],
+    "seasoning tablespoon each dried": ["italian seasoning"],
+    "and teaspoons instant or": ["yeast"],
+    "and teaspoons instant": ["yeast"],
+    "or ounce active dry": ["yeast"],
+    "instant yeast or active": ["yeast"],
+    "instant or rapid rise": ["yeast"],
+    "rapid rise yeast": ["yeast"],
+    "salt and freshly ground": ["salt", "black pepper"],
+    "kosher salt and freshly": ["salt", "black pepper"],
+    "olive oil or vegetable": ["olive oil", "vegetable oil"],
+    "olive or canola oil": ["olive oil", "canola oil"],
+    "peanut oil or vegetable": ["peanut oil", "vegetable oil"],
+    "clarified butter or vegetable": ["clarified butter", "vegetable oil"],
+    "chicken stock or vegetable": ["chicken stock", "vegetable stock"],
+    "flour or corn tortilla": ["flour tortilla", "corn tortilla"],
+    "packed light or dark": ["brown sugar"],
+    "packed light": ["brown sugar"],
+    "dark or milk chocolate": ["dark chocolate", "milk chocolate"],
+    "g dark": ["dark chocolate"],
+    "ginger root or t": ["ginger"],
+    "allspice berries or t": ["allspice"],
+    "celery and leaf": ["celery"],
+    "g dark or milk": ["dark chocolate", "milk chocolate"],
+    "sugar or a splash": ["sugar", "orange juice"],
+    "sweet potato pieces or": ["sweet potato"],
+    "half and half": ["half-and-half"],
+    "half and half or whole milk": ["half-and-half", "whole milk"],
+    "half and half cream": ["half-and-half"],
+    "fat free half and half": ["half-and-half"],
+}
+
+
+def canonical_ingredient_names(name: str) -> list[str]:
+    """Map a source-derived ingredient label to conservative basic pantry names."""
+    text = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
+    text = text.lower().replace("&", " and ").replace("-", " ")
+    text = re.sub(r"[^a-z0-9 ]+", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"^juice and zest of\s+", "", text)
+    if not text:
+        return []
+    if text == "filling":
+        return []
+
+    if text in _BASIC_INGREDIENT_SOURCE_ALIASES:
+        return _BASIC_INGREDIENT_SOURCE_ALIASES[text]
+
+    # Every egg form is a form/preparation of egg, not a separate pantry item.
+    # Word boundaries deliberately keep eggplant as a different ingredient.
+    if re.search(r"\beggs?\b", text):
+        return ["egg"]
+
+    # "or" in an ingredient line denotes alternatives; either basic ingredient
+    # is enough to match that line. Conjunctions remain intact to avoid false matches.
+    alternatives = re.split(r"\s+or\s+", text)
+    if len(alternatives) > 1:
+        canonical: list[str] = []
+        for alternative in alternatives:
+            canonical.extend(canonical_ingredient_names(alternative))
+        return list(dict.fromkeys(canonical))
+    components = re.split(r"\s+and\s+", text)
+    if len(components) > 1:
+        canonical = []
+        for component in components:
+            canonical.extend(canonical_ingredient_names(component))
+        return list(dict.fromkeys(canonical))
+
+    if text in _BASIC_INGREDIENT_ALIASES:
+        return [_BASIC_INGREDIENT_ALIASES[text]]
+
+    tokens = text.split()
+    while tokens and tokens[0] in {"c", "t", "tb", "tsp", "g", "l"}:
+        tokens.pop(0)
+    tokens = [token for token in tokens if token not in _BASIC_INGREDIENT_NOISE]
+    tokens = [token for token in tokens if token not in _BASIC_INGREDIENT_DESCRIPTORS]
+    if not tokens:
+        return []
+    basic = " ".join(tokens)
+    if basic in _BASIC_INGREDIENT_ALIASES:
+        return [_BASIC_INGREDIENT_ALIASES[basic]]
+
+    # Common edible forms/cuts are useful matches for the base ingredient;
+    # stocks, sauces, powders, and other distinct pantry products stay separate.
+    if re.fullmatch(r"(?:ground )?(?:lean )?(?:cooked )?(?:rotisserie )?chicken(?: breast| thigh| tender| tenderloin| meat| part)?", basic):
+        basic = "chicken"
+    elif re.fullmatch(r"(?:ground )?(?:lean )?(?:cooked )?beef", basic):
+        basic = "beef"
+    elif re.fullmatch(r"(?:ground )?(?:lean )?(?:cooked )?pork", basic):
+        basic = "pork"
+    elif re.fullmatch(r"(?:cooked )?(?:ground )?turkey(?: breast| thigh| meat)?", basic):
+        basic = "turkey"
+
+    # Garlic cloves/minced garlic and fresh tomato varieties normalize to the
+    # whole ingredient; preserved sauces, pastes, powders and seasonings do not.
+    if "garlic" in tokens and not any(word in tokens for word in {"powder", "salt", "sauce", "infused"}):
+        basic = "garlic"
+    if "tomato" in tokens and not any(word in tokens for word in {"paste", "sauce", "soup", "juice", "ketchup", "salsa", "mayo"}):
+        basic = "tomato"
+    if "onion" in tokens and not any(word in tokens for word in {"powder", "salt", "soup"}):
+        basic = "green onion" if "green" in tokens else "onion"
+    if basic in {"kosher salt", "sea salt", "table salt", "pretzel salt", "flake sea salt"}:
+        basic = "salt"
+    if basic in {"ginger root", "root ginger"}:
+        basic = "ginger"
+    if basic in {"allspice berry", "allspice berries"}:
+        basic = "allspice"
+    if "coconut" in tokens and "milk" in tokens:
+        basic = "coconut milk"
+    if basic == "celery and leaf":
+        basic = "celery"
+    if basic in {"black peppercorn", "cracked black pepper"}:
+        basic = "black pepper"
+    if basic in {"breadcrumbs", "bread crumb"}:
+        basic = "breadcrumb"
+    if basic in {"cilantro leaf", "cilantro leaves"}:
+        basic = "cilantro"
+    if basic in {"jalapeno chili", "jalapeno chile"}:
+        basic = "jalapeno"
+    if basic in {"ground clove", "whole clove", "clove"}:
+        basic = "clove"
+    if basic in {"parmesan", "parmigiano reggiano"}:
+        basic = "parmesan cheese"
+    if basic == "mexican blend cheese":
+        basic = "mexican cheese blend"
+    if basic in {"active yeast", "active dry yeast", "instant yeast", "instant dry yeast"}:
+        basic = "yeast"
+    return [basic]
 
 
 # Match an explicit "Ingredients" heading and capture text until the next heading.
@@ -381,7 +590,10 @@ def extract_ingredients_from_html(body_html: str) -> list[str]:
                 raw_lines.append(txt)
 
     if reviewed_items:
-        raw_lines.extend(item.get_text(" ", strip=True) for item in reviewed_items)
+        for item in reviewed_items:
+            text = item.get_text(" ", strip=True)
+            if text.casefold() != "filling":
+                raw_lines.append(text)
     elif section_match:
         _harvest(section_match.group(1), require_filter=False)
 
@@ -887,11 +1099,26 @@ def main() -> None:
         json.dumps(recipes, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
-    # Build master ingredient list sorted by frequency (most common first)
-    ing_counter: Counter[str] = Counter()
+    # Keep source ingredient labels on recipes; the pantry uses a separate
+    # canonical map so selecting one basic ingredient matches its variants.
+    raw_counter: Counter[str] = Counter()
     for r in recipes:
         for ing in r.get("ingredients", []):
-            ing_counter[ing] += 1
+            raw_counter[ing] += 1
+    alias_rules: dict[str, dict[str, list[str]]] = {}
+    ing_counter: Counter[str] = Counter()
+    for raw, count in raw_counter.items():
+        names = canonical_ingredient_names(raw)
+        if not names:
+            continue
+        operator = (
+            "any" if re.search(r"\bor\b", raw)
+            else "all" if len(names) > 1 and re.search(r"\band\b", raw)
+            else "any"
+        )
+        alias_rules[raw] = {operator: names}
+        for name in names:
+            ing_counter[name] += count
     master = [
         {"name": name, "count": count}
         for name, count in sorted(
@@ -901,9 +1128,12 @@ def main() -> None:
     (OUT / "ingredients_master.json").write_text(
         json.dumps(master, ensure_ascii=False, indent=2), encoding="utf-8"
     )
+    (OUT / "ingredient_aliases.json").write_text(
+        json.dumps(alias_rules, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
     print(
-        f"Extracted {sum(ing_counter.values())} ingredient mentions "
-        f"({len(master)} unique) from {sum(1 for r in recipes if r.get('ingredients'))} recipes."
+        f"Canonicalized {len(raw_counter)} source ingredient labels to {len(master)} "
+        f"basic pantry options from {sum(1 for r in recipes if r.get('ingredients'))} recipes."
     )
 
     # Build category tree
