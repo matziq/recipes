@@ -2,7 +2,7 @@
 
 Usage:
     python import_recipe.py <url> [--category Breads] [--title "Override Title"]
-        [--no-image] [--no-mark-new]
+        [--no-image] [--image-rights-verified] [--no-mark-new]
 """
 from __future__ import annotations
 
@@ -14,9 +14,10 @@ from datetime import date
 from html import unescape
 from io import BytesIO
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 import requests
+from bs4 import BeautifulSoup
 from docx import Document
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
@@ -32,7 +33,6 @@ BROWSER_HEADERS = {
     "User-Agent": UA,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
-    "Accept-Encoding": "gzip, deflate, br",
     "Cache-Control": "no-cache",
     "Pragma": "no-cache",
     "Sec-Ch-Ua": '"Chromium";v="120", "Not_A Brand";v="24"',
@@ -134,6 +134,11 @@ def fetch_recipe(url: str) -> dict:
             continue
         recipe = find_recipe(data)
         if recipe:
+            image_url = extract_image_url(recipe.get("image"), url)
+            if not image_url:
+                image_url = _page_image_url(html, url)
+            if image_url:
+                recipe["image"] = image_url
             return recipe
     raise SystemExit("No JSON-LD Recipe schema found on the page.")
 
@@ -142,22 +147,51 @@ def safe_filename(title: str) -> str:
     return re.sub(r'[<>:"/\\|?*]', "", title).strip()
 
 
-def extract_image_url(image_data) -> str | None:
-    """Extract first usable image URL from a schema.org Recipe `image` field."""
+def extract_image_url(image_data, base_url: str | None = None) -> str | None:
+    """Extract the first absolute HTTP(S) URL from a Recipe image value."""
     if not image_data:
         return None
     if isinstance(image_data, str):
-        return image_data
+        image_url = image_data.strip()
+        if not image_url:
+            return None
+        if base_url:
+            image_url = urljoin(base_url, image_url)
+        parsed = urlparse(image_url)
+        if parsed.scheme not in {"http", "https"} or not parsed.netloc:
+            return None
+        return image_url
     if isinstance(image_data, dict):
-        url = image_data.get("url") or image_data.get("contentUrl") or image_data.get("@id")
-        if isinstance(url, str):
-            return url
-        return extract_image_url(image_data.get("image"))
-    if isinstance(image_data, list):
-        for item in image_data:
-            url = extract_image_url(item)
+        for key in ("url", "contentUrl", "@id", "image"):
+            url = extract_image_url(image_data.get(key), base_url)
             if url:
                 return url
+    if isinstance(image_data, list):
+        for item in image_data:
+            url = extract_image_url(item, base_url)
+            if url:
+                return url
+    return None
+
+
+def _page_image_url(html: str, page_url: str) -> str | None:
+    """Find a page-level social image when Recipe JSON-LD has no image."""
+    soup = BeautifulSoup(html, "html.parser")
+    for property_name in ("og:image", "og:image:url", "twitter:image", "twitter:image:src"):
+        tag = soup.find("meta", attrs={"property": property_name})
+        if not tag:
+            tag = soup.find("meta", attrs={"name": property_name})
+        if tag and tag.get("content"):
+            candidate = unescape(tag["content"].strip())
+            candidate_parts = urlparse(candidate)
+            if candidate_parts.scheme and (
+                candidate_parts.scheme not in {"http", "https"} or not candidate_parts.netloc
+            ):
+                continue
+            image_url = urljoin(page_url, candidate)
+            parsed = urlparse(image_url)
+            if parsed.scheme in {"http", "https"} and parsed.netloc:
+                return image_url
     return None
 
 
@@ -187,14 +221,16 @@ def add_hyperlink(paragraph, text: str, url: str, *, italic: bool = False) -> No
 
 
 def normalize_image(content: bytes) -> BytesIO:
-    """Return an embeddable JPEG/PNG stream, converting formats such as WebP."""
+    """Return a decoded, embeddable image stream, normalizing unsupported modes."""
     image = Image.open(BytesIO(content))
-    if image.format in {"JPEG", "PNG"}:
+    image.load()
+    if image.format in {"JPEG", "PNG"} and image.mode in {"RGB", "L"}:
         return BytesIO(content)
 
-    if image.mode in {"RGBA", "LA"}:
+    if "A" in image.getbands() or "transparency" in image.info:
         background = Image.new("RGB", image.size, "white")
-        background.paste(image, mask=image.getchannel("A"))
+        transparent = image.convert("RGBA")
+        background.paste(transparent, mask=transparent.getchannel("A"))
         image = background
     else:
         image = image.convert("RGB")
@@ -205,27 +241,33 @@ def normalize_image(content: bytes) -> BytesIO:
     return converted
 
 
-def download_image(url: str) -> BytesIO | None:
+def download_image(url: str, referer: str | None = None) -> BytesIO:
     try:
-        resp = requests.get(url, headers=BROWSER_HEADERS, timeout=30)
+        headers = dict(BROWSER_HEADERS)
+        if referer:
+            headers["Referer"] = referer
+        resp = requests.get(url, headers=headers, timeout=30)
         resp.raise_for_status()
         return normalize_image(resp.content)
-    except Exception as exc:
-        # Try the same curl_cffi fallback used for HTML fetches.
+    except Exception as first_error:
+        # Some publishers require the same browser-like TLS profile as their pages.
         try:
             from curl_cffi import requests as cffi_requests  # type: ignore
-            r2 = cffi_requests.get(
-                url,
-                impersonate="chrome124",
-                timeout=30,
-                headers={"Referer": urlparse(url)._replace(path="/").geturl()},
+            image_referer = referer or urlparse(url)._replace(path="/").geturl()
+            response = cffi_requests.get(
+                url, impersonate="chrome124", timeout=30,
+                headers={"Referer": image_referer},
             )
-            if r2.status_code == 200 and r2.content:
-                return normalize_image(r2.content)
-        except Exception:
-            pass
-        print(f"Warning: could not download image {url}: {exc}")
-        return None
+            response.raise_for_status()
+            if not response.content:
+                raise ValueError("empty image response")
+            return normalize_image(response.content)
+        except Exception as fallback_error:
+            raise RuntimeError(
+                f"Could not download or decode source image {url}; "
+                f"standard request failed ({first_error}); browser-like fallback failed "
+                f"({fallback_error})"
+            ) from fallback_error
 
 
 def mark_recipe_as_new(category: str, title: str) -> None:
@@ -271,20 +313,33 @@ def parse_iso_duration(s: str) -> str:
     return " ".join(parts)
 
 
-def build_docx(recipe: dict, source_url: str, out_path: Path, include_image: bool = True) -> None:
+def build_docx(
+    recipe: dict,
+    source_url: str,
+    out_path: Path,
+    include_image: bool = True,
+    image_rights_verified: bool = False,
+) -> None:
     doc = Document()
     title = strip_html(recipe.get("name", "Untitled Recipe"))
     doc.add_heading(title, level=1)
 
     # Hero image (optional)
-    img_url = extract_image_url(recipe.get("image")) if include_image else None
+    source_image_url = extract_image_url(recipe.get("image"), source_url)
+    img_url = source_image_url if include_image and image_rights_verified else None
+    if include_image and source_image_url and not image_rights_verified:
+        print(
+            "Image found but not embedded: verify that reuse is permitted, then rerun "
+            "with image_rights_verified=True."
+        )
+    elif include_image and not source_image_url:
+        print("No source recipe image was found in JSON-LD or page image metadata.")
     if img_url:
-        img_data = download_image(img_url)
-        if img_data is not None:
-            try:
-                doc.add_picture(img_data, width=Inches(5.0))
-            except Exception as exc:
-                print(f"Warning: could not embed image: {exc}")
+        img_data = download_image(img_url, source_url)
+        try:
+            doc.add_picture(img_data, width=Inches(5.0))
+        except Exception as exc:
+            raise RuntimeError(f"Could not embed verified source image {img_url}") from exc
 
     desc = strip_html(recipe.get("description", ""))
     if desc:
@@ -361,6 +416,11 @@ def main() -> None:
     ap.add_argument("--category", default="Breads")
     ap.add_argument("--title", default=None, help="Override title for filename")
     ap.add_argument("--no-image", action="store_true", help="Skip embedding the recipe's main image")
+    ap.add_argument(
+        "--image-rights-verified",
+        action="store_true",
+        help="Confirm that the source image is user-owned or licensed for republication",
+    )
     ap.add_argument("--no-mark-new", action="store_true", help="Do not flag this recipe as NEW for the site")
     args = ap.parse_args()
 
@@ -373,7 +433,10 @@ def main() -> None:
             mark_recipe_as_new(args.category, title)
             print(f"Re-marked as NEW: {args.category} / {title}")
         sys.exit(0)
-    build_docx(recipe, args.url, out, include_image=not args.no_image)
+    build_docx(
+        recipe, args.url, out, include_image=not args.no_image,
+        image_rights_verified=args.image_rights_verified,
+    )
     print(f"Saved: {out}")
     if not args.no_mark_new:
         mark_recipe_as_new(args.category, title)

@@ -839,7 +839,7 @@ def load_reviewed_recipes() -> list[dict]:
 
 
 def load_imported_recipes() -> list[dict]:
-    """Render reviewed, independently worded imports without copying source images."""
+    """Render reviewed imports, including only images with verified reuse rights."""
     entries = json.loads(IMPORTED_RECIPES.read_text(encoding="utf-8"))
     if not isinstance(entries, list) or not entries:
         raise ValueError("Imported recipes must be a nonempty list")
@@ -861,10 +861,49 @@ def load_imported_recipes() -> list[dict]:
             raise ValueError("Duplicate imported recipe source or destination")
         sources.add(entry["source_url"])
         urls.add(url)
+        image_markup = ""
+        image = entry.get("image")
+        if image is not None:
+            if not isinstance(image, dict) or not all(
+                isinstance(image.get(key), str) and image[key].strip()
+                for key in ("path", "source_url", "reuse_rights")
+            ):
+                raise ValueError(
+                    "Imported recipe images require a local path, HTTPS source, and verified reuse rights"
+                )
+            image_path = Path(image["path"])
+            if (image_path.is_absolute() or ".." in image_path.parts
+                    or image_path.parts[:2] != ("assets", "recipe-images")):
+                raise ValueError("Imported recipe image must be inside assets/recipe-images")
+            image_root = (OUT / "assets" / "recipe-images").resolve()
+            image_file = (OUT / image_path).resolve()
+            if not image_file.is_relative_to(image_root):
+                raise ValueError("Imported recipe image resolves outside assets/recipe-images")
+            if not image_file.is_file():
+                raise ValueError(f"Imported recipe image file does not exist: {image_path}")
+            if not image["source_url"].startswith("https://"):
+                raise ValueError("Imported recipe image source must use HTTPS")
+            try:
+                with Image.open(image_file) as image_data:
+                    image_data.verify()
+            except Exception as exc:
+                raise ValueError(f"Imported recipe image is invalid: {image_path}") from exc
+            image_href = Path(os.path.relpath(image_file, OUT / Path(url).parent)).as_posix()
+            image_markup = (
+                f'<figure class="recipe-source-image"><img src="{escape(image_href)}" '
+                f'alt="{escape(entry["title"])}"><figcaption>Image source: '
+                f'<a href="{escape(image["source_url"])}">{escape(image["source_url"])}</a>. '
+                f'Reuse rights: {escape(image["reuse_rights"])}</figcaption></figure>'
+            )
+        image_policy = (
+            "No source photographs or protected article text are reproduced."
+            if image is None else
+            "The local source image has verified reuse rights; no protected article text is reproduced."
+        )
         body = (
             '<p>This complete substitute is separate from the incomplete original. Ingredient quantities '
             'and cooking facts follow the cited published recipe; directions are independently worded. '
-            'No source photographs or protected article text are reproduced. This site has not test-cooked it.</p>'
+            f'{image_policy} This site has not test-cooked it.</p>'
             f'<p><strong>Yield:</strong> {escape(entry["yield"])}</p>'
             '<h2>Ingredients</h2>'
         )
@@ -880,7 +919,10 @@ def load_imported_recipes() -> list[dict]:
             f"<li>{escape(step)}</li>" for step in entry["instructions"]) + "</ol>"
         for note in entry.get("notes", []):
             body += f"<p>{escape(note)}</p>"
-        entry.update(status="imported", source=entry["source_url"], sub=entry.get("sub", ""), url=url, body_html=body)
+        entry.update(
+            status="imported", source=entry["source_url"], sub=entry.get("sub", ""),
+            url=url, body_html=image_markup + body,
+        )
     return entries
 
 

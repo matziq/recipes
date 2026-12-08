@@ -164,6 +164,13 @@ are labeled as separate batches, and machine-specific cycle/capacity limitations
 remain explicit. The manufacturer finger-gelatin page supplies an actual complete
 recipe with envelope weights, not a guessed tablespoon conversion.
 
+New URL imports detect the Recipe JSON-LD image and fall back to page image
+metadata. They embed it only when the user has verified republication rights;
+failed downloads or decoding stop the import instead of silently omitting an
+available image. Reviewed JSON imports may include a local
+`assets/recipe-images/` file with its HTTPS source and verified reuse-rights
+statement. Attribution alone does not grant permission to reproduce a photo.
+
 The build excludes that folder from automatic discovery and publishes only its
 reviewed `added` entries and explicitly labeled factual `incomplete` entries
 or `reference` exception suggestions with a URL in the existing categories. Single-recipe clippings with

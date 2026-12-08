@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from bs4 import BeautifulSoup
+from PIL import Image
 
 import build
 
@@ -158,7 +159,7 @@ class ReviewedRecipesTests(unittest.TestCase):
     def load_imports(self, entries):
         path = self.root / "imports.json"
         path.write_text(json.dumps(entries), encoding="utf-8")
-        with patch.object(build, "IMPORTED_RECIPES", path):
+        with patch.object(build, "IMPORTED_RECIPES", path), patch.object(build, "OUT", self.root):
             return build.load_imported_recipes()
 
     def test_import_requires_complete_fact_groups(self):
@@ -193,6 +194,43 @@ class ReviewedRecipesTests(unittest.TestCase):
         self.assertIn("Example author", page)
         self.assertIn("separate from the incomplete original", page)
         self.assertNotIn("<img", page)
+
+    def test_imported_recipe_embeds_only_a_local_image_with_reuse_attribution(self):
+        image_dir = self.root / "assets" / "recipe-images"
+        image_dir.mkdir(parents=True)
+        Image.new("RGB", (4, 4), "red").save(image_dir / "example.jpg")
+        entry = {
+            **self.import_entry(),
+            "image": {
+                "path": "assets/recipe-images/example.jpg",
+                "source_url": "https://images.example.com/example.jpg",
+                "reuse_rights": "CC BY 4.0",
+            },
+        }
+        imported = self.load_imports([entry])[0]
+        with patch.object(build, "OUT", self.root):
+            recipe = build.render_reviewed_recipe(imported)
+        page = (self.root / recipe["url"]).read_text(encoding="utf-8")
+        image = BeautifulSoup(page, "html.parser").select_one(
+            ".recipe-content .recipe-source-image img"
+        )
+        self.assertIsNotNone(image)
+        self.assertEqual(image["src"], "../../assets/recipe-images/example.jpg")
+        self.assertEqual(image["alt"], "Test Complete Recipe")
+        self.assertIn("https://images.example.com/example.jpg", page)
+        self.assertIn("CC BY 4.0", page)
+
+    def test_imported_recipe_rejects_unverified_or_external_image_assets(self):
+        entry = {**self.import_entry(), "image": {"path": "https://example.com/image.jpg"}}
+        with self.assertRaisesRegex(ValueError, "verified reuse rights"):
+            self.load_imports([entry])
+        entry = {**self.import_entry(), "image": {
+            "path": "../outside.jpg",
+            "source_url": "https://images.example.com/image.jpg",
+            "reuse_rights": "CC BY 4.0",
+        }}
+        with self.assertRaisesRegex(ValueError, "assets/recipe-images"):
+            self.load_imports([entry])
 
     def test_internal_suggestion_link_preserves_original_list_order(self):
         original = "<h2>Ingredients</h2><ul><li>Original flour</li><li>Original sugar</li></ul><h2>Instructions</h2>"

@@ -23,10 +23,15 @@ indexes, or ingredient data.
 4. Paraphrase descriptions and directions while preserving factual quantities,
    temperatures, timing, and food-safety details. Do not copy article prose,
    reviews, or promotional text.
-5. Create the source `.docx` with `import_recipe.build_docx`. Embed the source
-   page's hero image; do not hotlink it in the rendered recipe. Keep clickable
-   `Recipe source` and `Image source` attribution links. If downloading or
-   decoding the image fails, stop rather than silently publishing without it.
+5. Verify the source image is user-owned or licensed/permissioned for
+   republication; attribution alone does not grant image rights. If reuse is
+   permitted, create the source `.docx` with `import_recipe.build_docx` and set
+   `image_rights_verified=True`. The importer checks JSON-LD images first, then
+   Open Graph/Twitter image metadata, downloads and embeds the image, and keeps
+   clickable `Recipe source` and `Image source` links. If a candidate image
+   cannot be decoded/downloaded, stop rather than silently creating an
+   image-less recipe. If there is no image or no reuse permission, report that
+   limitation; do not hotlink, fabricate, or substitute an unrelated photo.
 6. Add the exact category/title/date entry to `new_recipes.json`, then run
    `python build.py` from the repository root. This regenerates `recipes/`,
    `recipes_index.json`, `ingredients_master.json`, `index.html`, and
@@ -51,5 +56,7 @@ indexes, or ingredient data.
 - Never delete or reset unrelated local changes to make synchronization pass.
 - Use canonical HTTPS source URLs without tracking parameters.
 - Keep images local through the repository's embedded-image convention.
+- Reproduce source images only when the user owns them or has verified
+  republication rights; source attribution alone is not permission.
 - Do not publish or merge when build output, recipe validation, image
   attribution, or required tests fail.
