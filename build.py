@@ -861,8 +861,13 @@ def load_imported_recipes() -> list[dict]:
             raise ValueError("Duplicate imported recipe source or destination")
         sources.add(entry["source_url"])
         urls.add(url)
+        introduction = (
+            'This is a standalone imported recipe. Ingredient quantities '
+            if entry.get("standalone") else
+            'This complete substitute is separate from the incomplete original. Ingredient quantities '
+        )
         body = (
-            '<p>This complete substitute is separate from the incomplete original. Ingredient quantities '
+            f'<p>{introduction}'
             'and cooking facts follow the cited published recipe; directions are independently worded. '
             'No source photographs or protected article text are reproduced. This site has not test-cooked it.</p>'
             f'<p><strong>Yield:</strong> {escape(entry["yield"])}</p>'
@@ -954,9 +959,10 @@ def render_reviewed_recipe(entry: dict) -> dict:
     if entry.get("note"):
         body += f'<p><strong>Source note:</strong> {escape(entry["note"])}</p>'
     if entry["status"] == "imported":
+        reviewed = "" if entry.get("standalone") else " Reviewed November 7, 2026."
         body += (
             f'<p class="recipe-source"><strong>Recipe source:</strong> <a href="{escape(entry["source_url"])}">'
-            f'{escape(entry["attribution"])}</a>. Reviewed November 7, 2026.</p>'
+            f'{escape(entry["attribution"])}</a>.{reviewed}</p>'
         )
     else:
         body += f'<p class="recipe-source"><strong>Recipe source:</strong> More Recipes / {escape(entry["source"].replace(chr(92), " / "))}. Original source files are unchanged.</p>'
