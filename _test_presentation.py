@@ -32,6 +32,9 @@ class CollectionPresentationTests(unittest.TestCase):
     def test_all_reviewed_categories_and_urls_are_preserved(self):
         self.assertEqual(len(self.index), 425)
         self.assertEqual(len({r["category"] for r in self.index}), 23)
+        urls = {row["url"] for row in self.index}
+        self.assertNotIn("recipes/sides/cilantro-lime-rice.html", urls)
+        self.assertIn("recipes/sides/cilantro-lime-rice-evolving-table.html", urls)
         self.assertTrue(set(self.reviews).issubset(self.pages))
         changes = {url: review["category"] for url, review in self.reviews.items() if "category" in review}
         self.assertEqual(len(changes), 38)

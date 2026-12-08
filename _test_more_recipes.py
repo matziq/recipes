@@ -232,6 +232,16 @@ class ReviewedRecipesTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "assets/recipe-images"):
             self.load_imports([entry])
 
+    def test_standalone_import_is_not_labeled_as_a_substitute(self):
+        entry = self.load_imports([{**self.import_entry(), "standalone": True}])[0]
+        with patch.object(build, "OUT", self.root):
+            recipe = build.render_reviewed_recipe(entry)
+        page = (self.root / recipe["url"]).read_text(encoding="utf-8")
+        self.assertIn("standalone imported recipe", page)
+        self.assertNotIn("separate from the incomplete original", page)
+        self.assertNotIn("Reviewed November 7, 2026", page)
+        self.assertIn("https://example.com/recipe", page)
+
     def test_internal_suggestion_link_preserves_original_list_order(self):
         original = "<h2>Ingredients</h2><ul><li>Original flour</li><li>Original sugar</li></ul><h2>Instructions</h2>"
         entry = {**self.entry, "status": "incomplete", "url": "recipes/breads/original.html",

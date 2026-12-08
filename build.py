@@ -900,8 +900,13 @@ def load_imported_recipes() -> list[dict]:
             if image is None else
             "The local source image has verified reuse rights; no protected article text is reproduced."
         )
+        introduction = (
+            'This is a standalone imported recipe. Ingredient quantities '
+            if entry.get("standalone") else
+            'This complete substitute is separate from the incomplete original. Ingredient quantities '
+        )
         body = (
-            '<p>This complete substitute is separate from the incomplete original. Ingredient quantities '
+            f'<p>{introduction}'
             'and cooking facts follow the cited published recipe; directions are independently worded. '
             f'{image_policy} This site has not test-cooked it.</p>'
             f'<p><strong>Yield:</strong> {escape(entry["yield"])}</p>'
@@ -996,9 +1001,10 @@ def render_reviewed_recipe(entry: dict) -> dict:
     if entry.get("note"):
         body += f'<p><strong>Source note:</strong> {escape(entry["note"])}</p>'
     if entry["status"] == "imported":
+        reviewed = "" if entry.get("standalone") else " Reviewed November 7, 2026."
         body += (
             f'<p class="recipe-source"><strong>Recipe source:</strong> <a href="{escape(entry["source_url"])}">'
-            f'{escape(entry["attribution"])}</a>. Reviewed November 7, 2026.</p>'
+            f'{escape(entry["attribution"])}</a>.{reviewed}</p>'
         )
     else:
         body += f'<p class="recipe-source"><strong>Recipe source:</strong> More Recipes / {escape(entry["source"].replace(chr(92), " / "))}. Original source files are unchanged.</p>'
@@ -1138,7 +1144,7 @@ def main() -> None:
 
     # Write search index
     (OUT / "recipes_index.json").write_text(
-        json.dumps(recipes, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(recipes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
     # Keep source ingredient labels on recipes; the pantry uses a separate
@@ -1168,10 +1174,10 @@ def main() -> None:
         )
     ]
     (OUT / "ingredients_master.json").write_text(
-        json.dumps(master, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(master, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     (OUT / "ingredient_aliases.json").write_text(
-        json.dumps(alias_rules, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(alias_rules, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(
         f"Canonicalized {len(raw_counter)} source ingredient labels to {len(master)} "

@@ -152,8 +152,8 @@ substitute is advertised as a tested completion of the original. Suggested ingre
 quantities are excluded from original-recipe ingredient indexing. Mom's Dressing
 retains its 165 F food-safety requirement.
 
-The nine distinct complete substitute/comparison recipes are stored in
-`imported_recipes.json` and generated with the same reviewed recipe renderer.
+The nine distinct complete substitute/comparison recipes and standalone imported
+recipes are stored in `imported_recipes.json` and generated with the same reviewed recipe renderer.
 Every exception's primary substitute link stays within this collection; external
 links remain as author/source citations. Shared sources are imported once, and
 materially different formulas are not conflated with existing family recipes.

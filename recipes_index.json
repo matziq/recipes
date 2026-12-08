@@ -6749,19 +6749,18 @@
     ]
   },
   {
-    "title": "Cilantro Lime Rice",
+    "title": "Cilantro Lime Rice (Evolving Table)",
     "category": "Sides",
     "sub": "",
-    "url": "recipes/sides/cilantro-lime-rice.html",
+    "url": "recipes/sides/cilantro-lime-rice-evolving-table.html",
     "type": "html",
     "ingredients": [
-      "rice",
+      "white rice",
       "water",
-      "cubes chicken bouillon",
-      "onion",
-      "cilantro",
       "oil",
-      "lime"
+      "salt",
+      "lime juice",
+      "cilantro"
     ],
     "new": true
   },
