@@ -30,8 +30,11 @@ class CollectionPresentationTests(unittest.TestCase):
                      for r in cls.index}
 
     def test_all_reviewed_categories_and_urls_are_preserved(self):
-        self.assertEqual(len(self.index), 426)
+        self.assertEqual(len(self.index), 425)
         self.assertEqual(len({r["category"] for r in self.index}), 23)
+        urls = {row["url"] for row in self.index}
+        self.assertNotIn("recipes/sides/cilantro-lime-rice.html", urls)
+        self.assertIn("recipes/sides/cilantro-lime-rice-evolving-table.html", urls)
         self.assertTrue(set(self.reviews).issubset(self.pages))
         changes = {url: review["category"] for url, review in self.reviews.items() if "category" in review}
         self.assertEqual(len(changes), 38)
@@ -180,7 +183,7 @@ class CollectionPresentationTests(unittest.TestCase):
                     expected = "ingredient" if "recipe-ingredient" in li["class"] else "instruction"
                     self.assertEqual(panel["data-cooking-kind"], expected)
                 self.assertFalse(article.select("summary li, .cooking-section aside, .cooking-section section"))
-        self.assertEqual((prepared, references), (416, 10))
+        self.assertEqual((prepared, references), (415, 10))
 
     def test_food_notes_have_reviewed_citations_and_craft_is_not_food(self):
         foods = 0
@@ -200,7 +203,7 @@ class CollectionPresentationTests(unittest.TestCase):
                 foods += 1
                 self.assertTrue(link["href"].startswith("https://"))
                 self.assertIn("not a verified origin story", text_of(note))
-        self.assertEqual(foods, 415)
+        self.assertEqual(foods, 414)
         with self.assertRaisesRegex(ValueError, "No reviewed food-context fact"):
             recipe_notes.dish_note("Unidentified", '<ul><li class="recipe-ingredient">Unknown</li></ul>')
 

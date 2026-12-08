@@ -14985,40 +14985,6 @@
       "b61b776b8e8e55e2cf0cdc2e4256ab054207ac0180974bab138361fb47438b66"
     ]
   },
-  "recipes/sides/cilantro-lime-rice.html": {
-    "body_sha256": "c70c90bc467a2d5698fea34cd3072eef6af9ac67820835561e71d4df0c9092af",
-    "sources": [
-      {
-        "path": "More Recipes\\Sides\\Cilantro Lime Rice.docx",
-        "sha256": "fcbd938b47c44139f566d741a805b1a25c88da8aac97cf3977ef234a0736710b"
-      }
-    ],
-    "ingredients": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "instructions": [
-      8,
-      9
-    ],
-    "headings": [],
-    "legacy_items": [
-      "ba9870f94609230f7ed31597a3638a14624b691dc4c771ac793a71713fa9c3aa",
-      "e46b4f38fb633d267ddc14fdaaea8e36bd5da664bb309b3d11247fec5e920a9c",
-      "5768e235f41f57357c618c37ef3c922e936d7579dc787ee9a760a08d237715dc",
-      "f6ad255dfb3b868c2e291641eb250164b978af58869c6e6efadbb8022fb68b35",
-      "bd5b5be7e2b78972c12db75001a9de9075bbcd4c4a317ce6406e66ff5ebd84a2",
-      "34eda6840301351c8ef7412f606b2681a8e9bb379111d8aef2456a88872013c5",
-      "cee275194d9b25e55a86582fdf284bb8308ed2198292a9b97d2bd6c05c3bc6c8",
-      "bb6a4377a55a97bd42b37ace509d22ef3c30f30e18a56c8da9c6180fc2111613",
-      "5acfa501feba4d8d44310638371794f2d04a3cf7151777bafe249f6b22d32f18"
-    ]
-  },
   "recipes/sides/cinnamon-sugar-soft-pretzels-recipe.html": {
     "body_sha256": "183d4655bd4bd76444d6e80b1d0e5b35f078c98e3802de09c3ec0fd359522b54",
     "sources": [

@@ -1294,12 +1294,12 @@
   {
     "source": "Sides\\Cilantro Lime Rice.docx",
     "sha256": "fcbd938b47c44139f566d741a805b1a25c88da8aac97cf3977ef234a0736710b",
-    "status": "added",
+    "status": "represented",
     "title": "Cilantro Lime Rice",
     "category": "Sides",
     "sub": "",
     "url": "recipes/sides/cilantro-lime-rice.html",
-    "reason": "Complete source recipe; no equivalent indexed recipe, or a materially different ingredient/method variant."
+    "reason": "Superseded in the published collection by Cilantro Lime Rice (Evolving Table); the original source is retained."
   },
   {
     "source": "Sides\\Garlic Mashed Potatoes with Blue Cheese.docx",

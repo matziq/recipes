@@ -6,7 +6,7 @@ A static site for browsing my family recipe collection. Built from `d:\OneDrive\
 
 ## Categories
 
-23 categories, 426 entries (including 5 explicitly incomplete recipes and
+23 categories, 425 entries (including 5 explicitly incomplete recipes and
 10 intentional reference pages). Actual recipes have standard Ingredients and
 Instructions sections with ingredient and cooking-step checklists. Reviewed scan recipes include
 searchable ingredient facts and concise methods; unresolved source gaps remain
@@ -111,12 +111,12 @@ Images start as small aspect-ratio-preserving previews; click, Enter or Space to
 full-width viewing and back, with an accessible expanded-state label.
 
 `recipe_notes.py` supplies independently worded, cited history or did-you-know
-paragraphs for all 415 food preparations. Facts describe an identified dish family
+paragraphs for all 414 food preparations. Facts describe an identified dish family
 or an ingredient actually present, not invented origins for individual family recipes.
 Related variants may share context. The play-dough preparation instead has an
 explicitly nonfood craft note grounded in its source; the ten reference pages do
 not receive invented dish histories. Missing fact coverage stops the build.
-The inventory tests cover all 426 entries, exact shopping-list fact coverage and
+The inventory tests cover all 425 entries, exact shopping-list fact coverage and
 alternative grouping, 38 reviewed category corrections, and every published
 legacy item fingerprint and storage slot.
 
