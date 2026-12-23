@@ -127,7 +127,29 @@
     });
   }
 
+  function initFullscreen() {
+    var button = document.querySelector("[data-fullscreen-toggle]");
+    var root = document.documentElement;
+    if (!button || !document.fullscreenEnabled || !root.requestFullscreen || !document.exitFullscreen) return;
+
+    function updateFullscreenButton() {
+      button.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
+    }
+    button.addEventListener("click", async function () {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await root.requestFullscreen();
+      } catch (error) {
+        toast("Could not change full screen mode. Your browser may have blocked it.");
+      }
+    });
+    document.addEventListener("fullscreenchange", updateFullscreenButton);
+    updateFullscreenButton();
+    button.hidden = false;
+  }
+
   function init() {
+    initFullscreen();
     document.querySelectorAll("[data-favorite]").forEach(function (button) {
       button.addEventListener("click", function () {
         var added = toggleFavorite({

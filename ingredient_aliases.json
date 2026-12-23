@@ -489,37 +489,6 @@
       "pico de"
     ]
   },
-  "sugar-free": {
-    "any": [
-      "sugar free"
-    ]
-  },
-  "breast milk or formula": {
-    "any": [
-      "breast milk",
-      "formula"
-    ]
-  },
-  "first vegetable pur e": {
-    "any": [
-      "first vegetable pur e"
-    ]
-  },
-  "sweet eating apples or": {
-    "any": [
-      "sweet eating apples"
-    ]
-  },
-  "carrot": {
-    "any": [
-      "carrot"
-    ]
-  },
-  "first fruit pur e": {
-    "any": [
-      "first fruit pur e"
-    ]
-  },
   "beef": {
     "any": [
       "beef"
@@ -915,6 +884,11 @@
   "prepared horseradish": {
     "any": [
       "prepared horseradish"
+    ]
+  },
+  "carrot": {
+    "any": [
+      "carrot"
     ]
   },
   "gold potato": {

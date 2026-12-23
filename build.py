@@ -624,6 +624,10 @@ def category_for(rel: Path) -> tuple[str, str]:
     return (top, sub)
 
 
+def is_hidden_category(category: str) -> bool:
+    return slugify(category) == "baby-food"
+
+
 _DEDUP_TITLE_RE = re.compile(r"-desktop-[a-z0-9]+|\(\d+\)", re.IGNORECASE)
 
 
@@ -778,6 +782,8 @@ def select_best_files(verbose: bool = True) -> list[Path]:
         if rel.parts[0] == "More Recipes":
             continue
         category, sub = category_for(rel)
+        if is_hidden_category(category):
+            continue
         key = (category, sub, normalize_title(src.stem))
         candidates.setdefault(key, []).append(src)
 
@@ -1035,11 +1041,17 @@ def _force_rm(func, path, exc):
             pass
 
 
+def publish_reviewed_entry(entry: dict) -> bool:
+    category = entry["category"]
+    browse_cat, _ = browse_category(entry["url"], category, entry["sub"], PRESENTATION_REVIEWS)
+    return not (is_hidden_category(category) or is_hidden_category(browse_cat))
+
+
 def main() -> None:
     global STRUCTURE_PLANS
     STRUCTURE_PLANS = load_plans(SOURCE)
-    reviewed_recipes = load_reviewed_recipes()
-    imported_recipes = load_imported_recipes()
+    reviewed_recipes = [entry for entry in load_reviewed_recipes() if publish_reviewed_entry(entry)]
+    imported_recipes = [entry for entry in load_imported_recipes() if publish_reviewed_entry(entry)]
     imported_by_url = {recipe["url"]: recipe for recipe in imported_recipes}
     for entry in reviewed_recipes:
         for suggestion in entry.get("suggestions", []):
@@ -1075,6 +1087,10 @@ def main() -> None:
                 slug_used = f"{slug}-{n}"
                 out_file = out_dir / f"{slug_used}.html"
                 n += 1
+            rel_url = out_file.relative_to(OUT).as_posix()
+            category, sub = browse_category(rel_url, category, sub, PRESENTATION_REVIEWS)
+            if is_hidden_category(category):
+                continue
             try:
                 if ext in DOCX_EXT:
                     body = convert_docx(src, out_file)
@@ -1086,13 +1102,10 @@ def main() -> None:
                         not STRUCTURE_PLANS.get(out_file.relative_to(OUT).as_posix(), {}).get("body_html"))
             except Exception as e:
                 raise RuntimeError(f"Could not convert recipe source: {src}") from e
-            rel_url = out_file.relative_to(OUT).as_posix()
             body = normalize_body(body, rel_url, STRUCTURE_PLANS)
-            category, sub = browse_category(rel_url, category, sub, PRESENTATION_REVIEWS)
             body, shopping = prepare_cooking_body(body, rel_url, PRESENTATION_REVIEWS)
             page = render_recipe_page(title, category, sub, body, rel_url, shopping)
             out_file.write_text(page, encoding="utf-8")
-            rel_url = out_file.relative_to(OUT).as_posix()
             ingredients = extract_ingredients_from_html(body)
             recipes.append({
                 "title": title, "category": category, "sub": sub,
@@ -1335,6 +1348,11 @@ APPEARANCE_CONTROLS = """<details class="appearance-menu">
     <p class="appearance-status" data-appearance-status role="status" aria-live="polite"></p>
   </div>
 </details>"""
+
+DISPLAY_CONTROLS = f"""<div class="page-controls-actions">
+    <button class="action-btn fullscreen-btn" type="button" data-fullscreen-toggle hidden>Full screen</button>
+    {APPEARANCE_CONTROLS}
+  </div>"""
 
 
 # Client-side JS: hide NEW badges per-user once a recipe is viewed.
@@ -1631,29 +1649,17 @@ def render_index(tree: dict[str, dict[str, list[dict]]], total: int, new_count: 
 <script src="assets/ingredients.js" defer></script>
 </head><body class="home-page">
 <a class="skip-link" href="#main-content">Skip to recipes</a>
-<header class="site-header">
-  <div class="header-inner">
-    <div class="header-brand-group">
-      <a class="app-menu-link" href="https://memconfigmgr.org/apps/">App Menu</a>
-      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">\U0001F374</span><span>Family Recipes</span></a>
-    </div>
+<main class="container" id="main-content">
+  <h1 class="sr-only">Our family cookbook</h1>
+  <div class="page-controls home-controls">
+    <a class="app-menu-link" href="https://memconfigmgr.org/apps/">App Menu</a>
     <div class="search">
       <label class="sr-only" for="q">Search recipes</label>
       <input id="q" type="search" placeholder="Search {total} recipes or ingredients..." autocomplete="off" enterkeyhint="search">
       <button class="search-clear" type="button" data-search-clear aria-label="Clear search">&times;</button>
     </div>
-    <div class="header-actions">
-      {APPEARANCE_CONTROLS}
-    </div>
+    {DISPLAY_CONTROLS}
   </div>
-</header>
-<main class="container" id="main-content">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <h1 id="hero-title">Our family cookbook</h1>
-    </div>
-    <div class="hero-stat" aria-label="{total} recipes"><strong>{total}</strong><span>family recipes</span></div>
-  </section>
   <nav class="quick-actions" aria-label="Recipe shortcuts">
     <button class="action-btn primary" type="button" data-surprise><span aria-hidden="true">\U0001F3B2</span> Surprise me</button>
     <button class="action-btn" type="button" data-view="favorites"><span aria-hidden="true">\u2665</span> Favorites <span class="action-count" data-favorite-count>0</span></button>
@@ -1926,15 +1932,11 @@ def render_new_page(recipes: list[dict], new_count: int) -> str:
 <script src="assets/ratings.js" defer></script>
 </head><body class="new-page">
 <a class="skip-link" href="#main-content">Skip to new recipes</a>
-<header class="site-header"><div class="header-inner header-simple">
-  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">\U0001F374</span><span>Family Recipes</span></a>
-  <div class="header-actions">
-    <a class="icon-btn" href="index.html" aria-label="All recipes" title="All recipes">\u2302</a>
-    {APPEARANCE_CONTROLS}
-  </div>
-</div></header>
 <main class="container" id="main-content">
-  <div class="crumbs"><a href="index.html">Recipes</a> \u203A <span class="tag new">NEW</span></div>
+  <div class="page-controls">
+    <div class="crumbs"><a href="index.html">Recipes</a> \u203A <span class="tag new">NEW</span></div>
+    {DISPLAY_CONTROLS}
+  </div>
   <h1 class="page-title">{new_count} New Recipe{plural}</h1>
   <p class="new-page-intro">Open any recipe and its NEW badge disappears for you. This browser remembers what you have viewed.</p>
   <div class="new-page-actions"><button type="button" class="mark-all-read-btn" data-mark-all-read title="Mark all new recipes as read"><span class="check">\u2713</span> Mark all as read</button></div>
@@ -1977,15 +1979,11 @@ def render_recipe_page(title: str, category: str, sub: str, body: str, url: str 
 <script src="{root}assets/recipe.js" defer></script>
 </head><body class="recipe-page" data-food-family="{family}" data-recipe-title="{escape(title)}" data-recipe-category="{escape(category)}" data-root="{root}">
 <a class="skip-link" href="#main-content">Skip to recipe</a>
-<header class="site-header"><div class="header-inner header-simple">
-  <a class="brand" href="{root}index.html"><span class="brand-mark" aria-hidden="true">🍴</span><span>Family Recipes</span></a>
-  <div class="header-actions">
-    <a class="icon-btn" href="{root}index.html" aria-label="All recipes" title="All recipes">⌂</a>
-    {APPEARANCE_CONTROLS}
-  </div>
-</div></header>
 <main class="container" id="main-content">
-  <div class="crumbs">{crumbs}</div>
+  <div class="page-controls">
+    <nav class="crumbs" aria-label="Breadcrumb">{crumbs}</nav>
+    {DISPLAY_CONTROLS}
+  </div>
   <div class="recipe-title-row"><h1 class="page-title">{escape(title)}</h1></div>
   <p class="food-family-label">{escape(family_label)}{(' <span aria-hidden="true">&middot;</span> ' + escape(category_label)) if category_label else ''}</p>
   <section class="recipe-rating" data-rating-editor data-rating-url="{escape(url)}" aria-labelledby="rating-heading">

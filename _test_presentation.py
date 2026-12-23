@@ -30,8 +30,8 @@ class CollectionPresentationTests(unittest.TestCase):
                      for r in cls.index}
 
     def test_all_reviewed_categories_and_urls_are_preserved(self):
-        self.assertEqual(len(self.index), 425)
-        self.assertEqual(len({r["category"] for r in self.index}), 23)
+        self.assertEqual(len(self.index), 420)
+        self.assertEqual(len({r["category"] for r in self.index}), 22)
         urls = {row["url"] for row in self.index}
         self.assertNotIn("recipes/sides/cilantro-lime-rice.html", urls)
         self.assertIn("recipes/sides/cilantro-lime-rice-evolving-table.html", urls)
@@ -64,17 +64,27 @@ class CollectionPresentationTests(unittest.TestCase):
         unique = list(dict.fromkeys(category_names))
         self.assertEqual(unique, sorted(unique, key=presentation.sort_text))
 
-    def test_home_app_menu_is_first_visible_header_link(self):
+    def test_home_controls_keep_app_menu_and_search_without_the_title_bar(self):
         home = BeautifulSoup((ROOT / "index.html").read_text(encoding="utf-8"), "html.parser")
-        header = home.select_one(".site-header .header-inner")
-        link = header.find("a")
+        controls = home.select_one("main .home-controls")
+        self.assertIsNotNone(controls.select_one("input#q"))
+        self.assertIsNone(home.select_one(".hero"))
+        link = controls.find("a")
         self.assertEqual(link.get_text(" ", strip=True), "App Menu")
         self.assertEqual(link.get("href"), "https://memconfigmgr.org/apps/")
         self.assertEqual(link.get("class"), ["app-menu-link"])
         self.assertFalse(link.has_attr("hidden"))
         self.assertNotEqual(link.get("tabindex"), "-1")
         self.assertIsNone(link.get("aria-hidden"))
-        self.assertEqual(header.select_one(".brand")["href"], "./")
+
+    def test_baby_food_is_not_published_or_listed(self):
+        self.assertFalse(any(r["category"] == "Baby Food" for r in self.index))
+        self.assertFalse(any(r["url"].startswith("recipes/baby-food/") for r in self.index))
+        self.assertFalse((ROOT / "recipes/baby-food").exists())
+        for name in ("index.html", "new.html"):
+            page = (ROOT / name).read_text(encoding="utf-8")
+            self.assertNotIn("baby-food", page)
+            self.assertNotIn("Baby Food", page)
 
     def test_all_cooking_facts_and_steps_have_distinct_checklist_semantics(self):
         references = 0
@@ -109,7 +119,7 @@ class CollectionPresentationTests(unittest.TestCase):
                 self.assertFalse(shopping.select("[data-progress-index], [role=checkbox], input"))
                 self.assertIn("Planning reference only", text_of(shopping))
                 self.assertFalse(article.select("aside li.recipe-ingredient, section li.recipe-instruction"))
-        self.assertEqual(references, 10)
+        self.assertEqual(references, 9)
         self.assertEqual(missing_methods, NO_METHOD)
 
     def test_alternative_formulas_remain_separate_shopping_groups(self):
@@ -183,7 +193,7 @@ class CollectionPresentationTests(unittest.TestCase):
                     expected = "ingredient" if "recipe-ingredient" in li["class"] else "instruction"
                     self.assertEqual(panel["data-cooking-kind"], expected)
                 self.assertFalse(article.select("summary li, .cooking-section aside, .cooking-section section"))
-        self.assertEqual((prepared, references), (415, 10))
+        self.assertEqual((prepared, references), (411, 9))
 
     def test_food_notes_have_reviewed_citations_and_craft_is_not_food(self):
         foods = 0
@@ -203,7 +213,7 @@ class CollectionPresentationTests(unittest.TestCase):
                 foods += 1
                 self.assertTrue(link["href"].startswith("https://"))
                 self.assertIn("not a verified origin story", text_of(note))
-        self.assertEqual(foods, 414)
+        self.assertEqual(foods, 410)
         with self.assertRaisesRegex(ValueError, "No reviewed food-context fact"):
             recipe_notes.dish_note("Unidentified", '<ul><li class="recipe-ingredient">Unknown</li></ul>')
 
@@ -226,12 +236,14 @@ class CollectionPresentationTests(unittest.TestCase):
             for name in ("index.html", "new.html")
         ]
         for page in pages:
+            self.assertIsNone(page.select_one(".site-header, .brand"))
             scripts = page.select('head script[src$="assets/appearance.js"]')
             self.assertEqual(len(scripts), 1)
             self.assertFalse(scripts[0].has_attr("defer"))
             self.assertLess(str(page).index('assets/appearance.js'), str(page).index('assets/site.css'))
             for selector in ("[data-palette-select]", "[data-theme-toggle]",
-                             "[data-motion-toggle]", "[data-theme-surprise]"):
+                             "[data-motion-toggle]", "[data-theme-surprise]",
+                             "button[data-fullscreen-toggle]"):
                 self.assertEqual(len(page.select(selector)), 1, selector)
         subprocess.run(["node", str(ROOT / "_test_appearance.js")], check=True)
 

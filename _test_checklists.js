@@ -140,7 +140,56 @@ assert.equal(controls.shopping.open, false);
 assert.equal(controls.note.open, false);
 assert.equal(controls.items[0].attributes["aria-checked"], "true");
 const site = { window: {}, document: { readyState: "loading", addEventListener() {} } };
-vm.runInNewContext(fs.readFileSync(path.join(__dirname, "assets", "site.js"), "utf8"), site);
+const siteSource = fs.readFileSync(path.join(__dirname, "assets", "site.js"), "utf8");
+vm.runInNewContext(siteSource, site);
 assert.deepEqual(["Zebra", "Éclair", "apples", "Apple's cake"].sort(site.window.RecipesApp.compareTitles),
   ["apples", "Apple's cake", "Éclair", "Zebra"]);
 console.log("Cooking-only checkboxes, stable slots, isolation, keyboard/links, sorting, images, print restoration and cook-mode disclosures pass.");
+
+function fullscreenPage(enabled) {
+  const events = {};
+  const toast = { classList: { add() {} } };
+  const button = { hidden: true, addEventListener(type, handler) { this[type] = handler; } };
+  const document = {
+    fullscreenElement: null,
+    fullscreenEnabled: enabled,
+    documentElement: {
+      async requestFullscreen() {
+        document.fullscreenElement = this;
+        events.fullscreenchange();
+      }
+    },
+    async exitFullscreen() {
+      this.fullscreenElement = null;
+      events.fullscreenchange();
+    },
+    querySelector: () => button,
+    querySelectorAll: () => [],
+    addEventListener: (type, handler) => { events[type] = handler; },
+    getElementById: () => toast
+  };
+  vm.runInNewContext(siteSource, {
+    document, window: { clearTimeout() {}, setTimeout() {} }
+  });
+  return { button, document, events, toast };
+}
+
+(async function testFullscreen() {
+  const { button, document, events, toast } = fullscreenPage(true);
+  assert.equal(button.hidden, false);
+  assert.equal(button.textContent, "Full screen");
+  await button.click();
+  assert.equal(button.textContent, "Exit full screen");
+  await button.click();
+  assert.equal(button.textContent, "Full screen");
+  await button.click();
+  document.fullscreenElement = null;
+  events.fullscreenchange();
+  assert.equal(button.textContent, "Full screen", "Native Escape exit must update the button");
+  document.documentElement.requestFullscreen = async () => { throw Error("Denied"); };
+  await button.click();
+  assert.match(toast.textContent, /Could not change full screen mode/);
+  assert.equal(button.textContent, "Full screen");
+  assert.equal(fullscreenPage(false).button.hidden, true);
+  console.log("Full screen enter, exit, native Escape, rejection and unsupported browser states pass.");
+})().catch(error => { console.error(error); process.exitCode = 1; });

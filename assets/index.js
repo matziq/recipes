@@ -54,8 +54,14 @@
   function recipeByUrl(url) {
     var normalized = window.RecipesApp.normalizeUrl(url);
     return recipes.find(function (recipe) {
-      return window.RecipesApp.normalizeUrl(recipe.url) === normalized;
+      return recipe.url === normalized || encodeURI(recipe.url) === normalized;
     });
+  }
+
+  function visibleFavorites() {
+    return window.RecipesApp.favorites().map(function (item) {
+      return recipeByUrl(typeof item === "string" ? item : item.url);
+    }).filter(Boolean);
   }
 
   function matchRecipe(recipe, query) {
@@ -131,13 +137,11 @@
     var title = "";
     if (kind === "favorites") {
       title = "Your favorites";
-      items = window.RecipesApp.favorites().map(function (item) {
-        return recipeByUrl(typeof item === "string" ? item : item.url) || item;
-      }).filter(Boolean);
+      items = visibleFavorites();
     } else {
       title = "Recently viewed";
       items = window.RecipesApp.read(window.RecipesApp.keys.recent, []).map(function (item) {
-        return recipeByUrl(item.url) || item;
+        return recipeByUrl(item.url);
       }).filter(Boolean);
     }
 
@@ -167,7 +171,7 @@
   }
 
   function updateFavoriteCount() {
-    var count = window.RecipesApp.favorites().length;
+    var count = visibleFavorites().length;
     document.querySelectorAll("[data-favorite-count]").forEach(function (node) {
       node.textContent = String(count);
     });

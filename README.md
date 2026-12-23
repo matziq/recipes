@@ -6,8 +6,9 @@ A static site for browsing my family recipe collection. Built from `d:\OneDrive\
 
 ## Categories
 
-23 categories, 425 entries (including 5 explicitly incomplete recipes and
-10 intentional reference pages). Actual recipes have standard Ingredients and
+22 published categories, 420 entries (including 5 explicitly incomplete recipes and
+9 intentional reference pages). Baby Food source files and reviews are retained but
+excluded from the public build, including search and ingredient matching. Actual recipes have standard Ingredients and
 Instructions sections with ingredient and cooking-step checklists. Reviewed scan recipes include
 searchable ingredient facts and concise methods; unresolved source gaps remain
 disclosed rather than guessed. Protected cookbook and breadmaker collections
@@ -49,7 +50,7 @@ ingredient facts without aggregating quantities, combining alternate sizes/formu
 or sharing cooking-progress state. Missing amounts/methods remain disclosed; six
 ingredient-only sources intentionally have no invented step checklist.
 
-All existing recipe URLs stay unchanged even when their browse category changes;
+Published recipe URLs stay unchanged even when their browse category changes;
 navigation/asset paths are based on the URL, not the category label. Category,
 subcategory, and title sorting use accent/punctuation-normalized alphabetical keys,
 with the same title comparison in client-side search. Broad food-family backgrounds
@@ -94,6 +95,11 @@ motion; new users with reduced motion start with animations off. They are hidden
 when printing and do not intercept clicks. Food-family labels and subtle accents
 remain visible on recipe pages.
 
+Each light palette uses darker tinted controls and cards against a lighter
+background of the same hue. The old title bar is gone; page controls still
+include navigation and Appearance. Use **Full screen** to expand the current
+page in a supported browser, and **Exit full screen** or Escape to leave it.
+
 The theme Surprise button chooses a different palette. From a regular palette it
 chooses the hidden Burger Arcade option with exactly 5% probability; otherwise
 it picks uniformly among the other seven regular palettes. When already in the
@@ -111,12 +117,12 @@ Images start as small aspect-ratio-preserving previews; click, Enter or Space to
 full-width viewing and back, with an accessible expanded-state label.
 
 `recipe_notes.py` supplies independently worded, cited history or did-you-know
-paragraphs for all 414 food preparations. Facts describe an identified dish family
+paragraphs for all 410 published food preparations. Facts describe an identified dish family
 or an ingredient actually present, not invented origins for individual family recipes.
 Related variants may share context. The play-dough preparation instead has an
-explicitly nonfood craft note grounded in its source; the ten reference pages do
+explicitly nonfood craft note grounded in its source; the nine published reference pages do
 not receive invented dish histories. Missing fact coverage stops the build.
-The inventory tests cover all 425 entries, exact shopping-list fact coverage and
+The inventory tests cover all 420 published entries, exact shopping-list fact coverage and
 alternative grouping, 38 reviewed category corrections, and every published
 legacy item fingerprint and storage slot.
 
